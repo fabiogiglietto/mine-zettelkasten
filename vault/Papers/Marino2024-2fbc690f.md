@@ -7,7 +7,7 @@ doi: 10.6092/issn.1971-8853/19524
 bibtex_key: Marino2024-2fbc690f
 kind: own
 topics: [generative-ai-llms-in-research, italian-electoral-communication]
-citation_count: 12
+citation_count: 17
 open_access: true
 source_url: https://doi.org/10.6092/issn.1971-8853/19524
 podcast_url: 
@@ -23,29 +23,29 @@ discovery_date:
 
 ## Summary
 
-This methodological essay documents the design and validation of an "LLMs-in-the-loop" pipeline for studying political content circulated on Facebook during the 2018 and 2022 Italian general elections. The authors embed OpenAI models at three distinct stages — a fine-tuned GPT-3 Curie binary political classifier, GPT-based embeddings feeding k-means clustering, and GPT-4-turbo cluster labeling — and argue that such fully LLM-integrated workflows require bespoke, task-specific validation protocols rather than a single overarching evaluation. Reflecting on their experience, they identify three core validation challenges: the general-purpose nature of LLMs, the highly variable granularity of LLM-generated narratives, and the difficulty of recruiting human evaluators competent enough to assess model outputs.
+This methodological essay documents the design and validation of an **LLMs-in-the-loop pipeline** for analyzing political content shared on Facebook during the 2018 and 2022 Italian general elections. Rather than treating LLMs as a single tool, the authors embed OpenAI models at three distinct stages of a five-step workflow — fine-tuning a binary political classifier, generating embeddings for clustering links, and producing descriptive cluster labels — and argue that fully LLM-integrated pipelines demand **novel, task-specific validation protocols** that differ from those designed for conventional fine-tuned transformers. Their central reflective contribution is a three-phase validation framework and a candid account of its challenges: the general-purpose nature of LLMs, the variable granularity of LLM-generated narratives, and the difficulty of recruiting human evaluators competent enough to judge model outputs.
 
 ## Key Contributions
 
-- An end-to-end, reproducible LLMs-in-the-loop pipeline (classification → embedding → clustering → labeling) applied to a non-English (Italian) political discourse corpus.
-- A three-phase, task-specific validation protocol with publicly released codebooks for cluster coherence and label accuracy.
-- Explicit articulation of three validation challenges — LLM general-purposeness, narrative granularity, and limits of human assessment — with practical mitigations.
+- An end-to-end, reproducible LLMs-in-the-loop pipeline for political discourse analysis on social media in a **non-English (Italian)** context.
+- A **three-phase, task-specific validation protocol** with publicly shared codebooks for cluster coherence and label accuracy.
+- Articulation of three core validation challenges — LLM general-purposeness, narrative granularity, and the limits of human assessment — each paired with a practical response.
 - Reusable annotation guidelines and prompt templates for researchers adopting similar workflows.
-- A methodological argument that early, competent adoption of LLMs by political communication scholars is itself a form of defense against their misuse.
+- Methodological reflection contributing to the emerging literature on repurposing generative AI for social science.
 
 ## Methods
 
-The pipeline processes 84,874 Italian-viewed URLs from the Meta URL Shares Dataset (2018 and 2022 elections), using only titles and descriptions. A fine-tuned GPT-3 Curie classifier was trained on 3,800 URLs coded by seven Italian political communication scholars (Krippendorff's α = 0.812). After comparing embedding models (ada-002, e5-mistral-7b-instruct, text-embedding-3-large) and clustering algorithms (k-means, DBSCAN, HDBSCAN, GenieClust, Kwikbucks), the authors settled on text-embedding-3-large plus Lloyd's k-means over 3,072-dimensional vectors, with Bayesian optimization (Silhouette, Hplus) selecting 199 clusters for 2018 and 198 for 2022. Clusters were labeled by GPT-4-turbo with engineered prompts and density-based sampling (~84% coverage per cluster). Validation proceeded in three phases: standard precision/recall/F1 for the classifier; pairwise cluster coherence on a 0–4 scale (plus "uncertain") by six expert coders; and cluster-label accuracy on a three-level scale across four criteria (thematic alignment, implications, content coverage, contextual alignment).
+The pipeline comprises data gathering, political classification, embedding, clustering, and cluster labeling, applied to **84,874 URLs** from the Meta URL Shares Dataset (using only titles and descriptions). A GPT-3 Curie model was fine-tuned as a binary political/non-political classifier on 3,800 URLs hand-coded by seven Italian political communication scholars (Krippendorff's α = 0.812). The authors compared several embedding models and clustering algorithms, settling on `text-embedding-3-large` (3,072 dimensions) with k-means (Lloyd's algorithm), selecting cluster counts via Bayesian optimization (Silhouette and Hplus metrics) to yield ~199 clusters per election. Cluster labels were generated via GPT-4-turbo with engineered prompts and density-based item sampling. Validation unfolded in three phases: (1) standard precision/recall/F1 for the classifier; (2) pairwise **cluster coherence** judgments by six expert coders on a 0–4 scale; and (3) **cluster-label accuracy** on a three-level scale across four criteria (thematic alignment, implications, content coverage, contextual alignment).
 
 ## Findings
 
-- Classifier performance: F1 = 0.897, precision = 0.911, recall = 0.883 on held-out data.
-- 54% of 2018 URLs (27,487) and 53% of 2022 URLs (8,308) were flagged as political.
-- text-embedding-3-large outperformed rival embedding models on internal clustering metrics for Italian political news.
-- Cluster granularity spanned broad policy domains to single news stories, motivating a multi-level coherence rubric.
-- Crowdsourced annotators (e.g., Fiverr) were rejected because LLMs surpass them on nuanced political-context tasks; PhD-level expert coders were used.
-- Labeling 397 clusters across both elections cost roughly $30 in API fees, underscoring affordability.
+- The fine-tuned classifier reached F1 = 0.897 (precision = 0.911, recall = 0.883) on held-out data.
+- It identified 54% of 2018 posts (27,487 URLs) and 53% of 2022 posts (8,308 URLs) as political.
+- `text-embedding-3-large` outperformed alternative embedding models on internal clustering metrics for Italian political news.
+- Cluster granularity varied substantially — from broad policy areas to single journalistic stories — necessitating a multi-level coherence rubric.
+- Crowdsourced annotators (e.g., Fiverr) were judged inadequate because LLMs surpass them on nuanced political-context tasks; **expert PhD-level coders** were used instead.
+- Labeling 397 clusters across both elections cost roughly $30 in API usage.
 
 ## Connections
 
-This paper sits within the methodological turn toward LLM-assisted computational social science, sharing concerns about validation, expert-vs-crowd annotation, and pipeline reliability with [[Alizadeh2026-es]], [[Le-Mens2025-qz]], and [[Tornberg2025-ir]]. Its substantive focus on Italian election discourse on Facebook links it directly to the authors' broader research program on problematic information and coordinated sharing during Italian campaigns, notably [[Giglietto2025-1765bb4f]], [[Giglietto2025-1e9a0917]], [[Giglietto2024-cbeb3f70]], [[Giglietto2023-fa71a001]], [[Giglietto2020-9d8acdd7]], and [[Giglietto2019-882f1900]]. The narrative-clustering agenda also resonates with work using LLMs to map political content and stories such as [[Votta2025-xz]] and [[Balluff2026-if]].
+This paper sits within Giglietto's broader program of Italian electoral and social-media research, extending the Facebook/URL-sharing data traditions seen in [[Giglietto2024-cbeb3f70]], [[Giglietto2025-1765bb4f]], and [[Giglietto2020-9d8acdd7]] toward LLM-assisted content analysis. Its methodological focus on validating generative-AI classification and the inadequacy of crowd workers relative to LLMs connects it to debates on LLM annotation reliability and automated coding in works such as [[Gilardi2026-hw]] and [[Alizadeh2026-es]]. It also speaks to the normative framing that competent, early scholarly adoption of LLMs can counter manipulation and disinformation, a theme shared with research on AI persuasion and political communication like [[Hackenburg2025-dj]].
