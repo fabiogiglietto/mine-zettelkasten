@@ -2,59 +2,79 @@
   {
     "slug": "coordinated-inauthentic-behavior",
     "name": "Coordinated Inauthentic Behavior",
-    "description": "Detection, monitoring and theorization of coordinated link-sharing and coordinated inauthentic networks on social media platforms, including the CooRnet/CLSB methodology, the VERA-AI Alert system, and studies of deceptive information operations (e.g. 'Zombie Internet', gambling promotion networks). This is the researcher's longest-running and most active methodological signature line.",
+    "description": "Detection and analysis of coordinated link-sharing and inauthentic network activity on social platforms, centered on the CLSB methodology and tools (CooRnet, VERA-AI Alert) the researcher co-created; this is the methodological core of his current work on disinformation monitoring.",
+    "source_signals": [
+      "_data/projects.yml",
+      "_data/publications.yml",
+      "scripts/data/bio-seed.md"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "platform-data-access-governance",
+    "name": "Platform Data Access & Governance",
+    "description": "Research on the infrastructure and politics of studying platforms: API access under the Digital Services Act, the CrowdTangle shutdown, Meta's URL Shares Dataset quirks, and comparative audits of social media research tools.",
     "source_signals": [
       "_data/publications.yml",
+      "scripts/data/bio-seed.md"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "platform-political-content-policy",
+    "name": "Platform Political Content Policy & Visibility",
+    "description": "Studies of how platform algorithmic governance (e.g., Meta's political content reduction policy) shapes visibility of political actors, partisan alignment, and journalistic quality on Facebook feeds; recent work had policy impact via EU Parliament citation and press coverage.",
+    "source_signals": [
+      "_data/publications.yml",
+      "scripts/data/news.yml",
+      "scripts/data/bio-seed.md"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "llms-in-content-analysis",
+    "name": "LLMs in Computational Content Analysis",
+    "description": "Methodological work on integrating large language models into text classification, annotation, and clustering pipelines for political communication research, including validation challenges and human-machine disagreement in coding.",
+    "source_signals": [
+      "_data/publications.yml",
+      "_data/teaching.yml"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "italian-political-communication",
+    "name": "Italian Political Communication & Elections",
+    "description": "The long-running MINE programme's core focus: mapping Italian news media coverage, partisan attention, and social media dynamics across national election cycles (2018, 2019, 2022) and institutional umbrella for the PI's research line since 2017.",
+    "source_signals": [
       "_data/projects.yml",
+      "_data/publications.yml",
       "scripts/data/bio-seed.md"
     ],
     "is_emergent": false
   },
   {
     "slug": "information-disorder-disinformation",
-    "name": "Information Disorder & Disinformation",
-    "description": "Broad conceptual and empirical work on fake news, misinformation and disinformation circulation within hybrid media systems, including the PROMPT project monitoring EU disinformation narratives and foundational taxonomy-building on misleading information.",
+    "name": "Information Disorder & Disinformation Narratives",
+    "description": "Broad study of misinformation/disinformation circulation across the hybrid media system, including fake news taxonomies, EU-funded narrative monitoring (PROMPT, vera.ai), and emerging generative-AI-driven deceptive campaigns (e.g., gambling promotion, information operations).",
     "source_signals": [
       "_data/projects.yml",
-      "_data/publications.yml",
-      "scripts/config.js"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "platform-governance-data-access",
-    "name": "Platform Governance & Research Data Access",
-    "description": "Research and policy engagement on social media platform accountability, API/data-access regimes (CrowdTangle shutdown, Meta's URL Shares Dataset, DSA-era research APIs), and critical assessment of Meta's content moderation and political content reduction policies, including the researcher's JRC/ECAT expert work under DSA Article 40(12).",
-    "source_signals": [
-      "_data/publications.yml",
-      "scripts/data/bio-seed.md"
+      "_data/publications.yml"
     ],
     "is_emergent": false
   },
   {
     "slug": "political-polarization-partisanship",
     "name": "Political Polarization & Partisanship",
-    "description": "Analysis of partisan news ecosystems, affective and insular community dynamics, algorithmic amplification of extremes, and partisan attention metrics on social media, spanning Italian, Brazilian and cross-national contexts.",
+    "description": "Analysis of affective and discursive polarization, hyperpartisan media networks, and the interplay between social and traditional media in amplifying partisan extremes, including case studies like pro-Bolsonaro networks and Five Star Movement communities.",
     "source_signals": [
       "_data/publications.yml"
     ],
     "is_emergent": false
   },
   {
-    "slug": "generative-ai-llms-in-research",
-    "name": "Generative AI & LLMs in Communication Research",
-    "description": "Methodological work on integrating large language models and generative AI into content analysis and classification pipelines for social media research, plus study of generative AI's use in deceptive persuasion campaigns and peer review.",
-    "source_signals": [
-      "_data/publications.yml",
-      "_data/teaching.yml",
-      "_data/news.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "italian-electoral-communication",
-    "name": "Italian Electoral Communication",
-    "description": "The MINE programme's core empirical focus: mapping Italian news media and social media dynamics around national elections (2018, 2022), political parallelism, hyperpartisan networks, and campaign-specific case studies (e.g. the 'Seaside Campaign').",
+    "slug": "cross-national-election-studies",
+    "name": "Cross-National Election & Campaign Studies",
+    "description": "Comparative, collaborative studies (often with AoIR/DMRC partners) of social media dynamics during elections beyond Italy—Germany, Brazil, Australia, Latin America—tracking coordinated behavior, advertising, and polarized debate.",
     "source_signals": [
       "_data/projects.yml",
       "_data/publications.yml"
@@ -62,9 +82,9 @@
     "is_emergent": false
   },
   {
-    "slug": "health-misinformation",
-    "name": "Health Misinformation & Fact-Checking",
-    "description": "Studies of problematic health information circulation on social media, including COVID-19 fact-checking acceleration tools and coordinated networks spreading health misinformation in India and Nigeria.",
+    "slug": "health-misinformation-global-south",
+    "name": "Health Misinformation in Global-South Contexts",
+    "description": "Gates Foundation-funded and related research mapping coordinated networks circulating problematic health information in India and Nigeria, and broader COVID-19 fact-checking and health-information ecosystem studies.",
     "source_signals": [
       "_data/projects.yml",
       "_data/publications.yml"
@@ -72,31 +92,11 @@
     "is_emergent": false
   },
   {
-    "slug": "cross-national-disinformation-networks",
-    "name": "Cross-National Disinformation Networks",
-    "description": "Comparative mapping of coordinated information campaigns and political advertising across countries beyond Italy, including Germany's 2021 federal election, Brazil's post-Bolsonaro digital battlefield, Nigeria, India, and Latin America more broadly.",
+    "slug": "research-service-ai-expertise",
+    "name": "Expert Service on Platform Risk & AI Policy",
+    "description": "The researcher's institutional role as independent scientific expert for the European Commission's Joint Research Centre/ECAT on systemic risks of large platforms under the DSA, and as EACEA evaluator—reflecting applied policy engagement alongside academic research.",
     "source_signals": [
-      "_data/projects.yml",
-      "_data/publications.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "social-media-engagement-metrics",
-    "name": "Social Media Engagement & Audience Metrics",
-    "description": "Research on how users interact with and are affected by platform features—reactions, reach, algorithmic governance, and engagement patterns—particularly on Facebook, including systematic reviews and partisan audience dynamics.",
-    "source_signals": [
-      "_data/publications.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "digital-methods-computational-social-science",
-    "name": "Digital Methods & Computational Social Science",
-    "description": "Foundational and pedagogical work on computational approaches to studying social and media systems—from sociocybernetics theory to social network analysis, survey recruitment via platform ads, and data-ethics—underpinning the researcher's teaching and tool development.",
-    "source_signals": [
-      "_data/teaching.yml",
-      "_data/publications.yml"
+      "scripts/data/bio-seed.md"
     ],
     "is_emergent": false
   },

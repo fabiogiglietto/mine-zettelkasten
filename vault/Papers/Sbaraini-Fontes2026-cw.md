@@ -5,7 +5,7 @@ authors: ["Giulia Sbaraini Fontes", "Sergio Splendore"]
 year: 2026
 doi: 10.1177/02673231261473432
 bibtex_key: Sbaraini-Fontes2026-cw
-topics: [ai-social-theory-trust, survey-measurement-validity]
+topics: [ai-social-theory-trust, italian-political-communication]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/02673231261473432

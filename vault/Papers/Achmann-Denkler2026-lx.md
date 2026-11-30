@@ -5,7 +5,7 @@ authors: ["Michael Achmann-Denkler", "Mario Haim", "Christian Wolff"]
 year: 2026
 doi: 
 bibtex_key: Achmann-Denkler2026-lx
-topics: [computational-political-media-influence, generative-ai-llms-in-research]
+topics: [llms-in-content-analysis, cross-national-election-studies]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2604.19489v1

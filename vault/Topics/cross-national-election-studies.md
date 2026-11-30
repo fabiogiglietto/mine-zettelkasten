@@ -1,45 +1,57 @@
 ---
 type: topic
-slug: cross-national-disinformation-networks
+slug: cross-national-election-studies
 emergent: false
 ---
 
-# Cross-National Disinformation Networks
+# Cross-National Election & Campaign Studies
 
-Comparative mapping of coordinated information campaigns and political advertising across countries beyond Italy, including Germany's 2021 federal election, Brazil's post-Bolsonaro digital battlefield, Nigeria, India, and Latin America more broadly.
+Comparative, collaborative studies (often with AoIR/DMRC partners) of social media dynamics during elections beyond Italy—Germany, Brazil, Australia, Latin America—tracking coordinated behavior, advertising, and polarized debate.
 
 ## Papers
 
+- [[Achmann-Denkler2026-lx]]
+- [[Aharoni2026-sl6f]]
+- [[Allcott2025-jb]]
 - [[Appel2026-qr]]
+- [[Bastos2025-ol]]
 - [[Beacken2026-zb]]
 - [[Bosch2024-hj]]
 - [[Bouchafra2026-ts]]
-- [[Copland2025-em]]
+- [[Bouchaud2026-np]]
+- [[Darius2026-xl]]
 - [[Eady2023-xg]]
+- [[Fenis2027-sv]]
+- [[Gaisbauer2025-by]]
 - [[Gattermann2025-yx]]
 - [[Gaw2025-ru]]
 - [[Gerard2025-br]]
+- [[Giglietto2012-32b6b551]]
 - [[Groebner2026-pc]]
 - [[Heft2021-ky]]
 - [[Humprecht2020-gd]]
 - [[Inacio-da-Silva2026-zf]]
 - [[Iris2026-pg]]
 - [[Jovanovic-Harrington2026-ze]]
-- [[Jurg2025-ur]]
 - [[Kakavand2026-kt]]
+- [[Kalsnes2025-zb]]
 - [[Kansaon2025-id]]
 - [[Keller2019-nk]]
 - [[Kim2026-br]]
+- [[Kim2026-wg]]
 - [[Klinger2023-qu]]
-- [[Kulichkina2025-sl09]]
 - [[Kulichkina2026-zk]]
 - [[Kuznetsova2025-nu]]
-- [[Makeev2026-ma]]
+- [[Larsson2026-ga]]
+- [[Luceri2025-tr]]
+- [[Lukito2026-il]]
+- [[Lukito2026-nb]]
 - [[Marino2026-slef]]
 - [[Mota2026-sl59]]
 - [[Nizzoli2020-cf]]
 - [[Oprea2025-lf]]
-- [[Poliakoff2026-fa]]
+- [[Perez-Curiel2026-ld]]
+- [[Philipp2026-tl]]
 - [[Richter2026-bt]]
 - [[Righetti2025-slf9]]
 - [[Rodarte2026-dk]]
@@ -47,23 +59,22 @@ Comparative mapping of coordinated information campaigns and political advertisi
 - [[Rossi2023-847d5a9f]]
 - [[Rossini2026-jn]]
 - [[Rossini2026-mj]]
-- [[Rothut2026-or]]
 - [[Schulte2026-df]]
+- [[Schulz2026-ts]]
 - [[Slack1783507532-sl10]]
-- [[Slack1787858551-sl4d]]
 - [[Tjaden2026-sl8e]]
-- [[Tonneau2025-bv]]
 - [[Tornberg2025-ir]]
+- [[Van_Erkel2026-mk]]
 - [[Ventura2025-sw]]
 - [[Ventura2026-yc]]
-- [[Wack2026-bt]]
-- [[Waight2025-al]]
 - [[Wang2025-zy]]
+- [[Wang2026-ub]]
+- [[Zhu2026-tn]]
 
 ## All papers (Dataview)
 
 ```dataview
 LIST FROM "Papers"
-WHERE contains(topics, "cross-national-disinformation-networks")
+WHERE contains(topics, "cross-national-election-studies")
 SORT discovery_date DESC
 ```
