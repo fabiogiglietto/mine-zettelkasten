@@ -45,6 +45,7 @@ Detection and analysis of coordinated link-sharing and inauthentic network activ
 - [[Mannocci2025-ig]]
 - [[Mannocci2026-kc]]
 - [[Minici2024-tf]]
+- [[Nascimento2026-se]]
 - [[Nizzoli2020-cf]]
 - [[Oprea2025-lf]]
 - [[Orlando2025-ul]]

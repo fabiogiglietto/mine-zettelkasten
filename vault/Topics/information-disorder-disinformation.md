@@ -23,6 +23,7 @@ Broad study of misinformation/disinformation circulation across the hybrid media
 - [[Berlinski2023-rj]]
 - [[Bosch2024-hj]]
 - [[Cazzamatta2026-lo]]
+- [[Chauchard2026-mq]]
 - [[Choi2026-bz]]
 - [[Copland2025-em]]
 - [[Costello2024-bg]]

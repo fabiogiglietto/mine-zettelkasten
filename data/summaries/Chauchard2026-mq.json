@@ -1,0 +1,38 @@
+{
+  "abstract": "The paper empirically tests widespread pre-election warnings that generative AI would flood the 2024 Indian General Election with deepfakes and destabilize democracy. Using over 5.5 million messages from 6,000+ WhatsApp groups collected through a privacy-preserving data donation program in Uttar Pradesh, the authors find that AI-generated content made up only about 1.1 percent of images and was rarely deceptive. Instead, AI was mostly used for 'phatic' labor—automating Good Morning greetings, religious iconography, and patriotic art—revealing a sharp gap between hype and ground truth. The authors argue AI adoption was constrained by technological friction, economic incentives favoring 'cheapfakes,' and user skepticism toward glossy synthetic aesthetics.",
+  "key_claims": [
+    "Predictions of a generative-AI 'tsunami' of deepfakes in the 2024 Indian election did not materialize; AI constituted only ~1.1 percent of images (recall-corrected lower bound).",
+    "Generative AI was overwhelmingly used for non-deceptive, 'phatic' social-maintenance content (greetings, devotional and patriotic imagery) rather than political manipulation.",
+    "Adoption of AI was limited by technological friction and economic incentives, with traditional 'cheapfakes' and human-generated rumors remaining more cost-effective and persuasive for political actors ('IT cells').",
+    "AI adoption mirrored existing offline power asymmetries (e.g., BJP dominance) rather than democratizing content creation, since the bottleneck is distribution, not production.",
+    "A 2024-era 'authenticity paradox' exists in which the glossy AI aesthetic triggers user skepticism and reduces virality, functioning as a low-credibility heuristic.",
+    "The real constraints on AI electoral disruption are sociological and economic, not merely technical, providing a baseline against which future upticks can be interpreted."
+  ],
+  "methods": [
+    "Large-scale privacy-preserving WhatsApp data donation using the WhatsApp Explorer tool, deployed with 3,547 recruited participants across nine districts of Uttar Pradesh during the March–July 2024 campaign.",
+    "Stratified recruitment over age, gender, caste group, and income quintile; on-device anonymization including removal of PII and automatic face blurring; only groups of four or more members donated.",
+    "Corpus of ~6,500 unique groups, 5.5 million messages, isolating ~2.1 million images for analysis, retaining forwarding metadata ('Forwarded many times' flags) to measure virality.",
+    "Multi-stage cascading detection pipeline: Gemma 3 27B open-weights first-pass filter on a 10% sample (~210,000 images) → GPT-4o verification → manual review by three expert annotators using 1–5 AI-likelihood ratings.",
+    "Direct validation of first-pass recall via an external AI-vs-real benchmark and an in-corpus audit of 1,000 discarded images; recall-corrected prevalence estimated with 95% Wilson interval.",
+    "Four-dimensional annotation framework (AI confidence, production necessity/counterfactual, thematic/rhetorical function, epistemic integrity and harm), with inter-annotator reliability reported via Fleiss' kappa and Krippendorff's alpha."
+  ],
+  "findings": [
+    "Directly detected AI prevalence was 0.7 percent, rising to ~1.1 percent after recall correction (95% Wilson interval 0.9–1.8 percent); treated as a lower bound.",
+    "Stage-1 filter recall varied by generator, from 0.98 (SDXL) and 0.96 (DALL-E 3) down to ~0.53 (Midjourney v6) and 0.49 (FLUX.1), pooling to 0.70, weakest for the most photorealistic content.",
+    "Phatic content dominated AI images (67 percent), with Art/Entertainment second (23 percent); roughly one-third of all AI images were generic Good Morning greetings.",
+    "Only 3.7 percent of AI content was explicitly 'Political' and 3.1 percent strictly 'Partisan'; 84 percent of partisan AI content favored the ruling BJP.",
+    "AI images concentrated in Religious (~50 percent), Political (31 percent), and Hindutva/BJP (25 percent) groups—roughly twice their baseline share.",
+    "AI images were less likely than non-AI images to be 'forwarded many times' and had lower peak forwarding counts, indicating reduced virality.",
+    "Misinformation and hate speech were nearly absent in the AI subset (hate speech ~1 percent); rare cases were crude 'myth-making' reusing existing tropes (e.g., 'Love Jihad') rather than novel fabrications.",
+    "AI-generated content was often conspicuously artificial (low technical quality), though this partly reflects artifact-based detection missing higher-fidelity output."
+  ],
+  "contributions": [
+    "Provides the first large-scale, privacy-preserving empirical assessment of generative AI prevalence on encrypted WhatsApp during the world's largest election.",
+    "Establishes a sociotechnical baseline for 2024-era AI use against which later electoral upticks (e.g., 2025 German and Dutch campaigns) can be interpreted.",
+    "Develops and validates a reproducible multi-stage AI image detection pipeline combining open-weights filtering, VLM verification, and expert human annotation, with explicit recall bounding.",
+    "Offers a functional taxonomy of AI content distinguishing phatic, artistic, logistical, and political uses, re-grounding the debate in material realities of friction, cost, and cultural practice.",
+    "Advances policy arguments that resources should target enduring 'cheapfake' and rumor threats rather than hypothetical deepfakes, while flagging the liar's dividend risk of alarmist discourse."
+  ],
+  "framing": "The paper positions itself against the 'enchanted determinism' narrative (Campolo and Crawford) that framed the 2024 'super election year' as an inevitable AI-driven epistemic collapse, instead drawing on the political economy of disinformation ('cheapfakes'), the anthropology of phatic labor and digital communication in the Global South, and platform-affordance theory. It intervenes in debates on generative AI, visual misinformation, and electoral integrity by shifting the unit of analysis from theoretical capability to observed empirical prevalence.",
+  "pdf_source": "drive"
+}
