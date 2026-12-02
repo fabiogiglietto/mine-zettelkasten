@@ -15,6 +15,18 @@ on:
         description: "Force a full recluster"
         type: boolean
         default: false
+      resummarize:
+        description: "Rebuild these papers' summaries + notes from full PDF text (space-separated bibtex keys); nothing else runs"
+        type: string
+        default: ""
+      social_key:
+        description: "Announce this one paper on social media (bibtex key), queued or not"
+        type: string
+        default: ""
+      social_dry_run:
+        description: "Social posts: only preview them in the ops channel, publish nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -87,7 +99,15 @@ jobs:
           # Paperpile's Classics folder PDFs (toread `_classic` papers) live in
           # their own Drive folder. Unset = not searched (harmless empty).
           CLASSICS_DRIVE_FOLDER_ID: ${{ secrets.CLASSICS_DRIVE_FOLDER_ID }}
+          # Read-only Paperpile API key: PDF text by citekey, tried before the
+          # Drive match when config.yml `paperpile.enabled`. Unset = Drive only.
+          PAPERPILE_API_KEY: ${{ secrets.PAPERPILE_API_KEY }}
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          # Ops alert for a Slack suggestion held for lack of PDF text
+          # (config.yml slack.require_pdf_for_suggestions; team fork only).
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          OPS_SLACK_CHANNEL: ${{ vars.OPS_SLACK_CHANNEL }}
+          RESUMMARIZE_KEYS: ${{ inputs.resummarize }}
         run: |
           # The OIDC assertion is single use: Anthropic burns its `jti` on the
           # first token exchange and rejects a replay with `jti_reused`. Each
@@ -109,7 +129,13 @@ jobs:
           # step's stdout open can stall step teardown. `|| true` keeps a
           # transient failure from killing the loop under `set -e`.
           ( while true; do sleep 60; OIDC_ECHO_CLAIMS=0 mint || true; done ) >/dev/null 2>&1 &
-          if [ "${{ github.event.action }}" = "pipeline-summarize" ]; then
+          if [ -n "$RESUMMARIZE_KEYS" ]; then
+            # Manual repair: only the named papers. Keys come in through env,
+            # never interpolated into the script, and are split into words.
+            read -ra keys <<< "$RESUMMARIZE_KEYS"
+            mint
+            python -m src.main resummarize "${keys[@]}"
+          elif [ "${{ github.event.action }}" = "pipeline-summarize" ]; then
             mint
             python -m src.main summarize
           elif [ "${{ github.event.schedule }}" = "0 4 * * 1" ] || [ "${{ inputs.recluster }}" = "true" ]; then
@@ -235,6 +261,63 @@ jobs:
         id: deploy_retry2
         if: steps.deploy_retry.outcome == 'failure'
         uses: actions/deploy-pages@v5
+
+      # Announce newly-added notes on Mastodon / Threads / LinkedIn / Bluesky. After the
+      # deploy on purpose: each post links to the note and the platforms cache
+      # the link preview, so the page has to be live first (the command also
+      # checks it answers 200). Not on the summarize leg — it writes no notes.
+      # A platform with no token secret is skipped; with `social.dry_run` on,
+      # nothing is published and the composed posts go to the ops channel.
+      - name: Post to social media
+        if: >-
+          github.event.action != 'pipeline-summarize'
+          && (steps.deploy.outcome == 'success' || steps.deploy_retry.outcome == 'success' || steps.deploy_retry2.outcome == 'success')
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/anthropic-oidc-jwt
+          MASTODON_ACCESS_TOKEN: ${{ secrets.MASTODON_ACCESS_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          THREADS_TOKEN_EXPIRES: ${{ vars.THREADS_TOKEN_EXPIRES }}
+          LINKEDIN_TOKEN_EXPIRES: ${{ vars.LINKEDIN_TOKEN_EXPIRES }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          OPS_SLACK_CHANNEL: ${{ vars.OPS_SLACK_CHANNEL }}
+          SOCIAL_KEY: ${{ inputs.social_key }}
+          SOCIAL_DRY_RUN: ${{ inputs.social_dry_run }}
+        run: |
+          # Fresh JWT for this process (see the Run step: the assertion is
+          # single use). A mint failure only costs the Claude-written blurb —
+          # the command falls back to the summary's abstract.
+          bash .github/scripts/mint-oidc-token.sh \
+            || echo "::warning::OIDC mint failed; social blurbs fall back to abstracts"
+          dry_run=""
+          if [ "$SOCIAL_DRY_RUN" = "true" ]; then dry_run="--dry-run"; fi
+          python -m src.main social-post $dry_run ${SOCIAL_KEY:+--key "$SOCIAL_KEY"}
+
+      # The posting ledger (state.json: which platforms each paper went to)
+      # must be committed, or the next run would announce the same papers.
+      - name: Commit social-post state
+        if: >-
+          github.event.action != 'pipeline-summarize'
+          && (steps.deploy.outcome == 'success' || steps.deploy_retry.outcome == 'success' || steps.deploy_retry2.outcome == 'success')
+        run: |
+          git add data/state.json
+          git diff --staged --quiet || git commit -m "🤖 Social posts $(date -u +%Y-%m-%dT%H:%MZ)"
+          # This push is what keeps a published post from being published
+          # again, so it must not be lost to a build leftover in the tree
+          # (--autostash) or to main moving under it (retry).
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            sleep 10
+          done
+          echo "::error::could not push the social-post ledger; the next run may repeat today's posts"
+          exit 1
 
       # Pipeline observability — alert on any failed run. Prefers the incoming
       # webhook (SLACK_WEBHOOK_URL, already used for digests), falls back to a

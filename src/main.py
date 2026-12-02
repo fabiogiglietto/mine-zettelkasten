@@ -10,6 +10,7 @@ Usage:
     python -m src.main retract <bibtex-key> --notice <doi> --date <YYYY-MM-DD>
     python -m src.main check-retractions [--apply]
     python -m src.main slack-test <bibtex-key>
+    python -m src.main social-post [--dry-run] [--key <bibtex-key>]
 
 See README.md and the implementation plan for architecture detail.
 """
@@ -150,12 +151,42 @@ def _drive_client(cfg: dict):
         return None
 
 
+def _pdf_source(cfg: dict):
+    """The PDF-text source for toread papers: Paperpile API, then Drive.
+
+    The Paperpile API looks a paper up by its citekey (the feed's join key),
+    so it needs no filename matching. It is used only when `paperpile.enabled`
+    is set in config.yml and PAPERPILE_API_KEY is in the environment; the
+    Drive client stays as the fallback (and is the only source for papers not
+    in Paperpile, such as Slack suggestions). Returns None when neither is
+    available, which means abstract-only summaries.
+    """
+    sources = []
+    if (cfg.get("paperpile") or {}).get("enabled"):
+        key = os.environ.get("PAPERPILE_API_KEY")
+        if key:
+            from .paperpile_client import PaperpileClient
+
+            sources.append(("paperpile", PaperpileClient(key)))
+        else:
+            print("WARN: paperpile.enabled but PAPERPILE_API_KEY unset — Drive only")
+    drive = _drive_client(cfg)
+    if drive is not None:
+        sources.append(("drive", drive))
+    if not sources:
+        return None
+    from .paperpile_client import ChainedPdfSource
+
+    return ChainedPdfSource(sources)
+
+
 def _pdf_text(cfg: dict, drive, paper):
     """Extracted full PDF text for `paper`, cached transiently in data/.cache/.
 
     Own publications carry an `open_access_pdf_url` (the green-OA PDF resolved
-    from ORA) and are fetched directly; toread papers use the Paperpile Drive
-    PDF. Returns None when no PDF is available.
+    from ORA) and are fetched directly; toread papers use `drive`, the source
+    built by `_pdf_source` (Paperpile API, then the Paperpile Drive folder).
+    Returns None when no PDF is available.
     """
     cache_dir = Path(_abs(cfg["paths"]["cache_dir"]))
     cache_file = cache_dir / f"{paper.bibtex_key}.txt"
@@ -179,6 +210,57 @@ def _pdf_text(cfg: dict, drive, paper):
         cache_dir.mkdir(parents=True, exist_ok=True)
         cache_file.write_text(text, encoding="utf-8")
     return text
+
+
+def _hold_pdfless_suggestions(cfg: dict, drive, papers: list, summaries_dir):
+    """Split `papers` into (to summarize, held): Slack suggestions without PDF text.
+
+    toread accepts a Slack suggestion only with its PDF, so its note must come
+    from the full text. A suggestion that still needs a summary but whose PDF
+    text cannot be found (Drive folder unset or unshared, filename mismatch) is
+    held instead of being summarized from the abstract: no summary and no state
+    entry, so the next run tries again. Active only when
+    `slack.require_pdf_for_suggestions` is set. The text fetched here is cached
+    in data/.cache, so the summarizer's own call costs nothing extra.
+    """
+    if not (cfg.get("slack") or {}).get("require_pdf_for_suggestions"):
+        return list(papers), []
+    from . import summarizer
+
+    keep, held = [], []
+    for paper in papers:
+        if (paper.is_slack_suggestion
+                and summarizer.load_summary(summaries_dir, paper.bibtex_key) is None
+                and not _pdf_text(cfg, drive, paper)):
+            held.append(paper)
+        else:
+            keep.append(paper)
+    if held:
+        keys = ", ".join(p.bibtex_key for p in held)
+        print(f"WARN: holding {len(held)} Slack suggestion(s) with no PDF text: {keys}")
+        _alert_held_suggestions(held)
+    return keep, held
+
+
+def _alert_held_suggestions(held: list) -> None:
+    """One ops message naming every held suggestion. Never raises."""
+    token = os.environ.get("SLACK_BOT_TOKEN")
+    channel = os.environ.get("OPS_SLACK_CHANNEL")
+    if not (token and channel):
+        print("  (no SLACK_BOT_TOKEN / OPS_SLACK_CHANNEL — alert not posted)")
+        return
+    from . import slack_client
+
+    lines = [
+        f":rotating_light: {len(held)} Slack suggestion(s) held: no PDF text "
+        "found, so no note was built from the abstract. Check that the PDF is "
+        "in the Slack-inbox Drive folder (named `<bibkey> - …`) and that this "
+        "repo's service account can read it. Retried on every run."
+    ]
+    for p in held:
+        link = f" (<{p.slack_permalink}|Slack>)" if p.slack_permalink else ""
+        lines.append(f"• `{p.bibtex_key}` {p.title or '(untitled)'}{link}")
+    slack_client.post_ops(token, channel, "\n".join(lines))
 
 
 def _related_keys(state: dict, paper_id: str, topics: list[str]) -> list[str]:
@@ -234,6 +316,39 @@ def digest_queued(paper, digest_scope: str) -> bool:
     return paper.is_team_submission if digest_scope == "team" else True
 
 
+def social_queued(paper) -> bool:
+    """Whether a newly-seen paper is queued for a social-media announcement.
+
+    Every new reading-list paper is, except a classic — same reasoning as the
+    #toread digest: foundational works arrive in bulk. Own publications never
+    reach this: they are processed by a separate path that sets no flag.
+    Whether anything is actually posted is decided later, by `social-post`
+    (config switch, per-platform tokens, the note being live).
+    """
+    return not paper.is_classic
+
+
+def drop_unresolved_rekeys(
+    new_papers: list, rekeys: set[str], supersedes_map: dict[str, str]
+) -> list:
+    """Drop re-keyed papers that supersede resolution did not merge.
+
+    A paper let past the exact-match dedup because it re-keys a placeholder
+    note must either supersede that note or fall back to the old skip. Kept as
+    an ordinary new paper it would get a second note and a second #toread /
+    social announcement — and a hedged or deferred verdict is enough for that.
+    It is retried next run (no state entry is written).
+    """
+    kept = []
+    for paper in new_papers:
+        if paper.bibtex_key in rekeys and paper.bibtex_key not in supersedes_map:
+            print(f"  dedup: {paper.bibtex_key} re-key not merged "
+                  f"— skipping until it is")
+            continue
+        kept.append(paper)
+    return kept
+
+
 def classify_feed_paper(entry: dict | None, new_hash: str) -> str:
     """How `update` should treat one feed paper: new / changed / tombstoned / unchanged.
 
@@ -265,13 +380,23 @@ def _resolve_supersedes(
     vault: str,
     papers_dir: str,
     summaries_dir: str,
-) -> tuple[list, dict[str, str], dict[str, str], list[tuple[str, str]]]:
+) -> tuple[
+    list, dict[str, str], dict[str, str], list[tuple[str, str]], dict[str, str]
+]:
     """Merge each new paper that is the same work as a note already in the vault.
 
-    Returns `(remaining_papers, supersedes_map, inherit_podcast, merged)`:
-    papers still to be processed normally, a `{winner_key: loser_key}` map for
-    the note frontmatter, `{winner_key: podcast_url}` for episodes inherited
-    from a superseded note, and the `(loser, winner)` pairs actually applied.
+    Returns `(remaining_papers, supersedes_map, inherit_podcast, merged,
+    inherit_announcement)`: papers still to be processed normally, a
+    `{winner_key: loser_key}` map for the note frontmatter, `{winner_key:
+    podcast_url}` for episodes inherited from a superseded note, the `(loser,
+    winner)` pairs actually applied, and `{winner_key: loser_paper_id}` for
+    winners that must not be announced again.
+
+    A winner inherits the loser's announcement when it is *not* more published
+    than the loser and the loser was already posted: that is upstream re-keying
+    the same record (a `noauthor_undated-xx` key replaced once Paperpile's
+    metadata is fixed), not a version of record, and re-announcing it would
+    post the same paper twice on #toread and every social platform.
 
     Runs *before* summarization deliberately: a paper about to become a
     tombstone must not cost a full-PDF summary first. The consequence is that
@@ -284,7 +409,7 @@ def _resolve_supersedes(
 
     sup_cfg = cfg.get("supersede", {})
     if not new_papers or not sup_cfg.get("enabled", True):
-        return new_papers, {}, {}, []
+        return new_papers, {}, {}, [], {}
 
     papers_path = Path(vault) / papers_dir
     records = supersede.load_vault_records(papers_path, Path(summaries_dir))
@@ -297,6 +422,7 @@ def _resolve_supersedes(
     supersedes_map: dict[str, str] = {}
     inherit_podcast: dict[str, str] = {}
     merged: list[tuple[str, str]] = []
+    inherit_announcement: dict[str, str] = {}
 
     for paper in new_papers:
         incoming = supersede.record_from_paper(paper)
@@ -339,6 +465,10 @@ def _resolve_supersedes(
             podcast_url = supersede.podcast_url_of(papers_path, loser.key)
             if podcast_url:
                 inherit_podcast[winner.key] = podcast_url
+            # Read before tombstoning — tombstone_state sets `slack_posted`.
+            loser_entry = state["papers"].get(loser.paper_id) or {}
+            if winner.rank <= loser.rank and loser_entry.get("slack_posted"):
+                inherit_announcement[winner.key] = loser.paper_id
             supersede.write_tombstone(papers_path, loser.key, winner)
             supersede.tombstone_state(
                 state, loser.paper_id, winner.paper_id,
@@ -374,7 +504,7 @@ def _resolve_supersedes(
             print(f"  supersede: {loser.key} filed under existing {winner.key} "
                   f"({verdict.source}: {verdict.reason})")
 
-    return kept, supersedes_map, inherit_podcast, merged
+    return kept, supersedes_map, inherit_podcast, merged, inherit_announcement
 
 
 def _prune_stale_notes(notes_dir: Path, keep: set[str]) -> list[str]:
@@ -614,7 +744,7 @@ def cmd_bootstrap(cfg: dict, args) -> int:
     )
 
     claude = _claude(cfg)
-    drive = _drive_client(cfg)
+    drive = _pdf_source(cfg)
 
     register = _build_register(cfg, claude)
     papers = _fetch_feed(cfg)
@@ -729,7 +859,7 @@ def cmd_summarize(cfg: dict, args) -> int:
     from . import summarizer, state as state_mod
 
     claude = _claude(cfg)
-    drive = _drive_client(cfg)
+    drive = _pdf_source(cfg)
     summaries_dir = _abs(cfg["paths"]["summaries_dir"])
     state = state_mod.load_state(_abs(cfg["paths"]["state_file"]))
 
@@ -744,6 +874,7 @@ def cmd_summarize(cfg: dict, args) -> int:
         if summarizer.load_summary(summaries_dir, p.bibtex_key) is None
         and not state_mod.is_inactive(state["papers"].get(p.id))
     ]
+    pending, _held = _hold_pdfless_suggestions(cfg, drive, pending, summaries_dir)
     print(f"summarize: {len(pending)} of {len(papers)} paper(s) need a summary")
     for i, paper in enumerate(pending, 1):
         print(f"  [{i}/{len(pending)}] summarize {paper.bibtex_key}")
@@ -753,6 +884,89 @@ def cmd_summarize(cfg: dict, args) -> int:
         )
         summarizer.save_summary(summary, summaries_dir, paper.bibtex_key)
     print("summarize: done")
+    return 0
+
+
+def cmd_resummarize(cfg: dict, args) -> int:
+    """Rebuild named papers' summaries and notes from their full PDF text.
+
+    For papers summarized from the abstract although a PDF exists (e.g. a Slack
+    suggestion whose PDF the Drive matcher could not find at the time). A
+    summary is otherwise never regenerated once it exists. Each key must yield
+    PDF text — there is no abstract fallback here, the point is the full text.
+    Keeps the paper's topics; updates its `pdf_source` and re-renders its note.
+    Posts nothing to #toread or social media; failed keys go to the ops
+    channel.
+    """
+    from . import summarizer, note_builder, episodes_client, state as state_mod
+
+    keys = list(dict.fromkeys(args.keys))
+    claude = _claude(cfg)
+    drive = _pdf_source(cfg)
+    summaries_dir = _abs(cfg["paths"]["summaries_dir"])
+    state_file = _abs(cfg["paths"]["state_file"])
+    state = state_mod.load_state(state_file)
+    papers = {p.bibtex_key: p for p in _fetch_feed(cfg)}
+    episodes = episodes_client.fetch_episodes(cfg["inputs"]["episodes_url"])
+    papers_dir = cfg["vault"]["papers_dir"]
+    vault = _abs(cfg["vault"]["path"])
+
+    failed = []
+    for key in keys:
+        paper = papers.get(key)
+        entry = state["papers"].get(f"bibtex:{key}")
+        if paper is None or entry is None:
+            print(f"  resummarize: {key} is not in the feed and the vault — skipped")
+            failed.append(key)
+            continue
+        if state_mod.is_inactive(entry):
+            # Merged into its published version, or retracted: its note is a
+            # stub that must never be re-rendered as a full note.
+            print(f"  resummarize: {key} is tombstoned or retracted — skipped")
+            failed.append(key)
+            continue
+        # A stale cached extraction would defeat the point: fetch afresh.
+        (Path(_abs(cfg["paths"]["cache_dir"])) / f"{key}.txt").unlink(missing_ok=True)
+        text = _pdf_text(cfg, drive, paper)
+        if not text:
+            print(f"  resummarize: {key} — no PDF text found, summary left as is")
+            failed.append(key)
+            continue
+        summary = summarizer.summarize_paper(paper, text, claude, claude.summary_model)
+        summarizer.save_summary(summary, summaries_dir, key)
+        entry["pdf_source"] = summary["pdf_source"]
+        related = _related_keys(state, paper.id, entry.get("topics", []))
+        note = note_builder.build_paper_note(
+            paper, summary, entry.get("topics", []), related,
+            episodes.get(paper.id), claude, claude.note_model,
+            kind=entry.get("kind"),
+            supersedes=entry.get("supersedes"),
+        )
+        if entry.get("notices"):
+            note = note_builder.apply_notices(note, entry["notices"])
+        note_builder.write_note(vault, papers_dir, key, note)
+        mark_processed(entry, paper.abstract, paper.id in episodes)
+        # Save after each paper so a later failure keeps the work done so far.
+        state_mod.save_state(state, state_file)
+        print(f"  resummarize: {key} rebuilt from full text ({len(text)} chars)")
+
+    print(f"resummarize: {len(keys) - len(failed)} rebuilt, {len(failed)} failed"
+          + (f": {', '.join(failed)}" if failed else ""))
+    if failed:
+        # Exit 0 regardless: a non-zero exit would skip the workflow's commit
+        # step and lose the papers that were rebuilt. Report failures instead.
+        print(f"::error::resummarize failed for: {' '.join(failed)}")
+        token = os.environ.get("SLACK_BOT_TOKEN")
+        channel = os.environ.get("OPS_SLACK_CHANNEL")
+        if token and channel:
+            from . import slack_client
+
+            slack_client.post_ops(
+                token, channel,
+                ":warning: resummarize could not rebuild from full text: "
+                + ", ".join(f"`{k}`" for k in failed)
+                + " (not in the feed/vault, or no PDF text found).",
+            )
     return 0
 
 
@@ -770,7 +984,7 @@ def cmd_update(cfg: dict, args) -> int:
     )
 
     claude = _claude(cfg)
-    drive = _drive_client(cfg)
+    drive = _pdf_source(cfg)
 
     # Post a digest of each newly-added paper to Slack only when the feature is
     # enabled in config *and* a webhook secret is present (so local runs and
@@ -830,25 +1044,47 @@ def cmd_update(cfg: dict, args) -> int:
     for k, v in state_mod.dedup_index_from_notes(Path(vault) / papers_dir).items():
         dup_index.setdefault(k, v)
     deduped = []
+    rekeys: set[str] = set()
     for paper in new_papers:
         existing = state_mod.find_duplicate(dup_index, paper.doi, paper.title)
         # Its own note is not a duplicate: a paper whose state entry was reset
         # for a rebuild still has its Papers/<key>.md on disk, and the notes
         # index would otherwise skip it as a copy of itself forever.
         if existing and existing != paper.id:
+            # A placeholder key re-minted once upstream fixed the metadata
+            # (`noauthor_undated-yy` -> `Iannucci2026-my`) is the same record,
+            # not a stray duplicate: hand it to supersede resolution so the
+            # placeholder note becomes a stub and the real key gets the note.
+            from . import supersede
+            if (supersede.is_junk_key(existing)
+                    and not supersede.is_junk_key(paper.bibtex_key)):
+                print(f"  dedup: {paper.bibtex_key} re-keys {existing} "
+                      f"— resolving as supersede")
+                rekeys.add(paper.bibtex_key)
+                deduped.append(paper)
+                continue
             print(f"  dedup: {paper.bibtex_key} duplicates {existing} "
                   f"— skipping")
             continue
         deduped.append(paper)
     new_papers = deduped
 
+    # Held suggestions get no summary, note or state entry this run, so they
+    # come back as "new" on the next one. Held before supersede resolution so
+    # no older note is merged into a paper that gets no note this run.
+    new_papers, _held = _hold_pdfless_suggestions(
+        cfg, drive, new_papers, summaries_dir
+    )
+
     # Supersede resolution: a new id may be the *published version* of a working
     # paper already in the vault (or, less often, a preprint of one). Exact-match
     # dedup above cannot see either case — the DOI and the title both move
     # between the preprint and the version of record.
-    new_papers, supersedes_map, inherit_podcast, merged = _resolve_supersedes(
+    (new_papers, supersedes_map, inherit_podcast, merged,
+     inherit_announcement) = _resolve_supersedes(
         cfg, state, new_papers, claude, vault, papers_dir, summaries_dir
     )
+    new_papers = drop_unresolved_rekeys(new_papers, rekeys, supersedes_map)
     print(f"update: {len(new_papers)} new, {len(changed_papers)} changed")
 
     summaries: dict[str, dict] = {}
@@ -891,6 +1127,10 @@ def cmd_update(cfg: dict, args) -> int:
             # and fg-zettelkasten already announces them, so the team kasten
             # posting them too would double-post in #toread.
             "slack_pending": digest_queued(paper, digest_scope),
+            # Queued for the social-media announcement (`social-post`, run
+            # after the Pages deploy). Entries without this key predate the
+            # feature and are never announced.
+            "social_pending": social_queued(paper),
             "last_processed": _now(),
         }
         # A team-mate's Slack submission: tag it `kind: team` and carry the
@@ -901,6 +1141,15 @@ def cmd_update(cfg: dict, args) -> int:
         # This paper replaced a working-paper note, now a stub pointing here.
         if paper.bibtex_key in supersedes_map:
             entry["supersedes"] = supersedes_map[paper.bibtex_key]
+        # Same record under a new upstream key: already announced, so carry
+        # the ledger over instead of queueing a second #toread / social post.
+        if paper.bibtex_key in inherit_announcement:
+            prior = state["papers"].get(inherit_announcement[paper.bibtex_key]) or {}
+            entry["slack_posted"] = True
+            entry.pop("slack_pending", None)
+            entry.pop("social_pending", None)
+            if prior.get("social"):
+                entry["social"] = dict(prior["social"])
         state["papers"][paper.id] = entry
 
     # Re-render the note for every new or changed paper. A changed paper is
@@ -1053,7 +1302,8 @@ def cmd_update(cfg: dict, args) -> int:
         # pairs of notes for one paper ended up in the vault: the same work
         # re-ingested under a second key after upstream author parsing changed.
         # They go through the same resolution as the toread feed.
-        own_new, own_supersedes, own_inherit, own_merged = _resolve_supersedes(
+        (own_new, own_supersedes, own_inherit, own_merged,
+         _own_announced) = _resolve_supersedes(
             cfg, state, own_new, claude, vault, papers_dir, summaries_dir
         )
         supersedes_map.update(own_supersedes)
@@ -1891,6 +2141,303 @@ def cmd_slack_test(cfg: dict, args) -> int:
     return 0 if ok else 1
 
 
+def _entry_age_days(entry: dict) -> float:
+    """Days since the entry was last processed (0 when never recorded)."""
+    ts = entry.get("last_processed")
+    if not ts:
+        return 0.0
+    age = datetime.now(timezone.utc) - datetime.fromisoformat(ts)
+    return age.total_seconds() / 86400
+
+
+def social_queue(
+    papers: list, state: dict, max_age_days: float, limit: int,
+    key: str | None = None, dry_run: bool = False,
+) -> list:
+    """The `(paper, entry)` pairs `social-post` should announce this run.
+
+    Split out of `cmd_social_post` so the eligibility rules are testable as
+    themselves. A paper is announced when its entry carries `social_pending`
+    (set by `update` when the paper was first seen — anything older is backlog
+    and stays silent), it is still a live note, and it is recent: a paper that
+    has waited longer than `max_age_days` (a token expired and nobody
+    re-minted it) is dropped rather than announced late. Oldest first, capped
+    at `limit` so a bulk import drips out instead of flooding the timelines.
+
+    `key` selects one paper explicitly and bypasses the pending/age rules —
+    the manual re-post path, like `slack-test`. A dry run skips papers whose
+    preview was already delivered, so each is previewed once.
+    """
+    from .state import is_inactive
+
+    queue = []
+    for paper in papers:
+        entry = state["papers"].get(paper.id)
+        if entry is None or is_inactive(entry) or paper.is_classic:
+            continue
+        if key is not None:
+            if paper.bibtex_key == key:
+                queue.append((paper, entry))
+            continue
+        if not entry.get("social_pending"):
+            continue
+        if _entry_age_days(entry) > max_age_days:
+            if not dry_run:
+                entry.pop("social_pending", None)
+                entry.pop("social_blurb", None)
+                print(f"  social: {paper.bibtex_key} waited over "
+                      f"{max_age_days:g} days — dropped from the queue")
+            continue
+        if dry_run and entry.get("social_previewed"):
+            continue
+        queue.append((paper, entry))
+    queue.sort(key=lambda pe: pe[1].get("last_processed") or "")
+    return queue[:limit]
+
+
+def cmd_social_post(cfg: dict, args) -> int:
+    """Announce newly-added notes on Mastodon, Threads, LinkedIn and Bluesky.
+
+    Runs after the Pages deploy, as its own process: a post links to the note,
+    so the note must be live first, and a failure here must never touch the
+    vault build. Always exits 0 — a rejected token is reported to the ops
+    channel, not turned into a failed run (which would page the auto-fixer for
+    something only a human can re-mint).
+    """
+    from . import slack_client, social_client, summarizer, state as state_mod
+
+    scfg = cfg.get("social") or {}
+    if not scfg.get("enabled"):
+        print("social-post: disabled in config")
+        return 0
+    dry_run = bool(getattr(args, "dry_run", False) or scfg.get("dry_run"))
+    key = getattr(args, "key", None)
+
+    # A real run posts to the platforms whose token is present. A dry run
+    # previews every platform switched on in config, so the posts can be
+    # judged before all the tokens exist — but the config-driven dry run still
+    # wants at least one token, so a fork that inherits this config and holds
+    # no secrets stays silent. An explicit --dry-run always previews.
+    active = social_client.active_platforms(cfg)
+    if getattr(args, "dry_run", False) or (dry_run and active):
+        targets = social_client.enabled_platforms(cfg)
+    else:
+        targets = [] if dry_run else active
+    if not targets:
+        print("social-post: no platform is enabled with a token — nothing to do")
+        return 0
+
+    state_file = _abs(cfg["paths"]["state_file"])
+    state = state_mod.load_state(state_file)
+
+    ops_token = os.environ.get("SLACK_BOT_TOKEN")
+    ops_channel = os.environ.get("OPS_SLACK_CHANNEL")
+
+    def notify_ops(text: str) -> bool:
+        if not (ops_token and ops_channel):
+            return False
+        return slack_client.post_ops(ops_token, ops_channel, text)
+
+    def alert_once_a_day(alert_key: str, text: str) -> None:
+        """One ops alert per subject per day — the job runs many times a day
+        and an expired token would otherwise be reported on every one."""
+        today = _now()[:10]
+        alerts = state.setdefault("social_alerts", {})
+        if alerts.get(alert_key) == today:
+            return
+        print(f"  social: {text}")
+        if notify_ops(f":warning: {text}"):
+            alerts[alert_key] = today
+            state_mod.save_state(state, state_file)
+
+    # Tokens that expire (Threads, LinkedIn: ~60 days) carry their expiry date
+    # in a repo variable; warn a week ahead so re-minting is not a surprise.
+    if not dry_run:
+        for name in targets:
+            expires = os.environ.get(social_client.PLATFORMS[name].expires_env or "")
+            if not expires:
+                continue
+            try:
+                left = (datetime.fromisoformat(expires[:10]).date()
+                        - datetime.now(timezone.utc).date()).days
+            except ValueError:
+                continue
+            if left <= 7:
+                alert_once_a_day(
+                    f"{name}-expiry",
+                    f"The {name} access token for social posts expires in "
+                    f"{max(left, 0)} day(s) ({expires[:10]}) — re-mint it and "
+                    f"update the {social_client.PLATFORMS[name].token_env} secret.",
+                )
+
+    queue = social_queue(
+        _fetch_feed(cfg), state,
+        max_age_days=scfg.get("max_age_days", 14),
+        limit=scfg.get("max_per_run", 3),
+        key=key, dry_run=dry_run,
+    )
+    if not queue:
+        if not dry_run:
+            # Persist any queue entries that just aged out.
+            state_mod.save_state(state, state_file)
+        print("social-post: nothing to announce")
+        return 0
+
+    header = social_client.post_header(scfg.get("hashtag"), scfg.get("masthead"))
+    note_label = str(scfg.get("note_label") or social_client.NOTE_LABEL)
+    site_title = cfg.get("vault", {}).get("site_title") or ""
+    summaries_dir = _abs(cfg["paths"]["summaries_dir"])
+    mastodon_cfg = (scfg.get("platforms") or {}).get("mastodon") or {}
+    instance = mastodon_cfg.get("instance") or "https://mastodon.social"
+    bluesky_cfg = (scfg.get("platforms") or {}).get("bluesky") or {}
+    limits = {}
+    if "mastodon" in targets:
+        limits["mastodon"] = social_client.mastodon_limit(instance)
+
+    # Only a platform with room for it (LinkedIn) opens with a description;
+    # without one in the targets there is nothing for Claude to write.
+    describe = any(social_client.PLATFORMS[name].describe for name in targets)
+    claude = None
+    if describe:
+        try:
+            claude = _claude(cfg)
+        except Exception as exc:  # noqa: BLE001 - there is a non-LLM fallback
+            print(f"social-post: Claude unavailable ({exc}) — "
+                  f"using summary abstracts")
+
+    # Write every description before posting anything: the federated Claude
+    # credential is minted once for this process and is short-lived, while the
+    # posting loop below waits on the note going live and on Threads.
+    descriptions: dict[str, str] = {}
+    for paper, entry in queue:
+        if not describe:
+            continue
+        cached = entry.get("social_blurb")
+        if isinstance(cached, dict):      # ledger shape before 2026-10-01
+            cached = cached.get("long")
+        # A paper picked by hand (--key) is always described afresh.
+        if cached and key is None:
+            descriptions[paper.id] = cached
+            continue
+        summary = summarizer.load_summary(summaries_dir, paper.bibtex_key)
+        if summary is None:
+            print(f"  social: no summary for {paper.bibtex_key} — "
+                  f"posting without a description")
+            continue
+        descriptions[paper.id] = social_client.social_description(
+            paper, summary, claude, getattr(claude, "assign_model", ""),
+            supersedes=bool(entry.get("supersedes")),
+        )
+        if not dry_run:
+            # Kept on the entry so a retry, or a platform that comes online
+            # later, announces the paper in the same words.
+            entry["social_blurb"] = descriptions[paper.id]
+    if not dry_run:
+        state_mod.save_state(state, state_file)
+
+    blocked: set[str] = set()   # platforms whose token was rejected this run
+    for paper, entry in queue:
+        blurb = descriptions.get(paper.id, "")
+        note_url = _note_url(cfg, paper.bibtex_key)
+        if not note_url:
+            continue
+        if not social_client.note_is_live(note_url):
+            print(f"  social: {note_url} is not live yet — "
+                  f"{paper.bibtex_key} waits for the next run")
+            continue
+        citation = social_client.apa_plain(paper)
+        posted = dict(entry.get("social") or {})
+        card_image = ""
+        if not dry_run and "bluesky" in targets and "bluesky" not in posted:
+            card_image = social_client.note_image(note_url)
+
+        if dry_run:
+            preview = [f"*Social post preview — {paper.bibtex_key}* (dry run, nothing published)"]
+            for name in targets:
+                texts = social_client.platform_texts(
+                    name, blurb, citation, note_url, header, limits.get(name),
+                    note_label,
+                )
+                platform = social_client.PLATFORMS[name]
+                for i, text in enumerate(texts):
+                    part = f" {i + 1}/{len(texts)}" if len(texts) > 1 else ""
+                    preview.append(
+                        f"*{name}{part}* ({platform.measure(text)} chars)\n"
+                        f"```{platform.display(text)}```"
+                    )
+            text = "\n\n".join(preview)
+            print(text)
+            # Remember the preview only for a queued paper: one picked by
+            # hand with --key is not waiting to be posted.
+            if notify_ops(text) and entry.get("social_pending"):
+                entry["social_previewed"] = True
+                if blurb:
+                    entry["social_blurb"] = blurb
+                state_mod.save_state(state, state_file)
+            continue
+
+        for name in targets:
+            if name in posted or name in blocked:
+                continue
+            platform = social_client.PLATFORMS[name]
+            texts = social_client.platform_texts(
+                name, blurb, citation, note_url, header, limits.get(name),
+                note_label,
+            )
+            try:
+                url = platform.post(
+                    texts,
+                    token=os.environ[platform.token_env],
+                    instance=instance,
+                    key=paper.bibtex_key,
+                    note_url=note_url,
+                    title=paper.title,
+                    author=os.environ.get("LINKEDIN_PERSON_URN", ""),
+                    user_id=os.environ.get("THREADS_USER_ID") or "me",
+                    handle=bluesky_cfg.get("handle") or "",
+                    service=bluesky_cfg.get("service")
+                    or social_client.BLUESKY_SERVICE,
+                    site=site_title,
+                    # The picture of Bluesky's link card, which it cannot
+                    # fetch for itself.
+                    image=card_image,
+                )
+                record = {"url": url, "at": _now()}
+            except social_client.SocialAuthError as exc:
+                blocked.add(name)
+                alert_once_a_day(
+                    f"{name}-auth",
+                    f"Social posts: {name} rejected its access token ({exc}). "
+                    f"Re-mint it and update the {platform.token_env} secret; "
+                    f"pending papers are posted on the next run after that.",
+                )
+                continue
+            except social_client.SocialError as exc:
+                print(f"  social: {name} failed for {paper.bibtex_key} ({exc})")
+                if not exc.first_url:
+                    continue
+                # The first post of a thread is out; record it so the retry
+                # does not publish it a second time.
+                record = {"url": exc.first_url, "at": _now(), "incomplete": True}
+            except Exception as exc:  # noqa: BLE001 - never break the run
+                print(f"  social: unexpected {name} error for "
+                      f"{paper.bibtex_key} ({exc})")
+                continue
+            posted[name] = record
+            entry["social"] = posted
+            # Persist immediately: a crash later in the run must not lead to
+            # this post being published again on the next one.
+            state_mod.save_state(state, state_file)
+            print(f"  social: posted {paper.bibtex_key} to {name}: {record['url']}")
+
+        if all(name in posted for name in targets):
+            for flag in ("social_pending", "social_blurb", "social_previewed"):
+                entry.pop(flag, None)
+            state_mod.save_state(state, state_file)
+
+    return 0
+
+
 # --- CLI ------------------------------------------------------------------
 
 
@@ -1907,6 +2454,12 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser(
         "summarize", help="pipeline stage 1: summarize new papers, then stop"
     )
+
+    p_resum = sub.add_parser(
+        "resummarize",
+        help="rebuild named papers' summaries and notes from their full PDF text",
+    )
+    p_resum.add_argument("keys", nargs="+", help="bibtex keys (without 'bibtex:')")
 
     p_update = sub.add_parser("update", help="incremental daily run")
     p_update.add_argument(
@@ -1999,6 +2552,19 @@ def build_parser() -> argparse.ArgumentParser:
         "slack-test", help="post one paper's digest to the Slack webhook"
     )
     p_slack.add_argument("bibtex_key", help="bibtex key of a paper already processed")
+
+    p_social = sub.add_parser(
+        "social-post",
+        help="announce newly-added notes on Mastodon, Threads, LinkedIn and Bluesky",
+    )
+    p_social.add_argument(
+        "--dry-run", action="store_true",
+        help="compose and print the posts without publishing anything",
+    )
+    p_social.add_argument(
+        "--key", default=None,
+        help="announce this one paper, whether or not it is queued",
+    )
     return parser
 
 
@@ -2009,6 +2575,7 @@ def main(argv=None) -> int:
     commands = {
         "bootstrap": cmd_bootstrap,
         "summarize": cmd_summarize,
+        "resummarize": cmd_resummarize,
         "update": cmd_update,
         "retract": cmd_retract,
         "check-retractions": cmd_check_retractions,
@@ -2020,6 +2587,7 @@ def main(argv=None) -> int:
         "fix-links": cmd_fix_links,
         "export-site": cmd_export_site,
         "slack-test": cmd_slack_test,
+        "social-post": cmd_social_post,
     }
     return commands[args.command](cfg, args) or 0
 
