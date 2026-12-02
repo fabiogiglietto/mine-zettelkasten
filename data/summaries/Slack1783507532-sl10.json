@@ -1,19 +1,36 @@
 {
-  "abstract": "This paper examines political advertising and coordinated behavior on social media during the run-up to the 2021 German federal elections. It investigates how political actors used advertisements and potentially coordinated activity across social media platforms in this electoral context. The study contributes to understanding the interplay between paid political messaging and coordinated online behavior in a major European election.",
+  "abstract": "This report analyzes organic and paid political communication on Facebook, Instagram, and Twitter during the six weeks leading up to the 2021 German federal election (August 16 – September 26, 2021). Drawing on advertising data, engagement metrics, and network analysis, it documents parties' Facebook ad spending and targeting, the organic engagement they achieved, and the activity of coordinated networks of pages and groups spreading political and anti-establishment content. The study also highlights persistent limitations in platform data access that constrain the detection of microtargeting, bots, and more concealed coordination strategies.",
   "key_claims": [
-    "Political advertising and coordinated behavior were notable features of the social media environment preceding the 2021 German federal elections.",
-    "Analyzing paid advertisement alongside coordinated activity offers insight into how political communication operates on social media during elections."
+    "In contrast to the 2019 European election, Die Grünen led Facebook advertising spending in 2021 (rather than the CDU), but the FDP achieved the most ad impressions by running many cheaper ads.",
+    "The AfD once again reached exceptionally high organic engagement on Facebook despite spending comparatively little on advertising, while Die Grünen led engagement on Twitter and Instagram.",
+    "Evidence of microtargeting (ads shown exclusively to women or young people) exists but is modest in scale and inconclusive, largely because platform data is too coarse to detect fine-grained targeting.",
+    "Large coordinated networks of Facebook pages and groups used Coordinated Link Sharing Behavior to amplify anti-establishment, anti-lockdown, anti-COVID19, and far-right content, and were significantly more likely to spread misinformation.",
+    "Platform data-access limitations fundamentally restrict independent researchers' ability to detect microtargeting, bot activity, and sophisticated coordination strategies."
   ],
   "methods": [
-    "Empirical analysis of social media data related to the 2021 German federal elections (specific methods not available from the abstract alone)."
+    "Identified Facebook, Instagram, and Twitter accounts of the seven main parties (AfD, CDU, CSU, DIE LINKE, FDP, DIE GRÜNEN, SPD) and their direct/list candidates from official sources.",
+    "Compiled a list of 450 political keywords (updating GESIS election-monitoring lists) to collect posts via CrowdTangle and Twitter API v2 over six weeks (Aug 16 – Sep 26, 2021).",
+    "Collected advertisements via the Facebook Ad Library API, yielding a dataset of 4,561 party/candidate accounts, 281,830 accounts sharing political content, 668,032 Facebook posts, 129,317 Instagram posts, 20,703 Facebook ads, and 1,820,156 tweets.",
+    "Used the Gini coefficient to measure concentration/inequality in ad impressions across gender and age categories, then qualitatively coded 'extreme' (100%-targeted) ads for tailored content.",
+    "Applied the CooRnet R library (implementing the Actors-Behaviors-Content ABC framework) to detect Coordinated Link Sharing Behavior from ~1,850,000 URLs, flagging accounts sharing identical links within 20 seconds.",
+    "Incorporated a NewsGuard dataset of 18 domains tracked for spreading German election misinformation to map network-misinformation connections."
   ],
   "findings": [
-    "Specific findings are not available from the abstract provided."
+    "The seven main parties spent between roughly 2.45M and 4.19M EUR on Facebook ads (13,707 ads, over 413 million impressions from 233 funding entities connected to parties); spending correlated strongly with impressions (Pearson's r = 0.75) but with large variability.",
+    "FDP ran the most ads and achieved the most impressions despite lower overall spend and the lowest average spend per ad; most ads ran in Berlin and North Rhine-Westphalia.",
+    "Ad audiences skewed toward older men for the AfD and CDU, and toward women for Die Grünen; average Gini coefficients were 0.29 (gender) and 0.48 (age), with some ads targeted solely at women or 15-34 year-olds.",
+    "Only 66% of ads targeted at young people and 25% of ads targeted at women contained content clearly tailored to those groups.",
+    "On organic engagement, the AfD dominated Facebook (~6.4M interactions; its top three pages—Alice Weidel ~1.94M, official AfD ~1.67M, Martin Sichert ~500k—led engagement), while Die Grünen led Twitter engagement (~10.7M interactions) and Instagram interactions (~2.2M).",
+    "130 coordinated networks comprising 593 accounts (564 Facebook, 29 Instagram) were detected; most parties and some established publishers (e.g., Focus, Tag24) used coordinated link sharing.",
+    "The largest network was an anti-establishment one (130 entities, 3,765 coordinated shares, ~400,000 subscribers, over 3M interactions including 822,000 shares) that shared conspiracy, Reichsbürger, anti-vaccination, and far-right content, interconnected with AfD fan groups.",
+    "Coordinated entities were significantly more likely (+32%) to share misinformation domains; the anti-establishment network shared 14 of 18 NewsGuard-flagged domains, with Russia Today (de.rt.com) and epochtimes.de the most frequently shared."
   ],
   "contributions": [
-    "Provides an examination of political advertisement and coordinated behavior in the context of the 2021 German federal elections.",
-    "Adds to the literature on coordinated inauthentic or coordinated online behavior in European electoral settings."
+    "Provides an empirical, mixed-methods audit of paid and organic political communication across three platforms during the 2021 German federal election.",
+    "Extends and updates prior German microtargeting and AfD social-media research (Hegelich & Serrano) to the 2021 context, confirming continuities and noting shifts.",
+    "Applies and demonstrates the CooRnet/ABC-framework approach to detect Coordinated Link Sharing Behavior and its link to misinformation in a new national electoral context.",
+    "Documents concrete platform data-access limitations and argues for new forms of collaboration among researchers, regulators, and social media companies."
   ],
-  "framing": "The paper is situated within research on political communication, social media influence, and coordinated behavior in the context of democratic elections.",
-  "pdf_source": "abstract_only"
+  "framing": "The study is positioned within research on political communication, computational social science, and disinformation studies, particularly literatures on microtargeting, coordinated inauthentic behavior, populist and far-right online campaigning, and the ABC (Actors-Behaviors-Content) framework. It frames social media electoral communication as a site of transparency and democratic concern shaped by platform affordances and constrained by limited data access.",
+  "pdf_source": "drive"
 }

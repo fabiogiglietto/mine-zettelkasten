@@ -1,22 +1,41 @@
 {
-  "abstract": "This paper examines online firestorms as complex collective phenomena that can arise from diverse sociological and technical processes despite appearing superficially similar. It uses the case of a pro-Vietnam firestorm targeting the Facebook 'digital embassy' of China in Italy during the COVID-19 pandemic to argue that firestorms should be understood not only as marketing-related reputational crises but also as forms of coordinated political digital protest. The study broadens conceptual understanding of online collective behavior by revealing the multiple underlying dynamics behind such events.",
+  "abstract": "This paper argues that online firestorms, usually studied as marketing-related reputational crises, can also be understood as coordinated political protests. Using the 'digital sit-in' as a sensitizing concept, the author reframes firestorms within social movement and coordinated-behavior scholarship. The argument is illustrated through a case study of a March 2020 firestorm by pro-Vietnam activists targeting the Facebook page of the Chinese embassy in Italy, which had posted a COVID-19 solidarity image containing a contested map of the South China Sea. The study uses digital and computational methods to show how the event resulted from strategic, networked mobilization rather than spontaneous consumer outrage.",
   "key_claims": [
-    "Seemingly similar online collective behaviors, such as firestorms, can be driven by fundamentally different sociological and techno-communicative processes.",
-    "Online firestorms should not be conceived solely as marketing-related reputational crises, but also as coordinated political digital protests.",
-    "Understanding the underlying dynamics of firestorms reveals their multifaceted nuances rather than treating them as a uniform phenomenon."
+    "Online firestorms are commonly framed as brand/PR reputational crises, but they can equally function as legitimate, coordinated digital protests.",
+    "The 'digital sit-in' concept (borrowed from DDoS/hacktivism and offline sit-in literature) usefully redirects attention to the understudied protest functions of firestorms.",
+    "Synchronization and message repetition in firestorms serve multiple purposes: algorithmic manipulation/visibility, symbolic 'choreography' of protest, and emergent effects of rapid network diffusion.",
+    "The collective behind firestorms is heterogeneous (grassroots users, bots, hybrid and centrally controlled accounts), so attributing an event to a single actor type oversimplifies the phenomenon.",
+    "PR-oriented mitigation strategies (apologies, empathy, compensation) are ineffective for politically motivated firestorms or those involving automated actors.",
+    "Media visibility and public attention—central goals for protesters—are more analytically important than brand/economic impact when firestorms are viewed as protest.",
+    "Some firestorms are transnational, a dimension overlooked in existing firestorm research."
   ],
   "methods": [
-    "Case study of a specific online firestorm: a pro-Vietnam attack on the Facebook page (digital embassy) of China in Italy during the pandemic",
-    "Analysis of online collective behavior on Facebook (further methodological detail not available from the abstract)"
+    "Theoretical review integrating firestorm literature with scholarship on online social movements and coordinated social media behavior, using Blumer's notion of a 'sensitizing concept'.",
+    "Single illustrative case study of the pro-Vietnam firestorm on the Chinese embassy in Italy's Facebook page (March 2020).",
+    "Facebook page-level data collected via CrowdTangle; user comments (N = 97,195) on the targeted post collected via FacePager.",
+    "Time-series peak analysis of comment surges and frequency analysis of Facebook emotional reactions (e.g., Angry reactions).",
+    "CrowdTangle 'link' API endpoint search to identify other posts/pages mentioning the targeted post, mapping the networked diffusion structure.",
+    "Text mining and frequency analysis (quanteda) to detect repeated messages and hashtags identifying coordination/choreography.",
+    "Manual review of a random sample of commenter profiles (N = 150) to assess participant demographics.",
+    "Analysis of Vietnamese and Italian media articles to assess cross-media impact; all computation and analysis done in R."
   ],
   "findings": [
-    "The examined firestorm functioned as a coordinated political digital protest rather than a conventional marketing reputational crisis (further specific findings not available from the abstract)"
+    "The triggering post drew 97,195 comments versus a pandemic-period average of 1,573, and 79,592 Angry reactions (85% of reactions, versus a 2% page average).",
+    "Comments showed clear coordination: thousands of identical copied-and-pasted messages, shared hashtags and memes, some retaining quotation marks, concentrated in a short time window (peaking around March 17, 2020).",
+    "Mobilization was connective and organizationally enabled: pro-Vietnam Facebook pages/groups (e.g., 'Trường Sa – Hoàng Sa là của Việt Nam' ~90k likes; 'Chính Trị Việt Nam' ~550k likes) circulated calls to action and ready-to-copy messages, amplified by figures such as singer Nathan Lee.",
+    "The embassy page gained relevance during the pandemic (followers rose 208%, from 45,739 to 141,011, between March 8-15, 2020); the firestorm reportedly caused a temporary page shutdown on March 17.",
+    "Most sampled participants appeared to be Vietnamese/pro-Vietnam, but fabricated profiles made it impossible to cleanly separate grassroots activity from astroturfing.",
+    "The protest gained limited and sometimes negative coverage in Vietnamese media (framing attacks on an Italian artist as cyberbullying) and went largely unnoticed by Italian/international press, so it failed as a reputational attack.",
+    "Despite limited external impact, the event likely served the internal sociological function of reinforcing nationalist, anti-China identity and solidarity among participants."
   ],
   "contributions": [
-    "Expands the dominant marketing-oriented perspective on online firestorms to include political digital protest as a driver",
-    "Highlights the multiple sociological and techno-communicative processes that can underlie collective online behaviors",
-    "Provides an empirical case linking geopolitical tensions (China, Vietnam, Italy) with online collective action during the pandemic"
+    "Reframes online firestorms from a primarily marketing/PR phenomenon into a form of coordinated political protest, bridging firestorm literature with social movement and coordinated-behavior scholarship.",
+    "Applies the 'digital sit-in' as a sensitizing concept to foreground the protest functions of firestorms without proposing new terminology.",
+    "Theorizes the multifunctional role of synchronization and repetition (strategic/algorithmic, symbolic/choreographic, and emergent/network-driven).",
+    "Highlights the heterogeneous and ambiguous composition of firestorm participants and the risk of false dichotomies between grassroots and astroturfed protest.",
+    "Demonstrates, via an empirically detailed transnational case, how networked affordances and ready-to-copy messages lower participation costs and enable mass mobilization.",
+    "Shows limits of existing firestorm mitigation strategies for political and bot-driven firestorms, calling for new approaches."
   ],
-  "framing": "The paper situates itself within the study of online collective behavior and digital protest, engaging with and challenging the prevailing marketing/reputational-crisis framing of online firestorms by reframing them through a sociological and political-communication lens.",
-  "pdf_source": "abstract_only"
+  "framing": "The paper positions itself within digital sociology and social movement studies, integrating research on connective action (Bennett & Segerberg), coordinated inauthentic behavior/astroturfing, and the marketing/PR firestorm literature. It frames firestorms through Castells' notions of networked power and counter-power and uses the 'digital sit-in' concept to argue for a more nuanced reading of online collective behavior beyond superficially similar digital traces.",
+  "pdf_source": "drive"
 }

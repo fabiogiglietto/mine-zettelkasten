@@ -1,26 +1,36 @@
 {
-  "abstract": "This chapter theorizes social network sites (SNSs) as 'networked publics,' arguing that they function simultaneously as the spaces constructed through networked technologies and the imagined communities that emerge from the intersection of people, technology, and practice. boyd examines the structural properties (affordances) that distinguish networked publics from unmediated publics and analyzes the dynamics that arise from these affordances, drawing out implications for how people navigate social life online.",
+  "abstract": "This book chapter develops a theoretical framework for understanding social network sites as 'networked publics'—publics restructured by networked technologies that function simultaneously as a technologically constructed space and as an imagined collective of people. Drawing on over six years of ethnographic research, danah boyd argues that the properties of bits (as distinct from atoms) create distinct structural affordances that configure how people engage with these environments. She maps four affordances (persistence, replicability, scalability, searchability) and three resulting dynamics (invisible audiences, collapsed contexts, blurring of public and private), arguing these reshape everyday social life well beyond the digital domain.",
   "key_claims": [
-    "Social network sites are best understood as a genre of 'networked publics' rather than merely as technological tools.",
-    "Networked publics are shaped by distinctive structural affordances that alter the nature of public interaction compared to face-to-face publics.",
-    "These affordances produce predictable dynamics that participants must negotiate as they engage in social life on SNSs.",
-    "Understanding these properties has important implications for privacy, self-presentation, and social interaction in mediated environments."
+    "Social network sites are best understood as a genre of 'networked publics'—publics restructured by networked technologies that are both a constructed space and an imagined collective of people, technology, and practice.",
+    "The underlying 'architecture' of networked publics, built from bits rather than atoms, introduces affordances that do not determine behavior but configure the environment and shape participation.",
+    "Four affordances—persistence, replicability, scalability, and searchability—emerge from the properties of bits and distinguish networked publics from other publics.",
+    "Three dynamics—invisible audiences, collapsed contexts, and the blurring of public and private—arise from these affordances and are conditions participants must regularly negotiate.",
+    "These affordances and dynamics are amplifications of phenomena earlier recognized in broadcast media, but are now generally experienced across broad populations as part of everyday life.",
+    "Privacy is not dead but in transition, and public/private should be rethought beyond binary conceptions as people develop strategies to regain control.",
+    "Networked publics reproduce existing social and political inequalities rather than automatically democratizing participation; scalability depends on underlying social structure, not just the properties of bits."
   ],
   "methods": [
-    "Conceptual and theoretical analysis synthesizing prior scholarship on publics, mediation, and social network sites.",
-    "Development of a framework distinguishing the technical/spatial and the social/community dimensions of networked publics.",
-    "Articulation of key affordances and their resulting social dynamics as an analytic lens."
+    "Ethnographic study of social network sites (primarily MySpace and Facebook) conducted over more than six years, including earlier work on American teenagers (boyd 2008 dissertation 'Taken Out of Context').",
+    "Conceptual and theoretical synthesis drawing on scholarship from media and cultural studies, political theory, and science and technology studies.",
+    "Analysis of specific platform features—profiles, Friends lists, public commenting tools (e.g., Facebook's Wall, MySpace Comments), and stream-based updates/status updates/bulletins—as architectural elements."
   ],
   "findings": [
-    "Networked publics are characterized by affordances such as persistence, replicability, scalability, and searchability of content.",
-    "These affordances give rise to dynamics including invisible audiences, collapsed contexts, and the blurring of public and private boundaries.",
-    "Participants develop strategies and social practices to manage the challenges introduced by these affordances."
+    "Profiles serve as both sites of self-representation ('writing oneself into being') and loci of interaction, where participants lack full control because others contribute content.",
+    "Friends lists function as the articulation of an 'imagined audience' or intended public rather than a list of closest intimates; most participants include their whole social world, and excluding power-holders (parents, bosses, teachers) is often more socially costly than inclusion.",
+    "Public commenting is a form of social grooming and a performance of social connection before a broader audience, even when individual messages appear mundane.",
+    "Persistence means expressions are archived 'persistent-by-default, ephemeral-when-necessary,' complicating interpretation when content is consumed outside its original context.",
+    "Replicability erases the distinction between original and copy and allows undetected alteration, raising questions of authenticity and 'aura.'",
+    "Scalability offers the possibility—not the guarantee—of visibility, and what scales is often what the collective amplifies (the funny, crude, embarrassing) rather than what individuals intend.",
+    "Collapsed contexts force people (illustrated by Meyrowitz's account of Stokely Carmichael) to address disparate audiences simultaneously without the ability to segment rhetorical styles.",
+    "Teens are often better prepared than adults to navigate networked publics, and participants develop strategies to manage these social complexities."
   ],
   "contributions": [
-    "Provides a widely adopted theoretical vocabulary (affordances and dynamics) for analyzing social network sites as networked publics.",
-    "Bridges media studies, sociology, and internet research by reframing SNSs within the longer tradition of theorizing publics.",
-    "Offers a framework applicable to questions of privacy, identity, and youth participation in mediated environments."
+    "Articulates a coherent, reusable analytic framework of four affordances and three dynamics for studying networked publics and social network sites.",
+    "Extends Mizuko Ito's concept of 'networked publics' by foregrounding how networked media restructure publics as both space and collective.",
+    "Connects the bits-versus-atoms 'architecture' perspective (Mitchell, Lessig, Negroponte) to empirical social practice on social network sites.",
+    "Introduces and develops concepts such as the 'imagined audience' and 'collapsed contexts' that became influential in social media scholarship.",
+    "Reframes privacy as in transition rather than dead, advocating study of users' strategies for negotiating control."
   ],
-  "framing": "The chapter situates itself within media and internet studies as well as sociological theory on publics and public life, extending the concept of publics into networked, technologically mediated contexts.",
-  "pdf_source": "abstract_only"
+  "framing": "The chapter positions itself at the intersection of media/cultural studies theories of publics and audiences (Livingstone, Warner, Fraser, Jenkins, Ito), political theory of the public sphere (Habermas, Arendt), and the science-and-technology-studies view that 'code is law' and architecture shapes practice (Mitchell, Lessig, Meyrowitz). It builds explicitly on Meyrowitz's analysis of broadcast media's effects on social behavior, extending that lineage to digitally networked environments.",
+  "pdf_source": "drive"
 }

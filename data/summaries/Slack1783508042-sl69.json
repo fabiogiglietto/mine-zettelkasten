@@ -1,26 +1,32 @@
 {
-  "abstract": "This edited volume examines how social network sites shape and are shaped by contemporary practices of identity, community, and culture. Bringing together scholars across communication and media studies, it explores how individuals present the self, build social connections, and negotiate cultural meaning within networked digital environments. The collection situates social network sites as central to understanding sociality in the early 21st century.",
+  "abstract": "This edited volume brings together interdisciplinary scholarship on how people present themselves, connect, and form communities and cultures through social network sites (SNS). Opening with a keynote by network scientist Albert-László Barabási on the organizing principles of networks, the collection spans communication theory, sociability patterns, and the civic, professional, and cultural uses of SNS. It aims to develop new theory and research on online self-presentation, social connection, privacy, social capital, and political engagement in the digital age.",
   "key_claims": [
-    "Identity in networked environments is performed and managed through the affordances of social network sites rather than being a fixed attribute.",
-    "Social network sites reconfigure notions of community, blending online and offline social ties.",
-    "Culture on social network sites emerges through everyday practices of self-presentation and social interaction.",
-    "The 'networked self' is a productive conceptual lens for understanding contemporary sociality."
+    "Social network sites reconfigure self-presentation, community, and cultural participation, warranting dedicated interdisciplinary theory and research.",
+    "Many networks—social, technological, and biological—share fundamental organizing laws, including scale-free structure, small-world distances, and hub emergence through growth and preferential attachment (Barabási keynote).",
+    "New communication technologies blur the traditional divide between mass, interpersonal, and peer communication, demanding synthetic 'masspersonal' or convergent approaches (Walther et al. chapter).",
+    "Peer-generated content on Web 2.0 platforms (ratings, comments, wall postings) exerts measurable social influence on perceptions of credibility, attractiveness, and public sentiment.",
+    "Self-presentation online is shaped by interpersonal motivations such as anticipated future conversation ('communicatory utility') and by group identification dynamics made salient by anonymous online settings."
   ],
   "methods": [
-    "Edited collection of scholarly essays from multiple contributors in communication and media studies.",
-    "Draws on theoretical analysis and interdisciplinary perspectives on digital media.",
-    "Synthesizes empirical and conceptual studies of social network site use (based on stated scope)."
+    "Edited collection of conceptual essays, literature reviews, and empirical studies from scholars across communication, sociology, information science, law, and computer science.",
+    "Network-science exposition using empirical network maps (World Wide Web, Internet routers, Hollywood actor collaborations, protein-interaction and metabolic networks, mobile-phone call records of ~10 million users) and mathematical models (Erdős–Rényi random networks, power-law/scale-free models, preferential attachment, fitness, Bose–Einstein condensation).",
+    "Review and research-agenda construction on mass/interpersonal/peer convergence, drawing on prior CMC studies and theories (SIDE model, two-step flow, functional perspective on information-seeking).",
+    "Discussion of experimental and survey evidence on online discussion, PSAs, recommender systems (eBay, RateMyProfessor.com), news comments, and Facebook profiles."
   ],
   "findings": [
-    "Self-presentation online is an ongoing performative and relational process shaped by platform design and audience.",
-    "Community formation on social network sites operates through networked rather than bounded structures.",
-    "Cultural expression and identity work are deeply intertwined in networked digital spaces."
+    "Real-world networks follow power-law (scale-free) degree distributions dominated by a few hubs, unlike the Poisson distribution predicted by random-network models.",
+    "Scale-free networks are robust to random node failures but highly vulnerable to targeted attacks on hubs; small-world distances scale with the logarithm of network size.",
+    "Information spreads more slowly in empirically weighted networks because strong ties cluster within communities and weak ties are rarely used—yielding a 'weakness of weak and strong ties,' with new information arriving via intermediate ties.",
+    "Online peer comments and ratings influence attitudes, perceived credibility and attractiveness, and perceptions of public opinion, sometimes overriding profile owners' self-disclosures (e.g., Facebook wall postings).",
+    "Online (CMC) discussion of media messages can differ in effect from face-to-face discussion, with anonymous group settings intensifying conformity to normative positions.",
+    "Users often rely on search-engine rankings and peer recommendation systems rather than articulated credibility criteria when evaluating online information."
   ],
   "contributions": [
-    "Establishes 'the networked self' as a framing concept for studying identity and sociality online.",
-    "Assembles interdisciplinary scholarship to map identity, community, and culture on social network sites.",
-    "Provides a foundational reference point for subsequent research on social media and networked publics."
+    "Establishes an interdisciplinary foundation and shared vocabulary for studying identity, community, and culture on social network sites.",
+    "Integrates network-science principles with social and communication theory as a framing lens for online sociality.",
+    "Advances a research agenda for 'technology convergence' bridging mass, interpersonal, and peer communication processes.",
+    "Synthesizes empirical evidence on peer influence, social capital, self-presentation, and civic engagement on SNS into a single reference volume."
   ],
-  "framing": "The volume positions itself within communication, media, and internet studies, engaging debates on self-presentation, networked publics, and digital sociality to argue that the self is increasingly understood as networked.",
-  "pdf_source": "abstract_only"
+  "framing": "The volume positions itself at the intersection of communication theory, network science, and social-psychological study of digital media, responding to long-standing calls to bridge the mass/interpersonal divide. It frames the 'networked self' as a subject whose identity and social connections are constituted through the affordances and structural laws of networked publics.",
+  "pdf_source": "drive"
 }

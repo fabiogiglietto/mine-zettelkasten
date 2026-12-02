@@ -1,32 +1,32 @@
 {
-  "abstract": "This book chapter argues that social media platforms have privatized the public sphere by owning and algorithmically governing the spaces where public discourse flows, creating systemic risks for contemporary democracies. The authors contend these harms fall disproportionately on the Global South, where weak regulatory infrastructure amplifies asymmetries of power between transnational platforms and nation-states. Drawing on the Brazilian case—especially the failed 'Fake News Bill' (PL 2630)—and comparative Latin American examples, the chapter links platformization, datafication, and data colonialism to threats against digital sovereignty and democratic participation.",
+  "abstract": "This book chapter argues that social media platforms have privatized the public discourse that modern democracies depend on, concentrating control of the public sphere in a few private companies governed by algorithmic rules and supranational interests. The authors contend that this 'privatization of public discourse' generates systemic risks to democracy, and that these risks fall most heavily on the Global South, where regulatory infrastructure is weak and power asymmetries are amplified. Drawing on the Brazilian context and comparative Latin American cases, they examine how platformization intersects with digital sovereignty and data colonialism.",
   "key_claims": [
-    "Social media platforms have privatized the public sphere by centralizing formerly decentralized online communication under a few private companies that own and curate public discourse through algorithmic governance.",
-    "This 'privatization of public discourse' subjects national public debate to supranational (mostly US-based) private rules, generating systemic risks to democracy.",
-    "The harms are especially severe in the Global South, where the lack of regulatory infrastructure deepens existing asymmetries of power and enables data colonialism.",
-    "Platforms act not merely as owners of communicative infrastructure but as controllers of public discourse, capable of promoting campaigns against regulation that threatens their interests.",
-    "Digital sovereignty—a state's ability to regulate platforms within its territory—is essential for holding platforms accountable and fostering healthier political participation."
+    "Social media platforms have co-opted and privatized the public sphere, becoming owners of communication infrastructure and governors of public discourse through algorithmic curation.",
+    "The privatization of public discourse creates systemic risks to democracy, including echo chambers, polarization, disinformation, toxicity, and the erosion of political participation and deliberation.",
+    "These harms are disproportionately severe in the Global South, where weak regulatory infrastructure amplifies asymmetries of power and control relative to platform-hosting countries.",
+    "Platform power over public discourse constitutes a form of 'private sovereignty' and 'data colonialism', yet platforms remain legally situated mainly in the US and subject chiefly to its laws.",
+    "Platforms actively leverage their control of the public sphere to lobby and campaign against regulation that threatens their interests, as demonstrated by the Brazilian 'Fake News Bill' case.",
+    "Digital sovereignty is essential for ensuring platforms comply with national laws and are held co-responsible for the content and data circulating within their structures."
   ],
   "methods": [
-    "Conceptual and theoretical synthesis of literature on the public sphere, political participation, platformization, and digital sovereignty.",
-    "Case study analysis drawing on existing literature and the Brazilian context, including the 2022 election disinformation and the attempted coup.",
-    "Documentary analysis of platform lobbying against regulation, including author-captured screenshots (Figures 2.1 and 2.2) of Google and Meta ads opposing Brazil's 'Fake News Bill' (PL 2630).",
-    "Comparative reference to Latin American regulatory cases, notably Argentina's data protection law debates (LDPD) and Meta's involvement."
+    "Conceptual and theoretical literature review synthesizing scholarship on the public sphere, political participation, platformization, and digital sovereignty.",
+    "Qualitative case study analysis centered on the Brazilian context, especially the PL 2630 ('Fake News Bill') regulatory debate and the 2022 elections and attempted coup.",
+    "Comparative reference to Latin American cases, notably Argentina's Personal Data Protection Law (LPDP) debates and platform responses.",
+    "Documentary evidence including screenshots of Google and Meta (Facebook/Instagram) advertisements opposing Brazilian regulation (Figures 2.1 and 2.2)."
   ],
   "findings": [
-    "The evolution from decentralized internet protocols to centralized social media platforms shifted mediation power to a few private companies whose algorithms determine visibility of content.",
-    "Algorithmic governance fosters echo chambers, polarization, radicalization, and the circulation of toxicity and disinformation, fragmenting the collective public sphere.",
-    "In Brazil, Google (using its search homepage) and Meta (via Facebook/Instagram ads) ran campaigns framing PL 2630 as censorship, which divided public opinion and stalled the bill; courts ordered the removal of these messages.",
-    "In Argentina, Meta engaged more subtly through policy papers and stakeholder influence to oppose stricter data protection amendments.",
-    "Data operates as a form of capital, and cross-border data storage and third-party sharing produce data sovereignty problems and data colonialism, disadvantaging Global South nations that supply data as 'colonies'.",
-    "Global North jurisdictions (US, EU, and to some extent China) have gained regulatory leverage via instruments like the GDPR and proposed ADPPA, while Global South states remain largely unable to enforce their laws on platforms."
+    "During Brazil's congressional debate over PL 2630, Google (including its homepage) and Meta ran advertising campaigns framing the bill as censorship, which helped divide public opinion and stall the legislation until courts ordered their removal.",
+    "In Argentina, Meta engaged in policy papers and stakeholder influence against stricter data protection amendments, though with a less aggressive public campaign than in Brazil.",
+    "Algorithmic governance fragments the collective public sphere into echo chambers, reinforcing clustering of similar views and fostering affective and ideological polarization and radicalization.",
+    "Latin American countries led early digital sovereignty initiatives in the 2000s but subsequently cut investment in local data infrastructure, leaving states themselves dependent on big tech companies.",
+    "Platforms act not merely as neutral infrastructure owners but as active controllers of public discourse, promoting campaigns against political decisions they oppose."
   ],
   "contributions": [
-    "Introduces and develops the concept of the 'privatization of public discourse' to describe platforms' control over what discourse is made visible or hidden.",
-    "Extends the systemic-risk and public-sphere debates to a Global South perspective, centering Brazil and Latin America.",
-    "Documents concrete instances of platform lobbying against national regulation as evidence of platforms' structural and discursive power.",
-    "Connects the concepts of digital sovereignty, platform neutrality, and data colonialism into a framework for assessing platform threats to democratic governance."
+    "Articulates and names the concept of the 'privatization of public discourse' as a framework linking platformization, datafication, and data colonialism.",
+    "Centers the Global South, particularly Brazil, in debates largely dominated by Global North cases such as Brexit and US elections.",
+    "Connects the concept of systemic risk (from economics) to democratic stability under platform-dominated public spheres.",
+    "Provides concrete documented evidence of platform lobbying and advertising campaigns against national regulation in Latin America."
   ],
-  "framing": "The chapter situates itself within critical platform studies and political communication, engaging Habermas's theory of the public sphere and its digital transformation (Staab & Thiel; Papacharissi), alongside surveillance capitalism (Zuboff), platform governance (Gillespie; van Dijck), and data colonialism (Couldry & Mejias; Ricaurte). It positions this literature—largely developed around the Global North—as inadequate to the asymmetric power relations experienced by Global South democracies.",
+  "framing": "The chapter positions itself within media and communication studies and digital democracy scholarship, building on Habermas's theory of the public sphere and critiques of its structural transformation (Staab & Thiel), and engaging platform studies (Gillespie, van Dijck, Poell & de Waal), surveillance capitalism (Zuboff), and data/digital colonialism literatures (Couldry & Mejias, Ricaurte, Pinto). It explicitly frames its intervention as a Global South corrective to a predominantly Global North debate on platforms and democracy.",
   "pdf_source": "drive"
 }
