@@ -146,6 +146,10 @@ slack:
   digest_scope: "team"
   # Team papers never get a research-radio episode — post immediately.
   episode_wait_days: 0
+  # A Slack suggestion is accepted upstream (mine-toread) only with its PDF,
+  # so its note must come from the full text: one whose PDF text cannot be
+  # found is held (no abstract-only summary) and reported in the ops channel.
+  require_pdf_for_suggestions: true
 
 own_publications:
   # Fabio's own papers, processed by `update` as a second source alongside the
