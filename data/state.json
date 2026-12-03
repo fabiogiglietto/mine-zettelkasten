@@ -5282,19 +5282,16 @@
     },
     "bibtex:noauthor_undated-yy": {
       "note_path": "Papers/noauthor_undated-yy.md",
-      "topics": [
-        "coordinated-inauthentic-behavior",
-        "computational-social-media-methods"
-      ],
+      "topics": [],
       "assign_fp": "f6a9065fee997184c64e89d695ae4179e25d454b7d7e07bacc2ea6b6e9ca9090",
       "doi": "",
       "title": "Statistical detectability of coordination",
       "pdf_source": "abstract_only",
       "content_hash": "87ac422f191360f0aeb2c653debe33d36723ca69f76a50c9f102b33af2e907d9",
       "podcast_linked": false,
-      "slack_posted": false,
-      "slack_pending": false,
-      "last_processed": "2026-11-03T20:51:50.050551+00:00"
+      "slack_posted": true,
+      "last_processed": "2026-12-03T04:30:02.429866+00:00",
+      "superseded_by": "bibtex:Iannucci2026-my"
     },
     "bibtex:Tiggemann2020-sl44": {
       "note_path": "Papers/Tiggemann2020-sl44.md",
@@ -5643,10 +5640,27 @@
       "slack_posted": false,
       "slack_pending": false,
       "last_processed": "2026-12-02T02:14:33.024664+00:00"
+    },
+    "bibtex:Iannucci2026-my": {
+      "note_path": "Papers/Iannucci2026-my.md",
+      "topics": [
+        "coordinated-inauthentic-behavior"
+      ],
+      "assign_fp": "d66bffcf6612f2d28c2ab2506a7025ae5d088f1c07626f61829a27c0123d57aa",
+      "doi": "",
+      "title": "Statistical Detectability of Coordination",
+      "pdf_source": "drive",
+      "content_hash": "6c87f83f73bd46d2354c363b1c2c6391338bec9fb95c8bf6a5806da941585387",
+      "podcast_linked": true,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-03T04:31:00.637071+00:00",
+      "supersedes": "noauthor_undated-yy"
     }
   },
   "last_full_cluster": "2026-11-30T15:19:45.205118+00:00",
-  "papers_since_cluster": 2,
+  "papers_since_cluster": 3,
   "register_signals_hash": "c327b21775e64aa7f8bb3ec53bf5ea949f6bcdd5c3537b9c7ca2311e96eeb776",
   "emergent_fp": "7ddcb4b0ff7b7990a4b2ad30fddf237713cf30f4ca2cf712d46c9d75cd08f924",
   "structure_fps": {
@@ -5681,6 +5695,13 @@
       "reason": "same DOI deposit (10.1080/1369118x.2020.1755558)",
       "source": "doi",
       "model": ""
+    },
+    "bibtex:Iannucci2026-my|bibtex:noauthor_undated-yy": {
+      "same_work": true,
+      "confidence": "high",
+      "reason": "Identical authors, title, year, and arXiv URL (same ID/version), with abstracts describing the same methodology and critique.",
+      "source": "claude",
+      "model": "claude-sonnet-5"
     }
   }
 }

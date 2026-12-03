@@ -1,0 +1,38 @@
+{
+  "abstract": "The paper reframes the detection of coordinated inauthentic behaviour on social media as a two-level statistical hypothesis-testing problem, turning pairwise account comparisons into a planted-submatrix detection problem for which statistical and computational limits are known. The authors derive detection boundaries (impossible, hard, easy regimes) as functions of group size, population size, and signal strength, and evaluate four null models across 26 labelled information-operation datasets and 7 coordination modalities. They find that the choice of null model strongly determines which operations are detectable, that combining M modalities lowers every detection threshold by a factor of 1/√M, and that the existence of a statistically dense cluster is not evidence of coordination.",
+  "key_claims": [
+    "Coordination detection should be formulated as hypothesis testing of account pairs against an explicit null model, not as parameter-tuned graph clustering, because clustering always returns a partition even on random/noise inputs.",
+    "A detected group is evidence of coordination only if expected activity patterns and chance co-activity cannot explain its total signal.",
+    "Mapping pairwise p-value scores to the planted-submatrix problem yields well-defined detectability regimes (impossible, hard, easy) with boundaries that depend on group size k, population n, and signal strength μ.",
+    "The choice of null model is decisive: null models that attribute more timing structure to chance are better calibrated for controls but absorb genuine coordination, changing the predicted regime of most modalities.",
+    "Density alone is uninformative of detection performance; permutation tests flag significantly dense sets in nearly all layers regardless of whether the true operation is recovered, so anomalous dense-cluster discovery is a poor proxy for recovering an information operation.",
+    "Combining M independent modalities of equal signal lowers every detection threshold by 1/√M, so an operation undetectable in any single layer can become detectable when aggregated."
+  ],
+  "methods": [
+    "Model account-item interactions per modality (hashtag use, URL sharing, mentions, replies to post/account, reposts of post/account) as layered co-action graphs, testing each co-acting pair for temporal synchronisation.",
+    "Compute pairwise p-values using a timestamp statistic (mean inter-action interval requiring no fixed time window) with B=100 item-level Monte Carlo replicates and combine per-item p-values via Fisher's method.",
+    "Define four null models that preserve actions but randomise timestamps, ordered by temporal structure preserved: uniform-modality, uniform-account, account-activity (hourly profile by day of week), and item-virality (redraw from the item's adoption curve).",
+    "Convert p-values into centred scores Y = -log p - 1 (mean 0, variance 1 under the null), modelling coordinated pairs as Beta(λ,1) and framing detection as a symmetric planted-submatrix problem.",
+    "Derive scan (exhaustive), information-theoretic, sum, and spectral detection boundaries using Chernoff/union bounds, the second-moment method on the likelihood ratio, and random-matrix (largest-eigenvalue) analysis, with a reduction from the planted-clique computational lower bound of Brennan et al. (2019).",
+    "Estimate signal strength μ̂ as the mean score over labelled pairs; recover groups using two greedy heuristics (size-agnostic peeling, fixed-size swap) and a spectral method, with permutation tests on density/largest eigenvalue, hypergeometric 'beats chance' tests, and F1 against labelled accounts.",
+    "Empirically evaluate on 26 labelled information operations (Seckin et al., 2025) across 7 modalities plus aggregated (pooled via Fisher, and summed) views."
+  ],
+  "findings": [
+    "The predicted regime depends strongly on the null model: fraction of layers in the easy regime is 36% (item-virality), 54% (account-activity), 81% (uniform-account), and 84% (uniform-modality).",
+    "Null models attributing more timing to chance are less calibrated — control-pair p-values deviate from uniform (median λ ~0.37/0.36 for uniform models vs ~0.74 for account-activity) — but separate coordinated from organic pairs more strongly.",
+    "The spectral method, given the layer group size, exceeds all 20 methods evaluated by Iannucci et al. (2026) on the same operations; best single-modality median F1 is 0.62 (repost-of-post, uniform-account) vs 0.39 for synchronised hashtags and 0.34 for time-aware RT.",
+    "On layers predicted to be in the easy regime the spectral method's median F1 is ~0.39–0.48 across null models, while hard/impossible layers yield median F1 at most ~0.04.",
+    "Combining modalities moves operations toward the easy regime (pooled layer easy in 18–23 of 26 operations) but by less than the theoretical 1/√M, because pairs are tested in a mean of only 1.34 layers and different modalities involve different subsets of the operation.",
+    "Greedy heuristics return a set denser than chance in almost every layer even when it is not the true operation; on easy pooled layers the spectral set can have very low precision (median 0.04–0.22) despite high density, confirming that statistical density does not imply recovery.",
+    "The strongest recovery by the least-calibrated (uniform) null models suggests a sampling artefact in benchmark data: operation accounts are not hidden in organic timing patterns, pointing to platform detection bias or data-collection effects."
+  ],
+  "contributions": [
+    "First application of planted-submatrix statistical and computational detection theory to coordination detection, deriving information-theoretic and polynomial-time boundaries for symmetric, shifted-exponential score matrices.",
+    "A principled hypothesis-testing methodology for coordination detection that makes commonly implicit assumptions explicit and achieves higher agreement with labelled ground truth than prior methods.",
+    "Systematic evaluation of four null models over 26 information operations, showing how and why predicted detectability regimes depend on the definition of chance synchrony.",
+    "A theoretical basis for the empirical observation that multi-modality improves detection, quantified as a 1/√M reduction of every detection threshold.",
+    "Demonstration that permutation tests on returned-set density do not indicate recovery, establishing that structural density is an insufficient proxy for coordination and that detectability boundaries determine both whether an operation is recoverable and how much confidence a flagged group warrants."
+  ],
+  "framing": "The paper positions itself against the dominant coordination-detection paradigm of building account-similarity networks and extracting dense subgraphs or communities, which it criticises for always returning a partition and for relying on overfitting-prone quality metrics like modularity. It instead frames coordination detection within statistical hypothesis testing and the planted-submatrix literature (Butucea & Ingster; Ma & Wu; Brennan et al.), connecting information-operations research to the theory of statistical-computational detection limits.",
+  "pdf_source": "drive"
+}

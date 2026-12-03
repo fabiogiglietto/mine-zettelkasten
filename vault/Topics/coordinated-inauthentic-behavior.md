@@ -32,6 +32,7 @@ Detection and analysis of coordinated link-sharing and inauthentic network activ
 - [[Graham2025-gp]]
 - [[Graham2026-fb]]
 - [[Iannucci2025-eg]]
+- [[Iannucci2026-my]]
 - [[Jovanovic-Harrington2026-ze]]
 - [[Kansaon2025-id]]
 - [[Keller2019-nk]]
@@ -67,7 +68,6 @@ Detection and analysis of coordinated link-sharing and inauthentic network activ
 - [[Yang2025-iv]]
 - [[Zhao2025-ny]]
 - [[noauthor_undated-bm]]
-- [[noauthor_undated-yy]]
 
 ## All papers (Dataview)
 
