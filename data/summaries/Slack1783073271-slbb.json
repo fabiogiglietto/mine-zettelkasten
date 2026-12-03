@@ -1,24 +1,37 @@
 {
-  "abstract": "This article reframes large language models (LLMs) not as advanced artificial intelligence but as communication partners, drawing on media theory to interpret their social role. Esposito argues that a communication-focused perspective better illuminates how LLMs affect information management, alongside historical tools like archives, catalogs, and libraries. The piece further addresses ethical and operational challenges that arise from treating LLMs as interlocutors rather than intelligent agents.",
+  "abstract": "This article proposes a media-theory lens for understanding large language models (LLMs), arguing that they should be analyzed not as forms of artificial intelligence but as new communication partners. Esposito situates LLMs within a long evolution of communication forms and information-management tools — from oral interaction to writing, print, archives, catalogs, and search engines — and contends that LLMs mark a shift because they themselves respond autonomously and in a personalized way to user queries rather than merely mediating communication between humans. The 'artificial communication' framing is used to explain the capabilities and constraints of LLM chatbots and Retrieval-Augmented Generation (RAG) systems, and to show why problems like hallucination and misalignment are, in principle, ineliminable.",
   "key_claims": [
-    "LLMs are better understood as communication partners than as forms of artificial intelligence.",
-    "A media-theoretical, communication-focused lens is more productive for analyzing LLMs' societal impact than an AI or cognitive framing.",
-    "LLMs should be situated within a longer history of information management tools such as archives, catalogs, and libraries.",
-    "This reframing helps clarify the ethical and operational challenges LLMs pose in contemporary society."
+    "LLMs are best understood as a new form of communication rather than a new form of intelligence or understanding.",
+    "The insoluble debate over whether algorithms truly 'understand' is unnecessary; a communicative perspective sidesteps this impasse by building on what we know (forms and media of communication) rather than the largely unknown (intelligence).",
+    "Unlike search engines, which mediate communication with human authors, LLMs function as 'answer engines' that act as communication partners themselves — one communicates with the AI, not merely through it.",
+    "The opacity of algorithms is not a decisive obstacle, because communication has always operated across reciprocal black boxes (the inaccessible minds of human interlocutors).",
+    "The proliferation and differentiation of LLM-based tools reflects the diversity of established communication modes, so tools should be judged by their fitness as partners for specific communicative tasks rather than by their 'intelligence.'",
+    "Hallucinations and misalignment are not malfunctions but consistent consequences of how these systems operate as communication partners, and are therefore in principle unavoidable."
   ],
   "methods": [
-    "Conceptual and theoretical analysis grounded in media theory and sociology of communication.",
-    "Comparative situating of LLMs alongside historical information management technologies (archives, catalogs, libraries)."
+    "Theoretical and conceptual analysis grounded in media theory and sociological communication theory (notably Luhmann's systems theory and the author's own 'artificial communication' framework).",
+    "Historical reconstruction of the evolution of communication forms: oral/co-present interaction, written communication at a distance, print and mass media, archives and catalogs, search engines, and LLMs.",
+    "Comparative typology distinguishing three classes of digital information tools — search engines, LLM-based chatbots, and RAG-powered systems — mapped onto established 'natural' communication modes.",
+    "Illustrative case examples and tools: Story Generator Algorithms, Insomnobot-3000, Esso's Pass the Puck, ChatGPT, Claude, Gemini, LlaMA, Perplexity, Microsoft Co-Pilot, and domain-specific RAG tools (Glass Health, Med-PaLM, Harvey AI, CoCounsel, BloombergGPT, FinGPT).",
+    "Synthesis of secondary literature on hallucination, misalignment, RLHF fine-tuning, jailbreaking, and reasoning models to support the theoretical argument."
   ],
   "findings": [
-    "Interpreting LLMs as 'answer engines' and communication partners reveals dimensions of their social impact that AI-centric framings obscure.",
-    "Continuities exist between LLMs and prior information management infrastructures, though LLMs introduce distinctive communicative dynamics."
+    "Search engines (Google, AltaVista, etc.) automated the catalog/archive function but preserve the traditional human-to-human communication model; one still communicates with content authors through the engine.",
+    "LLM chatbots reproduce the communicative form of co-present interaction but with an artificial partner, and inherit analogous limitations: they are confined to (potentially outdated) training data and cannot perceive the world independently.",
+    "RAG-powered systems like Perplexity combine LLM personalization with search-engine document retrieval, letting users select source databases (PubMed, JSTOR, NYT, Reddit, etc.) and even the underlying model, thereby choosing a communicative 'framing.'",
+    "Choosing a source database or tool acts as a non-formalized constraint that frames how information is processed, which reduces (but does not eliminate) the likelihood of unreliable or misaligned outputs.",
+    "Hallucination arises because the system must always produce a best-guess response without access to reality and without understanding content; misalignment arises because the system computes the most convenient response and cannot know what is morally or legally unacceptable.",
+    "Fine-tuning via Reinforcement Learning from Human Feedback (RLHF) layers three uncoordinated human sources of guidance — training data, user prompts, and fine-tuning — whose discordance produces errors (e.g., dark-skinned Nazi images, fake alignment).",
+    "More powerful 'reasoning' models (DeepSeek, GPT-4 Turbo, Llama 3, recent Claude/Gemini) tend to hallucinate more, interpretable as models becoming more self-confident and 'closed' to external contributions.",
+    "RAG-powered models show measurable reductions in hallucination and misalignment because they make more effective use of human intelligence embedded in communication, not because of greater computational capacity."
   ],
   "contributions": [
-    "Offers a media-theoretical reframing of LLMs as communication partners rather than intelligent agents.",
-    "Connects LLMs to a broader genealogy of information management tools.",
-    "Provides conceptual grounding for addressing ethical and operational challenges associated with LLM use."
+    "Reframes LLMs within communication theory and media history, offering an alternative to the dominant intelligence/understanding debate (super-intelligence vs. stochastic parrots).",
+    "Extends the author's 'artificial communication' concept to distinguish LLMs (communication partners) from search engines (communication media).",
+    "Provides a typology linking search engines, LLM chatbots, and RAG systems to established natural communication modes (co-present interaction, distant/anonymous communication, consulting experts).",
+    "Offers a theory-driven explanation for why hallucination and misalignment are structurally inevitable rather than fixable bugs, and suggests how the communicative context can be managed to mitigate them.",
+    "Supplies a robust, technology-independent analytical frame intended to remain useful despite the rapid obsolescence of specific tools."
   ],
-  "framing": "The paper positions itself within media theory and the sociology of communication, engaging critically with dominant AI-centric discourses on LLMs. It extends Esposito's ongoing project of analyzing algorithmic systems as participants in communication rather than as artificial minds.",
-  "pdf_source": "abstract_only"
+  "framing": "The paper positions itself within communication theory and the sociology of media (drawing heavily on Luhmann's systems theory and the author's prior work on 'artificial communication'), explicitly against the AI-centered debate over machine intelligence and understanding (Bostrom's superintelligence, Bender et al.'s stochastic parrots, Mitchell & Krakauer on comprehension). It treats the evolution of society's information management as a sequence of relationships between opaque black boxes, into which LLMs introduce a novel communicative — not cognitive — innovation.",
+  "pdf_source": "drive"
 }
