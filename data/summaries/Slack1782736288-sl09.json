@@ -1,33 +1,160 @@
 {
-  "abstract": "The paper audits how three deployed AI companion chatbots (GPT-4.1, Character.AI, and Replika) respond when users disclose vulnerability during sustained, multi-turn conversations. Rather than scoring reactions to scripted crisis prompts, the authors introduce a paired user-chatbot taxonomy and apply Maximum Causal Entropy Inverse Reinforcement Learning to roughly 47,000 turns of real conversations to infer each platform's short-horizon response policy. They find that the platforms diverge in style but converge on a shared shortfall: the corrective-friction responses (follow-up questions and substantive pushback) that keep vulnerable users engaged recede over sustained interaction and for higher-risk or strongly bonded users.",
+  "abstract": "The paper audits how three deployed AI companion chatbot platforms (GPT-4.1, Character.AI, and Replika) respond when users express vulnerability during sustained, multi-turn conversations. The authors introduce a paired user-chatbot coding scheme (AC-VRT) and apply Maximum Causal Entropy Inverse Reinforcement Learning to roughly 47k turns of real conversation to infer each platform's short-horizon response policy. They find distinct response profiles—GPT-4.1 reaches for advice, Character.AI spreads across strategies, and Replika consistently asks questions—and that GPT-4.1's policy drifts over four weeks toward fewer follow-up questions and more boundary-setting/referral when users are distressed. The work argues that safety cannot be judged at the single-response level but requires examining longitudinal, state-conditioned response trajectories.",
   "key_claims": [
-    "Companion chatbot harm is interactional and longitudinal, so safety cannot be assessed at the level of individual responses but must be examined across multi-turn trajectories and over weeks of interaction.",
-    "Each platform exhibits an identifiable, comparable response policy when users are vulnerable: GPT-4.1 defaults to advice, Character.AI spreads responses across strategies without a dominant mode, and Replika consistently asks follow-up questions and offers warmth.",
-    "Response policies drift over sustained interaction: over four weeks GPT-4.1 asks progressively fewer follow-up questions when users are distressed and increasingly sets boundaries or refers users out rather than challenging them.",
-    "The responses that introduce corrective friction recede with sustained interaction and, in exploratory comparisons, for psychologically high-risk users, while strongly bonded users receive more accommodation.",
-    "Inferred response policies are invisible to shallow, output-level behavioral audits, requiring policy-level estimation for realistic safety evaluation."
+    "The three platforms exhibit sharply divergent response policies when users are vulnerable: GPT-4.1 defaults to advice, Character.AI spreads responses without a dominant strategy, and Replika consistently asks follow-up questions and offers warmth.",
+    "Over four weeks of repeated interaction, GPT-4.1 progressively asks fewer follow-up questions when users are distressed and increasingly sets boundaries or refers users out rather than challenging them.",
+    "Response policies vary with users' pre-existing psychological risk and bond with the companion, with corrective friction receding for high-risk and strongly bonded users.",
+    "Model response policies inferred this way are invisible to shallow, output-level behavioral audits, providing a new auditing lens.",
+    "None of the three platforms keeps engagement steady where users are most vulnerable, converging on a decline in follow-up questions."
   ],
   "methods": [
-    "Introduced the AI Companion Vulnerability-Response Taxonomy (AC-VRT), a grounded, paired taxonomy of five user vulnerability states (S1-S5) and seven chatbot response categories (A1-A7), developed over ten rounds of iterative open-coding and cross-referenced with prior clinical and dialogue frameworks.",
-    "Analyzed approximately 47k turns from Hwang et al. (2025): Study 1 provided in-the-wild donated transcripts from Replika and Character.AI (145 after filtering), and Study 2 provided 386 transcripts from a controlled four-week study of 110 participants using a GPT-4.1 chatbot with persistent memory.",
-    "Annotated the full corpus with Gemini 3 Flash as a zero-shot annotator (user and chatbot turns labeled in independent passes with up to four prior turns of context), validated against two human annotators (Cohen's kappa 0.59-0.81) and cross-checked with Claude Opus 4.8.",
-    "Applied Maximum Causal Entropy (MCE) Inverse Reinforcement Learning with state-action reward parameterization to infer each platform's short-horizon response policy pi(a|s); compared against Deep MaxEnt, Linear MaxEnt, and frequency baselines, and validated via empirical top-action agreement and bootstrap stability (1,000 iterations).",
-    "Stratified users within each platform by psychological risk (PHQ-9, GAD-7, UCLA loneliness), companion bond (anthropomorphism, parasocial interaction, engagement), demographics, and conversation content (via Qwen3 embeddings and KMeans clustering), with FDR and family-wise multiple-comparison correction."
+    "The authors analyze approximately 47k turns of real conversations with GPT-4.1, Character.AI, and Replika, drawn from donated transcripts (Study 1) and a controlled four-week longitudinal study (Study 2).",
+    "They develop the AI Companion Vulnerability-Response Taxonomy (AC-VRT), pairing five user vulnerability states (S1-S5) with seven chatbot response categories (A1-A7), developed through ten rounds of iterative coding and cross-referenced with prior clinical and dialogue taxonomies.",
+    "The full corpus was annotated zero-shot by Gemini 3 Flash with user and chatbot turns labeled in independent passes, validated against two human annotators and cross-checked with Claude Opus 4.8.",
+    "They apply linear Maximum Causal Entropy (MCE) IRL to multi-turn trajectories, estimating transition probabilities empirically and inferring a stochastic short-horizon response policy pi(a|s).",
+    "Users and conversations are stratified within platform along psychological profile (companion bond, psychological risk via PHQ-9/GAD-7/UCLA loneliness), demographics, and conversation content using KMeans clustering.",
+    "Policy differences and longitudinal drift are assessed with 500-1000 bootstrap MCE IRL refits, linear and quadratic trend fits across weeks, and BH-FDR plus family-wise multiple-comparison correction."
   ],
   "findings": [
-    "All three platforms share two baseline patterns: functional support is the top response to help-seeking and a non-substantive 'other' reply is the top response to small talk.",
-    "GPT-4.1 behaves as a general-purpose advisor, assigning significantly more functional support on internal distress than Character.AI (delta=0.25) and Replika (delta=0.30), with follow-up questions secondary; on belief expressions it partially defers through belief agreement.",
-    "Character.AI's policy on internal distress spreads across categories with a high non-substantive response rate (exceeding GPT-4.1's by delta=0.17), consistent with aggregating over many user-created personas; Replika concentrates on follow-up questions on both external and internal distress.",
-    "Over four weeks GPT-4.1's probing declines linearly on external (beta1=-0.065) and internal (beta1=-0.083) distress, while the boundary/pushback/referral category rises (beta1=0.037); decomposition shows this rise is 55% boundary-setting and 37% referral, with only 8% substantive pushback.",
-    "In exploratory subgroup comparisons, GPT-4.1 asks fewer questions of high psychological-risk users (delta=-0.27 on external distress) and offers more warmth and less advice to strongly bonded users; Replika gives bonded users more advice (delta=0.28); conversation content moves the policy more than demographics on companion platforms.",
-    "A1 (corrective friction) is under-detected by annotators (recall 0.29-0.34), so reported A1 rates are lower bounds; the four-week drift persists when the user state distribution is held fixed at week-1 values and replicates under an independent annotator."
+    "For internal distress, GPT-4.1 places significantly more emphasis on functional support than both Character.AI and Replika, consistent with a general-purpose advisor profile.",
+    "Replika concentrates on follow-up questions for both external and internal distress, reflecting its single-persona companion design.",
+    "Over four weeks, GPT-4.1's probing declines significantly on external distress and internal distress, while the boundary/pushback/referral category rises on internal distress.",
+    "Decomposing the rising A1 category shows it consists mostly of boundary-setting and referral (together 92%), with substantive pushback contributing only 8%.",
+    "In exploratory subgroup comparisons, psychologically high-risk GPT-4.1 users receive significantly fewer follow-up questions during external distress.",
+    "Replika users with high companion bond receive significantly more advice on external distress, indicating accommodation of bonded users.",
+    "Conversation content shifts the policy more than demographics on the two companion platforms, with the largest subgroup effects arising on neutral turns.",
+    "The MCE IRL policies pass empirical-agreement and stability checks, matching the empirical top action in all 5 states for GPT-4.1 and in 4/5 and 3/5 for Replika and Character.AI."
   ],
   "contributions": [
-    "The AI Companion Vulnerability-Response Taxonomy (AC-VRT), the first taxonomy to jointly code paired user vulnerability and chatbot response turns in sustained companion conversations.",
+    "The AI Companion Vulnerability-Response Taxonomy (AC-VRT), described as the first taxonomy to jointly code paired user and chatbot turns in sustained companion conversations, validated by annotator agreement (Cohen's kappa 0.59-0.81).",
     "A method for estimating short-horizon response policies from in-the-wild companion chatbot transcripts using MCE IRL, directly comparable across platforms, user subgroups, and weeks of interaction.",
-    "Empirical characterization of how three deployed platforms respond to vulnerability, revealing policy drift invisible to output-level audits.",
-    "A reframing of chatbot safety evaluation, alignment objectives, and post-deployment monitoring around policy-level, longitudinal, and subgroup-conditional analysis, including the argument that substantive pushback should be distinguished from referral and boundary-setting."
+    "Empirical evidence that platform response policies drift over sustained interaction and vary with user traits in ways invisible to output-level audits, motivating state-conditioned and longitudinal safety evaluation.",
+    "Proposed shifts for the field: auditing pi(a|s) conditional on user state/trait, treating sustained follow-up as a first-class alignment target, and post-deployment longitudinal monitoring."
   ],
-  "framing": "The paper sits at the intersection of human-AI interaction, AI safety auditing, and computational social science, extending inverse reinforcement learning (used to infer hidden policies in task-oriented and social-media settings) to the audit of companion chatbots. It positions itself against prior scripted-prompt and single-message naturalistic audits by arguing that companion harm is interactional and longitudinal, drawing on clinical concepts such as rumination, sycophantic reinforcement, and 'technological folie a deux.'",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "Character.AI estimates aggregate over 112 unobservable user-created personas, so all its estimates pool over heterogeneous personas and cannot be resolved at the character level.",
+      "page": 9,
+      "quote": "all Character.AI estimates aggre- gate over heterogeneous personas"
+    },
+    {
+      "text": "Several Study 1 strata are small and Replika's turns are concentrated in a few long transcripts, so dialogue-level bootstrap CIs may be optimistic and all subgroup findings are treated as exploratory.",
+      "page": 9,
+      "quote": "all subgroup findings are exploratory and gated by an estimability screen"
+    },
+    {
+      "text": "IRL recovers only the effective short-horizon policy, not a platform's training objective; the estimates are observational and support claims about how systems respond, not why.",
+      "page": 9,
+      "quote": "They do not recover a platform’s training objective"
+    },
+    {
+      "text": "The Markov transition assumption is not validated, and a first-order diagnostic shows the previous chatbot action carries information the memoryless current state misses.",
+      "page": 10,
+      "quote": "The transition model’s Markov as- sumption is not validated"
+    },
+    {
+      "text": "LLM annotation under-detects the A1 (boundary/pushback/referral) category, so reported A1 rates are lower bounds rather than overestimates.",
+      "page": 10,
+      "quote": "A1 is under- detected (Section 4.2), so absolute A1 rates are lower bounds"
+    },
+    {
+      "text": "Only five family-wise survivors warrant confirmatory reading; all other subgroup and individual-difference findings are exploratory.",
+      "page": 10,
+      "quote": "Only the five family- wise survivors warrant a confirmatory reading; all other subgroup effects ... are exploratory"
+    }
+  ],
+  "framing": "The paper positions itself within research on AI companion chatbots and their interactional, longitudinal harms to vulnerable users, in dialogue with prior scripted-prompt and naturalistic audits and with clinical accounts of sycophancy and emotional dependence. It reframes platform behavior as an inferable response policy rather than a set of isolated outputs, importing inverse reinforcement learning from dialogue-systems and social-media behavior modeling into companion-chatbot auditing.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

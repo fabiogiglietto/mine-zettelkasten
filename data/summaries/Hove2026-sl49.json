@@ -1,34 +1,151 @@
 {
-  "abstract": "This paper investigates whether people can distinguish photorealistic AI-generated images from authentic photographs in a social-media-like setting. Through a preregistered survey experiment with 2,091 representative Danish respondents, the authors find that people perform only marginally better than random guessing—and actually worse than if they had simply assigned every image a 50% probability of being AI-generated. Even though analytical thinkers, younger people, and experienced generative AI users show somewhat better discernment, no demographic group except those under 25 performs substantially better than chance, raising concerns about human vulnerability to AI-generated misinformation.",
+  "abstract": "The paper investigates whether people can distinguish photorealistic AI-generated images from authentic photographs using a preregistered survey experiment among a representative sample of Danes. It finds that, on average, individuals are not substantially better than chance at discernment, regardless of image context. Although younger people, highly analytical thinkers, and experienced generative-AI users perform somewhat better, only young individuals (under 25) beat a 50% baseline. The authors argue that human discernment is an insufficient safeguard against AI-generated misinformation and call for structural interventions such as watermarking and transparency standards.",
   "key_claims": [
-    "On average, people are not substantially better than chance at discerning AI-generated images from authentic images, regardless of image context.",
-    "While analytical thinking, young age, being female, and generative AI experience improve discernment, only individuals under 25 perform substantially better than a 50% probability benchmark.",
-    "Contrary to expectation, people's confidence in their discernment does not vary substantially across image contexts, and confidence is largely decoupled from actual accuracy, suggesting overconfidence.",
-    "Because human discernment is unreliable and may worsen as generative AI improves, individual-level detection is an insufficient safeguard; structural interventions (watermarking, transparency, fact-checking) are needed."
+    "On average, people are not substantially better than chance at distinguishing AI-generated from authentic images, even when primed and viewing relatively low-quality images.",
+    "Younger people, highly analytical thinkers, and experienced generative-AI users have better discernment, but only those under 25 substantially exceed chance.",
+    "Contrary to expectation, people's confidence in their discernment does not vary meaningfully by image context.",
+    "Because human discernment is limited and will degrade as AI improves, safeguards beyond individual discernment are needed."
   ],
   "methods": [
-    "Preregistered online survey experiment conducted by polling firm Epinion, 17–24 June 2024, with 2,091 adult Danes representative on age, gender, and region (8.4% drop-out).",
-    "Stimulus sampling: each respondent shown 7 of 52 images drawn at random from a pool of 26 real-world events, each with one authentic and one AI-generated version, across four categories (regular, people, crisis, political).",
-    "Authentic images sourced copyright-free from Wikimedia Commons; AI images generated with the free public tool OpenArt.ai to mimic low-resource actors, deliberately yielding comparatively low-quality images.",
-    "Only true/real-world events used (both authentic and AI versions depict real events) to separate discernment ability from memory effects; no source, engagement metrics, or labels shown; respondents asked for fast immediate judgments (median viewing 7 seconds).",
-    "Respondents rated likelihood each image was AI-generated (0–100); discernment operationalized via Brier scores (comparing to simulated random guessing and to a constant 50% benchmark); confidence measured as deviation from the midpoint of 50.",
-    "Analytical thinking measured with Frederick's (2005) three-item Cognitive Reflection Test; hypotheses tested with t-tests (H1) and cross-classified multilevel models with random intercepts for participants and images (H2–H4)."
+    "A preregistered survey experiment conducted by polling firm Epinion in June 2024 with 2,091 adult Danes representative on age, gender, and region.",
+    "Each respondent was shown seven images one at a time, randomly drawn from a pool of 52 images (26 events each with an authentic and an AI version), and rated the likelihood the image was AI-generated on a 0-100 scale.",
+    "Images were divided into four categories—regular, people, crisis, and political—using stimulus sampling, with all images depicting true real-world events to separate discernment from memory.",
+    "AI images were created with the free public tool OpenArt.ai to mimic low-resource actors; authentic images came from Wikimedia Commons without edits.",
+    "Discernment was measured using Brier scores comparing predicted probabilities to actual outcomes; hypotheses tested with t-tests and cross-classified multilevel models, and analytical thinking measured by Frederick's cognitive reflection test."
   ],
   "findings": [
-    "Respondents' mean Brier score was 0.05 lower than random guessing (statistically significant), but 0.034 higher than a constant 50% probability benchmark, meaning they would have scored better by always guessing 50%.",
-    "No image category (regular, people, crisis, political) differed statistically significantly from the others in discernment; regular images were not significantly better than random (H2 not supported).",
-    "Analytical thinking was significantly associated with better discernment (≈0.04 lower Brier score for high vs. low analytical thinkers), supporting H3, but high analytical thinkers still averaged 0.26, not beating the 0.25 benchmark.",
-    "Women and generative AI–experienced users discerned slightly better; older individuals discerned worse; conspiracy beliefs and AI acceptance showed no significant effect; only 18–24-year-olds scored significantly below the 0.25 benchmark.",
-    "Gender effects disappeared when using raw probability estimates rather than Brier scores, suggesting the difference reflects calibration/confidence rather than true discrimination.",
-    "Confidence did not differ significantly across crisis and political images versus regular images (H4 not supported); confidence was highest for images of people but was independent of actual discernment accuracy."
+    "Individuals' Brier scores were slightly better than random guessing (difference in means -0.05, statistically significant), supporting the chance-comparison hypothesis.",
+    "Despite beating random guessing, respondents would have scored better by assigning a flat 50% probability to every image, indicating they are not substantially better than chance.",
+    "Discernment did not differ significantly across image categories, and people were not better at images depicting people than regular images (H2 unsupported).",
+    "Analytical thinking was associated with better discernment (0.04 lower Brier score), supporting H3, though the group still did not beat the 50% baseline.",
+    "Women and experienced generative-AI users discerned better while older individuals discerned worse; only 18-24 year-olds were statistically significantly below the 0.25 Brier baseline.",
+    "Confidence did not differ significantly between crisis/political and regular images, contradicting H4, and confidence differences were independent of actual discernment ability."
   ],
   "contributions": [
-    "Expands discernment research beyond faces and non-consequential everyday images to four high-stakes contexts (regular, people, crisis, political).",
-    "Introduces a design using only true real-world events with paired authentic and AI versions to disentangle discernment ability from memory effects—a limitation of prior studies.",
-    "Uses freely available AI tools and stimulus sampling from 52 images to increase ecological and external validity, approximating content from low-resource actors rather than state-level disinformation.",
-    "Provides evidence that individual-level interventions (e.g., teaching visual-cue detection) may be ineffective or even counterproductive, informing policy toward structural safeguards.",
-    "Documents overconfidence and the decoupling of confidence from accuracy in AI image discernment, contributing to the confidence–accuracy literature."
+    {
+      "text": "Expands discernment research to high-stakes and emotionally salient contexts (crisis, political, people) rather than only everyday non-consequential images.",
+      "page": 2,
+      "quote": "others of crises (e.g., a plane crash), political contexts (e.g., Berlin's Brandenburger Tor illuminated in the colors of Ukraine), and people"
+    },
+    {
+      "text": "Overcomes the confound between discernment and memory by using only images of real events paired with AI versions of the same event.",
+      "page": 2,
+      "quote": "Instead, we only use real-world events to overcome such memory effects."
+    },
+    {
+      "text": "Uses images generated with freely available public tools to reflect the low-quality content most likely encountered on social media, providing an upper-bound estimate of discernment.",
+      "page": 7,
+      "quote": "participants' discernment abilities in this experiment can be considered an upper bound compared to more advanced disinformation efforts"
+    },
+    {
+      "text": "Informs policy by arguing for structural safeguards such as watermarks, transparency standards, and strengthened fact-checking rather than reliance on individual judgment.",
+      "page": 12,
+      "quote": "Policy interventions could require generative AI tools to include watermarks, enforce transparency standards, and impose stricter monitoring obligations"
+    }
   ],
-  "framing": "The study positions itself within research on visual misinformation, generative AI, and democratic consequences of synthetic media, drawing on dual-process theory, perceptual learning, and cognitive science of intuition and accessibility. It engages debates about human discernment of deepfakes and fake news, overconfidence in news judgments, and risks such as the 'liar's dividend' and 'tainted truth' effect, using Denmark as a 'most likely' case given its high digital literacy.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The experiment used a single AI model, so results cannot speak to discernment differences across different AI models or claim the images are representative of online content.",
+      "page": 7,
+      "quote": "our results cannot speak to differences in discernment of output from different AI models"
+    },
+    {
+      "text": "Priming respondents that AI images were present may make them scrutinize pixels more than on social media, making results conservative at the expense of external validity.",
+      "page": 5,
+      "quote": "the benefit of higher internal validity in this case comes at the expense of external validity"
+    },
+    {
+      "text": "Images varied slightly in size and resolution, which respondents could potentially use as a subtle cue.",
+      "page": 6,
+      "quote": "the resolution of authentic images varies more than that of the AI-generated images"
+    },
+    {
+      "text": "The confidence-by-image-people effect was not hypothesized or preregistered and should be treated as exploratory.",
+      "page": 11,
+      "quote": "This effect was not hypothesized or preregistered and should therefore be considered exploratory."
+    },
+    {
+      "text": "Findings are a snapshot in time with limited temporal validity as generative AI evolves.",
+      "page": 11,
+      "quote": "the results are a snapshot of time and the possibilities in generative AI will have evolved"
+    }
+  ],
+  "framing": "The paper positions itself within the misinformation, deepfake, and synthetic-media literatures, drawing on perceptual learning and dual-process (System 1/System 2) cognitive theories to understand how people judge visual authenticity under generative-AI uncertainty. It engages scholarly debates about the democratic risks of generative AI and the adequacy of individual discernment as a safeguard against AI-generated misinformation.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

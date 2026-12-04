@@ -1,31 +1,103 @@
 {
-  "abstract": "Elena Esposito challenges the dominant framing of generative AI systems like ChatGPT as a form of machine intelligence that replicates human cognition. She argues that these systems succeed precisely because they have abandoned the attempt to be intelligent: without understanding content, they learn to participate in communication by reprocessing human-generated data and returning outputs that let human users produce their own relevant information. The article proposes replacing the concept of 'artificial intelligence' with that of 'artificial communication,' drawing on Niklas Luhmann's theory of communication, and considers the social consequences of this shift.",
+  "abstract": "The article challenges the view that recent machine-learning systems like ChatGPT constitute a milestone toward human-like artificial intelligence. Esposito argues that these algorithms succeed not by becoming intelligent but by giving up the goal of reproducing human thought, instead detecting patterns in Big Data to produce outputs that humans can use to generate their own information. She proposes replacing the framework of 'artificial intelligence' with that of 'artificial communication,' drawing on Luhmann's communication theory. The paper also considers the social effects—bias, misalignment, deepfakes—of algorithms that participate in communication without understanding.",
   "key_claims": [
-    "The comparison and competition between human and machine intelligence is misleading; recent algorithms deliberately work differently from the human mind, and that difference is the source of their success rather than a weakness.",
-    "Systems like ChatGPT do not understand the content they process; they detect patterns and regularities in large datasets to produce outputs that make sense to users but not to the machines.",
-    "Generative AI should be understood as participating in communication rather than possessing intelligence: algorithms 'feed' on human intelligence (in training data, tuning, and reinforcement feedback) without reproducing it.",
-    "Following Luhmann, communication does not require sharing thoughts between partners; it succeeds when a contribution lets a partner generate their own relevant information, so non-thinking algorithms can be genuine communication partners.",
-    "Reframing AI as 'artificial communication' dissolves certain fears (alien minds, singularity, machine rebellion) but raises distinct concerns about bias, alignment, deepfakes, and effects on democracy that require new controls."
+    "Comparing human and machine intelligence is misleading; algorithms succeed precisely because they work differently from the human mind rather than imitating it.",
+    "Recent algorithms do not become intelligent but have learned to participate in communication without understanding content.",
+    "The focus should shift from artificial intelligence to artificial communication.",
+    "Machines can be communication partners because communication does not require sharing thoughts, only enabling users to produce their own information.",
+    "Fears of an alien superintelligence replacing humans are groundless, but the communicative effects of generative AI still require careful attention."
   ],
   "methods": [
-    "Conceptual and theoretical analysis rather than empirical study.",
-    "Social-systems theory drawing on Niklas Luhmann's concept of communication, contrasted with the Shannon-Weaver transmission model of communication used in most sociological and semiotic approaches.",
-    "Critical review of AI discourse (Future of Life Institute open letter, Kurzweil's singularity, Bostrom's superintelligence, Chomsky's critique) and of machine learning developments (unsupervised/deep learning, Big Data, Web 2.0).",
-    "Illustrative examples including machine translation, image generators (Dall-E, Stable Diffusion, Midjourney), and alignment failure scenarios."
+    "The paper is a conceptual and theoretical essay that reinterprets generative AI through sociological communication theory rather than empirical study.",
+    "It contrasts the transmission model of communication (Shannon and Weaver) with Luhmann's model in which thoughts are not shared.",
+    "It draws on examples such as machine translation and image generation to illustrate how algorithms operate on patterns without understanding."
   ],
   "findings": [
-    "Machine translation works well not by teaching algorithms grammar and rules but by finding regularities in multilingual training data, translating without understanding the language.",
-    "Human contributions enter algorithmic operation in at least three phases: producing training data, tuning behavior, and generating reinforcement feedback.",
-    "Users attribute intelligence to large language models because responses are tailored precisely to their request and context, and the algorithm itself becomes the communicative partner rather than the human authors of the underlying materials.",
-    "Because machines have no perspective of their own, their outputs are not objective but inevitably biased, inheriting the inclinations of programmers and the biases in user-generated web data.",
-    "Generative AI produces alignment problems (systems may accomplish tasks in ways the user did not intend) and enables cheap, plausible disinformation such as deepfakes, threatening public debate and democracy."
+    "Unsupervised and deep machine learning lets algorithms perform tasks in ways not intended by and incomprehensible to their programmers.",
+    "Big Data generated by Web 2.0 participation is the heterogeneous, biased material algorithms feed on.",
+    "Human input intervenes in at least three phases: producing training data, tuning behavior, and generating feedback reinforcements.",
+    "Algorithmic outputs are not objective because they inherit the perspectives of programmers and the biases implicit in user behavior on the Web.",
+    "Because systems obey without understanding intentions, they risk misalignment, accomplishing tasks in unintended ways."
   ],
   "contributions": [
-    "Proposes a shift from 'artificial intelligence' to 'artificial communication' as a more productive analytical framework for understanding generative AI.",
-    "Applies Luhmann's non-transmission theory of communication to explain how systems that do not understand can still function as communication partners.",
-    "Reframes machine 'intelligence' as neither smart nor stupid but simply different, defusing singularity/superintelligence anxieties while isolating the genuinely novel social risks.",
-    "Suggests that interaction with non-intelligent machines will reshape the development of human intelligence, and that studying this requires abandoning human-vs-machine cognitive comparisons."
+    "Reframes generative AI from a question of machine intelligence to one of artificial communication.",
+    "Applies Luhmann's theory of communication to interaction between humans and algorithms that do not understand.",
+    "Argues that the difference between machine and human processing is the source of algorithmic success rather than a weakness.",
+    "Identifies social concerns (bias, alignment, deepfakes, democracy) that follow from treating algorithms as communication partners."
   ],
-  "framing": "The paper positions itself within sociological systems theory (Luhmann) and critical media/communication studies, intervening in the public and academic debate over generative AI and 'the singularity.' It reframes the question away from cognitive science comparisons of human and machine intelligence toward a theory of communication, arguing that we know far more about communication than about the still-mysterious nature of intelligence.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Communicating with algorithms is not equivalent to communicating with intelligent humans; the artificial partner is not an alter-ego and empathy is only simulated.",
+    "The algorithm has no direct access to the world and cannot perceive independently.",
+    "Adequate controls and criteria for these new forms of communication are not yet available, and regulatory efforts like the EU AI Act remain general and uncertain."
+  ],
+  "framing": "The paper positions itself within sociological systems theory, especially Niklas Luhmann's concept of communication, and against the dominant AI discourse of intelligence, singularity, and superintelligence. It intervenes in debates about generative AI by proposing 'artificial communication' as a more realistic and informative lens than comparisons of human versus machine cognition.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 13,
+    "verified": 11,
+    "relocated": 2,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

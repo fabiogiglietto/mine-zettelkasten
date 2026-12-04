@@ -25,30 +25,40 @@ discovery_date: 2026-10-10T17:41:50.271520Z
 
 ## Summary
 
-This paper uses an automated sock-puppet audit to investigate whether TikTok's algorithm disproportionately exposes politically disinterested, non-partisan users in Germany to far-right content. Deploying 118 simulated non-partisan accounts across three 2024 regional elections and the 2025 federal election—observing 266,161 videos—the authors measure *incidental* exposure to party content while holding user behavior, networks, location, and timing constant. They find that political content makes up roughly 5–7% of these feeds and that, among unsolicited political videos, content mentioning and supporting the far-right AfD dominates all other parties. Crucially, the authors attribute this advantage not to overt algorithmic ideological favoritism but to a greater supply of pro-AfD accounts and more viral AfD videos—a "supply and demand" dynamic in which unofficial "multiplier" accounts play an outsized role.
+This paper audits how much and what kind of unsolicited political content new, non-partisan TikTok users in Germany encounter around the 2024 East German regional elections and the 2025 federal election. The authors deploy 118 automated sock-puppet accounts that never engage with political content, holding individual user behaviour, networks, location, and time constant, to isolate content and collective behaviour as drivers of exposure. They find that political content makes up roughly 5–7% of these non-partisan feeds and that content mentioning and supporting the far-right populist AfD appears substantially more often than content for any other German party (p. 2). The authors interpret this right/conservative advantage not as platform ideological favouritism but as a product of a larger volume of supportive accounts and a greater number of viral videos (p. 2).
 
 ## Key Contributions
 
-- Rare empirical evidence on algorithmic political curation specifically on TikTok, which is understudied relative to Facebook, X, and YouTube.
-- An audit design that isolates content/algorithmic effects by holding individual personalization constant, ruling it out as the driver of disparities.
-- Extends prior findings of a right/conservative visibility advantage (shown in the US) to the German multi-party context during real election periods.
-- A simplified three-input model of algorithmic curation—content/supply, collective behavior/demand, and individual behavior—for interpreting exposure disparities.
-- A demonstration of how sock-puppet audits can provide independent platform accountability amid restricted researcher data access.
+- Provides rare empirical evidence on political communication on TikTok, a platform understudied relative to Facebook, X, and YouTube (p. 3).
+- Introduces an audit design that holds individual user behaviour, networks, location, and time constant, isolating content and collective behaviour as drivers of exposure disparities (p. 3).
+- Demonstrates a measurable right/conservative exposure advantage for the AfD among non-partisan German users during real election periods (p. 2).
+- Offers audit studies as a method of platform accountability in an environment where researcher access to platform data is restricted (p. 13).
 
 ## Methods
 
-The authors ran 118 automated non-partisan bot accounts (34 in 2024 regional elections, 84 in 2025 federal) that scrolled the "For You" feed ~1 hour/day for 4–6 weeks. Bots liked only non-political interest content (comedy, cooking, nature) and used a keyword blacklist to avoid engaging with political material, while logging all videos shown (exposure), engagement metrics, creator accounts, and descriptions. Available videos were downloaded and audio transcribed via Voxtral. Political content, party mentions, and party sentiment were classified using LLMs (Gemini), validated against human coders (binary political F1 = 0.93; Krippendorff's alpha = 0.84). Seven major German parties were placed on a left-right dimension, and official party/politician accounts identified via an external list. Exposure was modeled with linear mixed-effects models (random intercepts for users and nested videos), estimated per party with parametric bootstrap confidence intervals, supplemented by exploratory descriptive analysis of engagement and uploader accounts.
+- A sock-puppet audit with 118 automated accounts emulating new, non-partisan users, split across the 2024 regional elections (34 users) and the 2025 federal election (84 users) (p. 6).
+- Each user was online about one hour daily, watching and liking only non-political interest videos (e.g., #comedy, #cooking, #nature), with a blacklist of political keywords preventing engagement with political content, and occasional non-political searches to avoid early "rabbit holes" (p. 6).
+- Accounts acted as passive observers: no comments, follows, or uploads (p. 7).
+- Videos were classified using large language models based on transcripts (available for 60% of videos) or video descriptions, validated against human coders with high precision and recall (p. 7).
+- Exposure to each of Germany's seven major parties was analysed using linear mixed-effects models with random intercepts for users, estimated separately per party with bootstrapped confidence intervals (p. 8).
+- Data were collected around the East German regional elections (Aug–Oct 2024) and the federal election (Jan–Apr 2025), totalling 266,161 videos (p. 13).
 
 ## Findings
 
-- Political content comprised 6.6% of videos in the federal and 4.8% in the regional campaigns—roughly 35–49 political videos per week despite no political engagement.
-- Videos mentioning the AfD were 1.8x (regional) and 3.4x (federal) more likely than any other party; videos *supporting* the AfD were 3.3x and 3.9x more likely.
-- Pro-AfD exposure occurred faster: after ~400 videos (~1 hour), 53% (regional) and 89% (federal) of users had already encountered pro-AfD content.
-- Both far-left and far-right parties had the highest supportive-to-mention ratios (Die Linke 69%, BSW 46%, AfD 40%) versus moderate parties (CDU/CSU 12%, SPD 27%).
-- The AfD relied most heavily on unofficial "multiplier" accounts—only 20–35% of pro-AfD content came from official party/politician accounts.
-- AfD videos were not unusual in mean/median likes but stood out in the number of viral posts (>100,000 likes) and the number of unique uploading accounts.
-- A robustness check restricted to official party accounts still confirmed the AfD advantage.
+- Political content comprised roughly 5–7% of non-political feeds — about 6.6% during the federal election and 4.8% during the regional elections, equivalent to 35–49 political videos per week (p. 8).
+- Videos were 1.8 times (regional) and 3.4 times (federal) more likely to mention the AfD than any other party (p. 9).
+- Videos supporting the AfD were 3.3 times (regional) and 3.9 times (federal) more likely to appear than support for any other party (p. 9).
+- Users encountered AfD-supportive content faster than content for any other party; after about one hour of scrolling, 89% of federal-election users had seen pro-AfD content, versus 50% for the SPD and less for others (p. 9).
+- The AfD had among the lowest shares of supportive content coming from official party politicians, implying non-party multipliers drove its visibility (p. 12).
+- AfD content was not markedly different in average likes but deviated substantially in the number of viral posts (over 100,000 likes) and the number of unique uploading accounts (p. 12).
+
+## Limitations
+
+- Sock puppets are limited in the number of users they can simulate and in approximating real human behaviour (p. 14).
+- The design prioritizes internal over external validity, and East German regions have limited external validity (p. 7, p. 14).
+- Descriptive analyses cannot support causal inference; user self-selection, targeted ads, and content-level style were not assessed (p. 14).
+- The authors cannot determine whether multiplier accounts promoting AfD content were real users or automated bots, or whether they were operated from abroad (p. 14).
 
 ## Connections
 
-This paper sits within the growing audit literature on algorithmic amplification and partisan asymmetries; its finding of a right-leaning exposure advantage speaks to debates in platform-exposure work such as [[Gonzalez-Bailon2024-rq]], [[Guess2023-ur]], and [[Bakshy2015-rn]], while extending them to TikTok and a European multi-party setting. Its focus on the AfD and populist visibility on TikTok in Germany connects to related German and platform-affordance research including [[Bosch2024-hj]] and [[Philipp2026-tl]]. The methodological emphasis on sock-puppet auditing to probe recommender behavior also links it to independent-accountability approaches like [[Dahlke2026-sl34]].
+This paper extends the documented right-wing/populist exposure advantage from Facebook, X, and YouTube to TikTok, connecting to algorithmic-amplification audit work such as [[Gonzalez-Bailon2023-uy]] and the broader platform-exposure literature in [[Guess2023-ur]], [[Bakshy2015-rn]], and [[Eady2023-xg]]. Its reliance on sock-puppet accounts to isolate algorithmic curation resonates with other TikTok and platform-audit studies in the register, including [[Jurg2025-ur]], [[Efstratiou2025-gs]], and [[Nizzoli2020-cf]], while its concern with discursive power and comparative platform environments relates to [[Humprecht2020-gd]] and [[Heft2021-ky]].

@@ -25,27 +25,36 @@ discovery_date: 2026-11-07T13:47:31.247382Z
 
 ## Summary
 
-This conceptual article challenges the dominant regulatory faith in **transparency** as the primary mechanism for holding digital platforms accountable. Rieder and Hofmann argue that transparency rests on flawed assumptions — that visibility yields insight, and that insight yields control — and that the ubiquitous "black box" metaphor badly misrepresents algorithmic systems, which are opaque, complex, distributed across space and function, and continuously changing. In its place they propose **observability**: a pragmatic, knowledge-focused approach that treats accountability as a continuous, mediated social relation embedded in material conditions. The paper sets out three regulatory principles and culminates in a proposal for a well-resourced European Platform Observatory backed by binding law.
+This is a conceptual intervention in internet governance and critical platform studies that interrogates the dominant regulatory reflex of demanding platform *transparency* to "open the black box" of algorithmic systems. Rieder and Hofmann argue that transparency-as-disclosure rests on a flawed chain of assumptions — that disclosure yields visibility, visibility yields insight, and insight yields effective judgement — and that it founders on both conceptual limits and the material opacity, complexity, and distributed character of platforms (p. 1). In its place they develop the concept of *observability*: a pragmatic, knowledge-focused approach that shifts attention from a static state of disclosure to the conditions and practices of observing, and that treats accountability as a dynamic social relation embedded in a specific material setting (p. 3). They set out three guiding principles for making platforms accountable and sketch concrete institutional responses, up to a regulator-backed European Platform Observatory.
 
 ## Key Contributions
 
-- Introduces **observability** as a conceptual alternative/complement to transparency, foregrounding the practices, conditions, and processes of *observing* rather than one-off disclosure.
-- Articulates three regulatory principles: (1) expand the normative and analytical horizon, using **public interest** as the benchmark; (2) observe platform behaviour continuously over time; (3) strengthen capacities for collaborative knowledge creation.
-- Offers a typology and critical assessment of four practical data-access approaches for studying platforms.
-- Proposes institutional mechanisms — "centres of expertise" and a mandated, well-funded **European Platform Observatory** with regulatory backing.
+- Introduces and develops **observability** as a pragmatic, knowledge-focused alternative to transparency for platform accountability, emphasising the conditions and practices of observing rather than a static state of disclosure (p. 3).
+- Articulates three regulatory principles: expand the normative and analytical horizon, observe platform behaviour continuously over time, and strengthen capacities for collaborative knowledge creation (p. 4).
+- Proposes **public interest** as a normative benchmark for assessing platform behaviour, drawing on its established role in media regulation (p. 11).
+- Offers concrete institutional ideas: structured information interfaces, machine-readable terms-of-service, "centres of expertise", and a regulator-backed **European Platform Observatory** with a public-interest mandate (p. 23).
 
 ## Methods
 
-Conceptual and theoretical article built on a critical literature review rather than empirical study. It synthesises critical scholarship on transparency, accountability, algorithm and platform studies, and regulation (Ananny & Crawford, Burrell, Seaver, Bovens, Flyverbom, and others). Arguments are illustrated with concrete regulatory proposals (EU platform-to-business regulation, the Digital Services Act debate, the US Filter Bubble Transparency Act, the German Medienstaatsvertrag) and observational projects (Facebook Data for Good and Ad Library, Social Science One, developer APIs, and scraping projects such as AlgoTransparency, Datenspende, and Ad Observer). The authors also draw on their experience in the European Commission's Observatory on the Online Platform Economy.
+The paper is a conceptual and critical theoretical essay that synthesises literature on transparency, accountability, and platform studies (p. 4). Its argument proceeds in three steps: a critique of transparency (with particular attention to technical complexity), an articulation of observability principles with concrete examples, and a case for a policy approach (p. 4). The authors illustrate their principles through existing empirical and civic examples — data-sharing initiatives, accountability interfaces, developer APIs, and scraping projects — rather than through original data collection (p. 14).
 
 ## Findings
 
-- Transparency requirements *reconfigure* rather than merely reveal their objects, often producing unintended effects — bureaucratisation, distrust, and "window dressing."
-- Machine-learning systems resist meaningful disclosure: models are inductively learned from vast data, involve too many variables to trace to single factors, and are distributed across subsystems, locations, and time.
-- Existing data-access initiatives (Facebook Data for Good, Social Science One) are hampered by delays and restrictions, with platforms retaining control over scope and modalities, keeping information asymmetries intact.
-- Four access approaches — negotiated data-access agreements, dedicated accountability interfaces, repurposed developer APIs, and scraping — each have strengths and limitations, and all face privacy concerns and dependence on platform acquiescence.
-- Effective accountability requires a "critical audience" and diverse, collaborative knowledge forms (quantitative, qualitative, journalistic, NGO-driven), not just data access or audits.
+- Transparency practices do not simply reveal pre-existing facts but actively reconfigure and change the organisations they examine (p. 5).
+- Transparency obligations frequently fail and generate side-effects such as bureaucratisation, generalised distrust, and "window dressing" (p. 6).
+- Machine learning systems resist legibility because too many variables contribute to any decision, making procedural reconstruction uninformative as a regulatory tool (p. 7).
+- Algorithms are hard to *locate*: the actual matchmaking technique may be only a small component of a much larger, spatially and functionally distributed system (p. 8).
+- Algorithms cannot be studied or regulated as single, stable entities; their behaviour emerges from assemblage-like, continuously changing contexts partly driven by users and markets (p. 9).
+- Existing data-access initiatives like Social Science One and Facebook's Ad Library remain controlled by platforms and are plagued by delays and restrictions (p. 15).
+- The "APIcalypse" following the Facebook–Cambridge Analytica scandal restricted data access and made independent research much harder (p. 16).
+
+## Limitations
+
+- The authors concede that public interest is "neither well defined nor without alternatives" and is in need of specification (p. 11).
+- There is "no one-size-fits-all approach" to data access; suitable access must be decided on a per-platform basis (p. 19).
+- Increased observability would prompt reactions, adaptations, and "gaming" by stakeholders — including platform owners — and fundamental power asymmetries may remain (p. 21).
+- Serious privacy concerns run across all four data-access approaches, which may in some cases call for more restrictions rather than fewer (p. 18).
 
 ## Connections
 
-This paper sits at the heart of the platform-data-governance debate and directly motivates the empirical research-access and API-dependency problems examined in [[Rieder2025-ju]], Davies2025-xz and the broader post-API methodological literature. Its critique of transparency and call for continuous observation of platform *behaviour* resonates with governance-focused work such as [[Gillespie2010-sla2]], [[Gillespie2022-jx]], and [[van-Dijck2018-up]] on the platform society, and with discussions of data access and auditing in [[Freelon2018-ao]] and [[Freelon2024-sc]]. The proposal for institutionally backed, collaborative observation also frames the practical infrastructure challenges discussed in [[Bechmann2026-dr]] and [[Katzenbach2026-sl2e]].
+As an early and foundational statement on the limits of transparency and the need for continuous, independent platform data access, this paper sits upstream of much of the later data-access and research-infrastructure literature; the "APIcalypse" argument it draws on is developed at length in [[Bruns2019-nr]], and its concern with structuring independent researcher access connects to work on the DSA data-access regime such as [[Ohme2026-nv]] and [[Tonneau2025-bv]]. Its grounding in the platform-society framework aligns with [[van-Dijck2018-up]], while [[Gillespie2010-sla2]] and [[Gillespie2022-jx]] share its project of unpacking what "platforms" and "algorithms" actually are as objects of governance. The authors' own later empirical work on platform data interfaces continues this agenda in [[Rieder2025-ju]].

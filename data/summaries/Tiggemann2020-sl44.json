@@ -1,34 +1,117 @@
 {
-  "abstract": "This experimental study investigates the effect of 'Instagram vs reality' images — side-by-side photos of the same woman showing an idealized and a more natural depiction — on young women's body image. 305 women aged 18–30 were randomly assigned to view one of three image sets: paired 'Instagram vs reality' images, the idealized side alone, or the realistic side alone. Viewing the paired and real images decreased body dissatisfaction relative to the ideal images, and neutralized the harmful effect of appearance comparison. The authors conclude these posts can bolster body satisfaction in the short term, though longer-term effects require further study.",
+  "abstract": "This experimental study investigated how 'Instagram vs reality' images — side-by-side photographs showing both an idealized and a more natural depiction of the same woman — affect young women's body image. Three hundred and five women aged 18–30 were randomly assigned to view paired 'Instagram vs reality' images, the 'ideal' side alone, or the 'real' side alone. Viewing the paired and real images led to lower body dissatisfaction than viewing ideal images, and the detrimental influence of appearance comparison was neutralized for the paired and real conditions. The authors conclude such posts can bolster body satisfaction but call for research on their longer-term impact.",
   "key_claims": [
-    "'Instagram vs reality' posts, a social media activism trend exposing the staged/unrealistic nature of idealized imagery, can counteract the negative body image effects of viewing idealized Instagram content.",
-    "Exposure to paired 'Instagram vs reality' and realistic images produces lower body dissatisfaction than exposure to idealized Instagram images.",
-    "The detrimental influence of appearance-based social comparison on body dissatisfaction is much weaker for paired and real images than for ideal images, likely because comparisons become lateral or downward rather than upward.",
-    "Women correctly interpret the intended message of 'Instagram vs reality' posts (that social media is not real/no one is perfect).",
-    "The specific paired format may offer no additional benefit beyond simply viewing the realistic image alone."
+    "Viewing 'Instagram vs reality' and real images reduces body dissatisfaction relative to viewing idealized Instagram images.",
+    "The harmful effect of appearance comparison is much weaker for 'Instagram vs reality' and real images than for ideal images.",
+    "This is the first explicit experimental evaluation of 'Instagram vs reality' posts and women's body image.",
+    "'Instagram vs reality' posts can be conceptualized as a brief form of social media literacy that may help protect women's body image."
   ],
   "methods": [
-    "Randomized between-subjects experimental design with three conditions: 'ideal' images, 'real' images, and paired 'Instagram vs reality' images, with measures at two time points (pre- and post-exposure).",
-    "Sample of 305 (300 after attention-check exclusions) US women aged 18–30, recruited via the TurkPrime/Amazon Mechanical Turk crowdsourcing platform; mean age 25.34, mean BMI 26.98.",
-    "Stimulus sets of 15 images each, sourced from public Instagram profiles using hashtags #instagramversusreality and #instagramversusreallife; ideal and real conditions used separated halves of the same paired images, placed in a simulated Instagram/iPhone frame and shown for 5 seconds each.",
-    "Measures: visual analogue scales (VAS) for state body dissatisfaction (weight and appearance) and state body appreciation; 3-item State Appearance Comparison Scale (Tiggemann & McGill, 2004); Perceived Realism Scale plus single-item thinness and attractiveness ratings (manipulation checks); and an open-ended item on perceived message.",
-    "Analyses: repeated-measures ANOVA, ANCOVA with orthogonal planned comparisons (controlling for pre-exposure scores), hierarchical regression testing appearance comparison and image-type interactions, and thematic/chi-square analysis of open-ended message responses."
+    "A randomized between-subjects experiment assigned 305 US women aged 18–30, recruited via TurkPrime/Mechanical Turk, to one of three Instagram image conditions.",
+    "Three sets of 15 images each were used: intact paired 'Instagram vs reality' posts sourced via hashtags, versus the ideal or real side presented alone, depicting the same women in the same settings.",
+    "State body dissatisfaction and body appreciation were measured before and after exposure using visual analogue scales, with appearance comparison measured afterward.",
+    "Each image was shown for 5 seconds inside an iPhone/Instagram frame, with quality ratings and content questions used as attention and engagement checks.",
+    "Analyses included repeated-measures ANOVAs, ANCOVAs with orthogonal planned comparisons, and hierarchical regressions testing comparison-by-image-type interactions."
   ],
   "findings": [
-    "Body dissatisfaction increased after viewing ideal images but decreased after viewing real and paired images; the planned comparison of ideal vs (real + paired) was significant (p = .031), with no significant difference between real and paired images.",
-    "Body appreciation changes lay in the predicted direction but did not reach significance (interaction p = .213; first planned comparison p = .082).",
-    "Manipulation checks confirmed the conditions were perceived differently: real and paired images were rated more realistic than ideal images, and women in real images were rated less thin and less attractive.",
-    "State appearance comparison did not differ significantly across conditions (if anything slightly higher for real/paired images), but appearance comparison predicted increased body dissatisfaction and decreased appreciation overall.",
-    "Appearance comparison was significantly associated with worsened body image only for ideal images (r = .424 dissatisfaction, -.324 appreciation), and not for real or paired images, indicating image type moderated the comparison effect.",
-    "95.1% of women recognized a message in the paired images (vs 81.6% real, 61.6% ideal); the dominant paired-image theme was 'social media is not real' (80.4%), while real images conveyed body acceptance and ideal images conveyed confidence/attractiveness."
+    "The real and paired images produced significantly less body dissatisfaction than the ideal images, though the two did not differ significantly from each other.",
+    "Effects on body appreciation lay in the predicted direction but were not statistically significant.",
+    "Real and paired images were perceived as more realistic and the women as less thin and attractive than in the ideal images, confirming the manipulation.",
+    "Appearance comparison did not differ significantly across conditions and was not reduced by the paired or real images.",
+    "Amount of appearance comparison predicted increased dissatisfaction and decreased appreciation for ideal images only, not for real or paired images.",
+    "Most women recognized the paired images conveyed a message, predominantly that 'social media is not real'."
   ],
   "contributions": [
-    "First explicit experimental evaluation of the 'Instagram vs reality' trend and its effect on women's body image.",
-    "Provides strong experimental control by using the same women in the same settings across all three conditions, isolating the effect of image type from differences in person, clothing, or setting.",
-    "Demonstrates that realistic/paired imagery can neutralize the harmful moderating role of appearance comparison, refining understanding of how such interventions operate.",
-    "Suggests practical applications, conceptualizing 'Instagram vs reality' posts as a potential brief form of social media literacy intervention.",
-    "Identifies limitations of the movement itself, noting all images featured thin, attractive women, raising concerns about relevance to larger-bodied women and potential anti-fat framing."
+    "Provides the first experimental test of the effect of 'Instagram vs reality' images on women's body image.",
+    "Demonstrates that 'Instagram vs reality' and real images can reduce body dissatisfaction, extending prior Instagram research with high experimental control (same women, settings, clothing).",
+    "Clarifies the role of social comparison by showing that the direction, not merely the amount, of comparison matters — comparison is detrimental for ideal but not real or paired images.",
+    "Suggests 'Instagram vs reality' posts could serve as a brief online form of social media literacy and informs recommendations for body-positive content."
   ],
-  "framing": "The paper is situated within sociocultural and social comparison theory accounts (Festinger, 1954) of media effects on women's body image, extending an established literature on idealized traditional and social media imagery to the emerging Instagram context and the body positivity/social activism movement. It positions appearance-based social comparison as the central mechanism and frames 'Instagram vs reality' posts as a counter-trend with potential protective value.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The 'Instagram vs reality' images offered no significant benefit over the real images alone, so the effect may derive from the realistic image rather than the specific message.",
+    "The sample consisted only of young adult US women, limiting generalizability.",
+    "Participants viewed images differently from normal home use to ensure attention, reducing ecological validity.",
+    "Only immediate responses to brief exposure (under 5 minutes) were tested; longer-term or cumulative effects are unknown.",
+    "Only images were presented, omitting captions and text that often accompany such posts.",
+    "All images depicted thin, attractive women, so the strategy may not be relevant to women further from the beauty ideal, and the movement has been criticized as anti-fat.",
+    "The newly developed state body appreciation measure lacks psychometric evaluation and may be insufficiently sensitive."
+  ],
+  "framing": "The paper is situated in the sociocultural body image literature and social comparison theory (Festinger, 1954), extending research on detrimental media effects from traditional media to social media platforms, particularly Instagram. It positions 'Instagram vs reality' posts within an emerging online activism and body-positive movement that seeks to counter the negative effects of idealized imagery.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

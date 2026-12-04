@@ -2004,7 +2004,7 @@
       "pdf_source": "drive",
       "content_hash": "4259f426d1ffdcc8d24c206273d299aeae035caf4bc0cf39aa59d00a82b7f8bc",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.268350+00:00",
+      "last_processed": "2026-12-04T10:23:41.285563+00:00",
       "assign_fp": "b1d8b59418f7d7a1321dc18fd2db81e72f249df7e8cddca7a1fdcd98c3954eef"
     },
     "bibtex:Simeone2025-vo": {
@@ -3904,7 +3904,7 @@
       "content_hash": "2f447c9acbd19873b5330af70a7a6e4fc1eff36ab914cb0b668602c9256edc58",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-02T16:29:04.695035+00:00",
+      "last_processed": "2026-12-04T10:06:51.753329+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -3932,10 +3932,11 @@
       "content_hash": "090e8dfd638d83ec508149fefca0a413577310815d38521c0f534a23434d1b06",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-01T15:31:28.727491+00:00",
+      "last_processed": "2026-12-04T10:07:31.507836+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti",
-      "assign_fp": "79ecc9c8f991931122c58a80d669adfa31228205cf10031b3fd4bad524658a62"
+      "assign_fp": "79ecc9c8f991931122c58a80d669adfa31228205cf10031b3fd4bad524658a62",
+      "pdf_source": "drive"
     },
     "bibtex:Pierri2026-ib": {
       "note_path": "Papers/Pierri2026-ib.md",
@@ -4060,7 +4061,7 @@
       "content_hash": "a368e8c1684881bf94dbb479effdfd5ce4654cbc76ccb817108ee6e44f4d6e3c",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-17T09:37:49.491316+00:00",
+      "last_processed": "2026-12-04T10:08:29.723177+00:00",
       "kind": "team",
       "submitted_by": "Bruna Paroni"
     },
@@ -4108,7 +4109,7 @@
       "content_hash": "e6213debf0e8471f5a6d3cf81d0e121c9b9a833ef0e993899b5a4bbd52d942d1",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-02T16:26:14.972887+00:00",
+      "last_processed": "2026-12-04T10:09:26.439031+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti"
     },
@@ -4125,7 +4126,7 @@
       "content_hash": "151610ec32774ac9c6968a1c8ee0da2b7aab22199c9434313864435abce8d20a",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-02T16:25:24.553059+00:00",
+      "last_processed": "2026-12-04T10:10:07.602498+00:00",
       "kind": "team",
       "submitted_by": "Fabio Giglietto"
     },
@@ -4142,7 +4143,7 @@
       "content_hash": "28ac15ea0bcd674f40457a4fa32d52bf45f0606064ff104d0479a2bdf30c381a",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-03T06:51:03.218093+00:00",
+      "last_processed": "2026-12-04T10:11:01.212170+00:00",
       "kind": "team",
       "submitted_by": "Massimo Terenzi"
     },
@@ -4158,7 +4159,7 @@
       "content_hash": "34a1fcb41fe0923ccae3ad792dd93585975500122b3c1a73a0b630779b96aa8f",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-03T06:50:14.648527+00:00",
+      "last_processed": "2026-12-04T10:12:09.756211+00:00",
       "kind": "team",
       "submitted_by": "Fabio Giglietto"
     },
@@ -4912,7 +4913,7 @@
       "content_hash": "eecef507c135c43827054992a4c267083984fd07e245c7ceee3e77e00f97840f",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-10-31T10:53:20.825590+00:00",
+      "last_processed": "2026-12-04T10:13:08.199290+00:00",
       "kind": "team",
       "submitted_by": "Bruna Paroni"
     },
@@ -5072,7 +5073,7 @@
       "content_hash": "5c8e63ed83ab8e772f23c3026cafbf455fe7155208c6c8867f6223fdc867a02d",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-10-09T07:57:09.092596+00:00",
+      "last_processed": "2026-12-04T10:14:05.795814+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti"
     },
@@ -5089,7 +5090,7 @@
       "content_hash": "1ae9468d430825095c89c2551f6186a0a499df7092cf2acb5ce57e5ec9e10549",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-10-10T17:45:06.850214+00:00",
+      "last_processed": "2026-12-04T10:14:57.764891+00:00",
       "kind": "team",
       "submitted_by": "Massimo Terenzi"
     },
@@ -5106,7 +5107,7 @@
       "content_hash": "fcc96b2c008f7bb61ffce36b0281de8c49c921d52c5e569718fe05e62e5121c4",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-10-11T18:21:45.350428+00:00",
+      "last_processed": "2026-12-04T10:15:54.913477+00:00",
       "kind": "team",
       "submitted_by": "Massimo Terenzi"
     },
@@ -5302,7 +5303,7 @@
       "content_hash": "76abbdea565d5021ddc799a7f92affbd051888c1d0f8216445986f38500e1240",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-11-04T22:05:57.270381+00:00",
+      "last_processed": "2026-12-04T10:16:41.226868+00:00",
       "kind": "team",
       "submitted_by": "María José"
     },
@@ -5334,7 +5335,7 @@
       "content_hash": "ef289ece53a1a2b944153470a866ecba5fb85931766b836ca891e32271cc79ca",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-11-06T20:45:21.176763+00:00",
+      "last_processed": "2026-12-04T10:17:33.596681+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti"
     },
@@ -5351,7 +5352,7 @@
       "content_hash": "a759973e4ed380b6c60ddd08776ba7ed3ba0b9dca03dbdbd585c7490fdaabc2a",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-11-07T13:49:33.600824+00:00",
+      "last_processed": "2026-12-04T10:18:24.110719+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti"
     },
@@ -5508,7 +5509,7 @@
       "content_hash": "adbf465a68deb7eb2b4a10fa451725f2be938075d4e1f23c7935bf1841d0a958",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-11-19T10:40:47.390309+00:00",
+      "last_processed": "2026-12-04T10:19:20.856686+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti"
     },
@@ -5525,7 +5526,7 @@
       "content_hash": "d84aa2b1c17c98d952f172bcdbc19eeb085be2f5d9442e2ece0364731b906d2d",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-11-19T19:25:49.343537+00:00",
+      "last_processed": "2026-12-04T10:20:49.690498+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -5671,7 +5672,7 @@
       "podcast_linked": false,
       "slack_posted": true,
       "social_pending": true,
-      "last_processed": "2026-12-04T01:53:36.737729+00:00",
+      "last_processed": "2026-12-04T10:21:46.929752+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -5685,12 +5686,12 @@
       "doi": "10.4324/9781003359524-28",
       "title": "So Long Twitter, and Thanks for All the Tweets",
       "pdf_source": "drive",
-      "content_hash": "fe66ef71ceef9f217c6ec0e14cbd972f77999d0f935ec9fbd38efbc6a8914a9c",
-      "podcast_linked": false,
+      "content_hash": "0277dd97e78de02de45b244757d521adcd06871facd4d662c35ebc7ebd001fcb",
+      "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
       "social_pending": true,
-      "last_processed": "2026-12-04T01:53:55.288767+00:00",
+      "last_processed": "2026-12-04T10:22:46.617611+00:00",
       "supersedes": "Bastos2025-ya"
     }
   },

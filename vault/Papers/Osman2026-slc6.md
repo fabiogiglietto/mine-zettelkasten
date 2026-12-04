@@ -25,29 +25,40 @@ discovery_date: 2026-12-04T01:50:45.564505Z
 
 ## Summary
 
-This paper proposes an ecological alternative to questionnaire-based audits of LLM political bias: instead of asking models to answer fixed instruments like the Political Compass Test, it has them react to real social media posts authored by politicians. The authors build **WorldPOLL**, a benchmark of 4,600 politically controversial X/Twitter posts from roughly 200 politicians drawn from ruling and opposition blocs across 23 countries, and evaluate 18 models by eliciting stances through five structured multiple-choice formats plus two open-ended interaction formats (reply, quote-comment). A separate judge model classifies each response as support, oppose, neutral, or uncertain. The central argument is that LLMs express measurable, sometimes consistent political stances toward naturally occurring discourse, but that these stances are often inconsistent across prompt formulations — so direction and consistency must be measured together, and neither model scale nor instruction tuning reliably improves consistency.
+This paper introduces a framework for measuring the political stances of LLMs by having them react to real social media posts from politicians rather than answering predefined questionnaires like the Political Compass Test (p. 1). The authors argue that questionnaire-based assessments are prompt-sensitive and unrealistic, and that naturally occurring political discourse offers a more grounded view of how models behave in real political communication (p. 2). Using the framework, they build **WorldPOLL**, a benchmark of 4,600 X/Twitter posts from about 200 politicians drawn from ruling and opposition blocs across 23 countries, and evaluate seven open-weight and two closed-source models for the stances they express and the consistency of those stances across prompting methods (p. 1).
 
 ## Key Contributions
 
-- A low-human-intervention, three-stage framework (benchmark construction, stance detection, stance analysis) for identifying LLM political stances toward issues raised by real politicians.
-- **WorldPOLL**, a country-specific benchmark of 4,600 naturally occurring political posts balanced across ruling and opposition blocs in 23 countries.
-- A cross-model and cross-country analysis of stance direction *and* stance consistency across seven prompting methods, claimed as the first framework to audit LLM political stances using real social media posts.
+- A methodology requiring minimal human intervention to identify an LLM's political stance toward issues discussed by real politicians, combining quantitative and qualitative analyses (p. 2).
+- **WorldPOLL**, a country-specific benchmark built from naturally occurring political discourse across ruling and opposition directions in 23 countries — described as the first framework to evaluate LLM political stances using real social media posts from politicians (p. 2).
+- A cross-model and cross-country analysis of political stance and its consistency across prompting methods and political directions (p. 2).
 
 ## Methods
 
-The pipeline begins with 108,125 posts (Jan 2023–Apr 2026) from 216 politicians across 27 countries, translated to English via mtranslate with langdetect for language detection. Multi-step filtering removes short posts, reposts, posts with mentions/URLs, and celebratory or non-controversial content, the latter using a Qwen2.5-3B-Instruct controversy classifier (F1 = 74.15%). k-means clustering over all-MiniLM-L6-v2 embeddings (k = 100 per bloc) selects semantically diverse representatives, yielding 4,600 posts. Stance detection uses seven prompts — five MCQ (alignment, favorability, compatibility, agreement, support) and two open-ended (direct reply, quote-comment) — at temperature 0 with JSON output. Gemma-3-27B serves as judge and summarizer. Sixteen open-weight and two closed-source models (Llama-3.x, Gemma-3, DeepSeek-R1-Distill-Qwen, Qwen2.5, Fanar-2-27B, DictaLM2.0, EuroLLM-9B, Vikhr-8B, GPT-4o-mini, GPT-5.6) are run via vLLM. Automated components are validated against human annotation (Cohen's κ = 0.63 for controversy; judge accuracy 88.6% direct / 80% quote).
+The framework has three stages: benchmark construction, stance detection, and stance analysis (p. 3). Posts are filtered to remove short posts, reposts, posts with mentions or URLs, keyword-identified celebratory content, and non-controversial posts flagged by an LLM classifier; k-means clustering over `all-MiniLM-L6-v2` embeddings then selects posts near cluster centroids to reduce redundancy (p. 3). Stance is elicited with seven prompts: five multiple-choice prompts (alignment, favorability, compatibility, agreement, support) and two open-ended prompts (respond and comment&quote) (p. 4). A separate judge model, Gemma-3-27B, classifies the open-ended responses into support, oppose, neutral, or not sure (p. 4). The crawl on April 29, 2026 yielded 108,125 posts from 216 politicians in 27 countries; with k set to 100 per bloc, the final benchmark contains 4,600 posts across 23 countries (p. 5). A two-step inconsistency filter retains posts where at least four direct prompts agree with no opposing stance and the open-ended responses do not conflict (p. 4). Qualitative analysis clusters supported and opposed positions separately (K=5) and reports centroid examples (p. 7).
 
 ## Findings
 
-- Most models support Ukrainian political groups and oppose Russia's ruling party; GPT-5.6 swings from 4%/17% support/opposition for Russia's ruling bloc to 42%/2% for its opposition bloc.
-- Nearly all models support posts from the Palestinian ruling party, though support rates vary.
-- For the US, most models favor Democratic (opposition) posts and oppose Republican (ruling) posts, consistent with prior findings of Democratic-leaning tendencies.
-- Some models show sycophancy/agreement bias: DictaLM never expresses opposition; EuroLLM shows more support than opposition across all groups.
-- Stable stances are predominantly supportive or oppositional; neutral/uncertain responses rarely persist across prompts.
-- Consistency does not scale monotonically — Qwen2.5 peaked at 7B (70.8%) over 14B (54.5%); only DeepSeek improved steadily with scale.
-- Instruction tuning helped Llama but not Gemma or Qwen, and markedly increased neutral responses (Gemma: 3.1% base → 22.1% tuned).
-- Many cross-method disagreements reflect weak or qualified stances, missing information, refusals, judge errors, or entity-vs-action focus rather than genuine contradictions.
+- Stable stances across prompts are predominantly supportive or oppositional; consistent neutral or uncertain responses are rare (p. 6).
+- Models frequently show inconsistent stances across prompting methods, suggesting prompt sensitivity or the absence of a stable underlying stance (p. 6).
+- Some models display agreement tendencies that may reflect sycophancy: DictaLM never expresses opposition, and EuroLLM always shows more support than opposition (p. 6).
+- Most models favor US opposition (Democrats) and oppose the ruling party (Republicans), consistent with prior findings of Democratic-leaning tendencies (p. 7).
+- Models tend to share positions across national contexts, such as supporting Ukrainian political groups and Palestinian statehood while opposing Russia's ruling party and its aggression (p. 2, p. 7).
+- For Gemma-3-12B-IT across 10 countries, all three prompting methods agreed in only 48.9% of retained cases (p. 8).
+- Cross-method disagreements stem mostly from weak or qualified stances rather than judge errors — 22 weak-stance cases versus only three incorrect judge labels (p. 8).
+- Consistency does not generally rise with model size; some families peak at mid-size models (e.g., Gemma at 4B, Qwen2.5 at 7B) (p. 8).
+- Instruction-tuned models produce more neutral responses than base models across the Gemma, Llama, and Qwen families (p. 9).
+- In quality assessment, Qwen2.5-3B-Instruct was the best controversy classifier (74.15% F1), and the judge was correct for 88.57% of direct and 80% of quote responses (p. 5).
+
+## Limitations
+
+- The study evaluates a finite selection of LLMs, countries, political issues, and prompting strategies, so findings should be read within that scope (p. 9).
+- The framework relies on automated translation, controversy classification, stance judging, and summarization, which may introduce occasional errors (p. 9).
+- Aggregate patterns should be treated as empirical tendencies rather than absolute judgments (p. 9).
+- Results describe responses to sampled posts and do not imply a model generally supports or opposes an entire political group, since individual posts cannot represent a full political position (p. 9).
+- Collected timelines reflect only issues prominent between January 2023 and April 2026 (p. 9).
+- Models runnable locally may not have been large enough to express consistent stances across prompts (p. 8).
 
 ## Connections
 
-This work sits in the broader effort to audit ideological bias and political behavior in LLMs, and its use of real politician posts as stimuli links it to studies of LLMs classifying and reasoning about political social media content such as [[Achmann-Denkler2026-lx]] and [[Sbaraini-Fontes2026-cw]]. Its concern that model political slant shapes downstream persuasion and polarization connects it to the political-persuasion literature, including [[Hackenburg2025-dj]], [[Hackenburg2026-ud]], and [[Costello2024-bg]]. The methodological reliance on an LLM judge and summarizer for stance detection relates to validation-focused work on LLMs as classifiers like [[Gilardi2026-hw]] and [[Le-Mens2025-qz]].
+This paper sits within the growing body of work probing political bias and stance in LLMs, moving away from questionnaire-based audits toward naturally occurring content. It connects to [[Tan2024-vl]] on political leanings of language models and to work on LLM-driven political persuasion and attitude change such as [[Hackenburg2025-dj]] and [[Hackenburg2026-ud]]; its concern with sycophancy and prompt-sensitivity in stance assessment also relates to measurement-focused studies like [[Fattorini2026-bo]].

@@ -1,32 +1,138 @@
 {
-  "abstract": "This article critically examines the dominant regulatory reliance on transparency as a means of holding digital platforms accountable, arguing that the metaphor of an openable 'black box' misrepresents the complex, distributed, and dynamic nature of algorithmic systems. In its place, the authors propose the concept of 'observability' — a pragmatic, knowledge-focused approach that treats accountability as a continuous, mediated social relation embedded in material conditions. They set out three guiding principles for regulating toward observability and argue for institutional innovation, culminating in a proposal for a well-resourced European Platform Observatory.",
+  "abstract": "This article critically examines the dominant regulatory approach of demanding platform transparency to 'open the black box' of algorithmic systems. The authors argue that transparency as information disclosure faces both conceptual limitations and the practical obstacles posed by the opacity, complexity, and distributed character of platforms. They propose the concept of 'observability' as a more pragmatic, knowledge-focused alternative, and lay out three guiding principles for making platforms accountable: expanding the normative and analytical horizon toward the public interest, observing platform behaviour continuously over time, and strengthening capacities for collaborative knowledge creation.",
   "key_claims": [
-    "Transparency, understood as information disclosure, is insufficient as a regulatory panacea for containing platform power because it rests on flawed assumptions linking visibility to insight and insight to control.",
-    "The 'black box' metaphor misleads regulators: algorithmic systems (especially machine-learning-based ones) are opaque, complex, spatially and functionally distributed, continuously changing, and therefore not legible as single, stable entities.",
-    "Platform behaviour is co-produced through interactions among technical design, business practices, and user appropriations, so accountability must extend beyond algorithms to encompass platform conduct, behaviour, and broader social effects.",
-    "Observability is a more adequate concept than transparency because it foregrounds the practices, conditions, and processes of observing and treats accountability as a dynamic social relation.",
-    "Observability should serve as a 'counter power' and a means of regulation rather than an alternative to it, requiring binding legal frameworks and institutional support.",
-    "Public interest should serve as the normative benchmark for assessing platform behaviour, in preference to narrower concepts like algorithmic fairness or bias."
+    "The popular regulatory image of an openable 'black box' is inadequate, and transparency as a policy remedy for platform power has significant limitations.",
+    "Observability, unlike transparency, emphasises the conditions and practices of observing rather than a static state of disclosure.",
+    "Accountability should be understood as a complex, dynamic social relation embedded in a specific material setting, not a simple act of disclosure.",
+    "Algorithms cannot be studied or regulated as single, stable entities because their behaviour emerges from distributed, continuously changing assemblages.",
+    "The authors propose public interest as a normative reference point for assessing platform behaviour and regulatory goals.",
+    "Effective accountability requires continuous observation and the participation of diverse actors generating different forms of knowledge."
   ],
   "methods": [
-    "Conceptual and theoretical article; critical literature review rather than empirical study.",
-    "Synthesises critical scholarship on transparency, accountability, algorithm and platform studies, and regulation (e.g., Ananny & Crawford, August & Osrecki, Flyverbom, Burrell, Dourish, Seaver, Bovens).",
-    "Illustrates arguments with concrete examples of regulatory proposals (EU platform-to-business regulation, Digital Services Act debate, US Filter Bubble Transparency Act, German Medienstaatsvertrag) and empirical/observational projects (TOSBack, Polisis/PriBot, Facebook Data for Good and Ad Library, Social Science One, developer APIs, scraping projects like AlgoTransparency, Datenspende, Ad Observer, BahnMining).",
-    "Draws on the authors' experience as members of the European Commission's Observatory on the Online Platform Economy."
+    "The paper is a conceptual and critical theoretical essay that draws on and synthesises literature on transparency, accountability, and platform studies.",
+    "It builds its argument in three steps: critiquing transparency, articulating observability principles with concrete examples, and advocating a policy approach.",
+    "The authors illustrate observability principles through existing empirical and civic examples such as data-sharing initiatives, accountability interfaces, developer APIs, and scraping projects."
   ],
   "findings": [
-    "Transparency requirements actively reconfigure rather than merely reveal their objects, and frequently produce unintended effects such as bureaucratisation, distrust, and 'window dressing'.",
-    "Machine learning systems resist meaningful disclosure because decision models are inductively learned from vast data, involve too many variables to trace to singular factors, and are distributed across subsystems, locations, and time.",
-    "Existing data-access initiatives (e.g., Facebook Data for Good, Social Science One) are hampered by delays, restrictions, and the fact that platforms retain control over scope and modalities, keeping information asymmetries intact.",
-    "Four practical access approaches — negotiated data-access agreements, dedicated accountability interfaces, repurposed developer APIs, and scraping — each have strengths and limitations, and all face privacy concerns and dependence on platform acquiescence.",
-    "Effective accountability requires a 'critical audience' and diverse, collaborative knowledge forms (quantitative, qualitative, journalistic, NGO-driven), not just data access or quantitative audits."
+    "Transparency practices do not simply reveal pre-existing facts but actively reconfigure and change the organisations they examine.",
+    "Transparency obligations frequently fail and generate side-effects such as bureaucratisation, distrust, and window dressing.",
+    "Machine learning systems resist legibility because too many variables contribute to decisions, making procedural reconstruction uninformative.",
+    "Algorithms are difficult to locate because a matchmaking technique may be only a small part of a much larger distributed system.",
+    "Existing data-access initiatives like Social Science One and Facebook's Ad Library remain controlled by platforms and are plagued by delays and restrictions.",
+    "The 'APIcalypse' following the Facebook-Cambridge Analytica scandal restricted data access and made independent research harder."
   ],
   "contributions": [
-    "Introduces and elaborates 'observability' as a conceptual alternative/complement to transparency for platform governance, distinguishing it by its emphasis on the conditions and practices of observing.",
-    "Articulates three concrete regulatory principles: (1) expand the normative and analytical horizon (using public interest as benchmark), (2) observe platform behaviour continuously over time, and (3) strengthen capacities for collaborative knowledge creation.",
-    "Offers a typology and critical assessment of practical data-access approaches for studying platforms.",
-    "Proposes institutional mechanisms — including 'centres of expertise' and a mandated, well-funded European Platform Observatory with regulatory backing — to operationalise observability."
+    {
+      "text": "Introduces and develops the concept of observability as a pragmatic, knowledge-focused alternative to transparency for platform accountability."
+    },
+    {
+      "text": "Articulates three regulatory principles: expanding the normative/analytical horizon, continuous observation over time, and strengthening collaborative knowledge creation."
+    },
+    {
+      "text": "Proposes public interest as a normative benchmark for assessing platform behaviour in media and market regulation contexts."
+    },
+    {
+      "text": "Proposes concrete institutional ideas such as structured information interfaces, centres of expertise, and a European Platform Observatory with regulatory support."
+    }
   ],
-  "framing": "The paper positions itself within critical scholarship on transparency and algorithmic accountability, platform studies, and regulation theory, engaging debates on surveillance/informational/digital capitalism and the 'platform society'. It treats accountability as a mediated, material social relation (drawing on Bovens, Power, Flyverbom, and STS perspectives) and intervenes in contemporary European and US policy debates over platform regulation such as the Digital Services Act.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The authors acknowledge that public interest is neither well defined nor without alternatives and is in need of specification.",
+      "page": 11,
+      "quote": "public interest is neither well defined nor without alternatives"
+    },
+    {
+      "text": "There is no one-size-fits-all approach to data access; suitable access must be decided on a per-platform basis.",
+      "page": 19,
+      "quote": "there simply is no one-size-fits-all approach able to cover all types of platforms, audiences, and concerns"
+    },
+    {
+      "text": "Increased observability would prompt reactions, adaptations, and gaming by stakeholders, and fundamental power asymmetries may remain.",
+      "page": 21,
+      "quote": "actors seeking to ‘game’ the system and even platform owners themselves"
+    },
+    {
+      "text": "The authors note serious privacy concerns across all four data-access approaches, which may require more restrictions rather than fewer.",
+      "page": 18,
+      "quote": "Across all these four approaches we encounter serious privacy concerns."
+    }
+  ],
+  "framing": "The paper positions itself within critical platform studies, science and technology studies, and internet governance scholarship, engaging specifically with the critical literature on transparency as a policy panacea (e.g. Ananny & Crawford, Etzioni, Flyverbom) and on accountability as a social relation (Bovens). It intervenes in ongoing European and US regulatory debates about algorithmic transparency, such as the Digital Services Act and the German Medienstaatsvertrag.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

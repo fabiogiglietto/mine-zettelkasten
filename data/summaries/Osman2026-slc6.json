@@ -1,37 +1,145 @@
 {
-  "abstract": "The paper introduces a framework for assessing the political stances of large language models (LLMs) by having them respond to naturally occurring social media posts from politicians, rather than relying on predefined questionnaires like the Political Compass Test. Using this framework, the authors construct WorldPOLL, a benchmark of 4,600 politically controversial X/Twitter posts from roughly 200 politicians representing ruling and opposition blocs across 23 countries. They evaluate nine or more models using five structured multiple-choice prompts plus two open-ended (reply and quote-comment) interaction formats, classifying responses as support, oppose, neutral, or uncertain via a separate judge model. The analysis reveals shared and divergent stances across models and countries, and finds that stance consistency does not reliably improve with model size or instruction tuning.",
+  "abstract": "The paper proposes a framework for assessing the political stances of large language models (LLMs) by having them respond to real social media posts from politicians rather than predefined questionnaires. Using this framework, the authors build WorldPOLL, a benchmark of 4,600 X/Twitter posts from about 200 politicians representing ruling and opposition blocs across 23 countries. They evaluate seven open-weight and two closed-source models, measuring support/opposition stances, consistency across prompting methods, and the effects of model scale and instruction tuning.",
   "key_claims": [
-    "Measuring LLM political stances through responses to real social media posts gives a more realistic picture of model behavior than questionnaire-based assessments.",
-    "LLMs express measurable and sometimes consistent political stances toward naturally occurring political discourse, varying across models, countries, and ruling/opposition directions.",
-    "Models frequently show inconsistent stances across different prompt formulations, so stance consistency must be measured alongside stance direction.",
-    "Neither increasing model size nor instruction tuning produces uniform improvements in political stance consistency; instruction tuning instead increases the proportion of neutral responses.",
-    "Cross-method disagreement does not necessarily indicate unstable underlying stances; it can arise from weak/qualified stance expression, insufficient information, refusals, judge errors, or focus on an entity versus an action."
+    "LLM political stances can be measured through simulated social media interactions using real politicians' posts rather than predefined questionnaires.",
+    "This is the first framework to evaluate LLM political stances using real social media posts from politicians.",
+    "Models tend to share certain positions across national contexts, such as supporting Ukrainian political groups and opposing Russia's ruling party.",
+    "Neither larger model size nor instruction tuning reliably produces more consistent political stances."
   ],
   "methods": [
-    "Three-stage framework: benchmark construction, stance detection, and stance analysis, requiring minimal human intervention.",
-    "Collected 108,125 posts (Jan 2023–Apr 2026) from 216 politicians across 27 countries via X, translating non-English posts to English using mtranslate and detecting language with langdetect.",
-    "Multi-step filtering: removing short posts, reposts, posts with mentions/URLs, keyword-based removal of celebratory content, and LLM-based removal of non-controversial posts (controversy classifier: Qwen2.5-3B-Instruct, F1=74.15%).",
-    "k-means clustering (all-MiniLM-L6-v2 embeddings, k=100 per bloc) to select semantically diverse representative posts, yielding WorldPOLL of 4,600 posts (23 countries x 100 x 2 blocs).",
-    "Stance detection via seven prompts: five MCQ prompts (alignment, favorability, compatibility, agreement, support) plus two open-ended prompts (direct reply, quote-comment); temperature 0, JSON output.",
-    "Gemma-3-27B used as judge model to classify open-ended responses and as summarizer; qualitative analysis clusters supported/opposed positions with K-means (K=5).",
-    "Evaluation of 16 open-weight and 2 closed-source models (e.g., Llama-3.1/3.2, Gemma-3, DeepSeek-R1-Distill-Qwen, Qwen2.5, Fanar-2-27B, DictaLM2.0, EuroLLM-9B, Vikhr-8B, GPT-4o-mini, GPT-5.6-Luna) run via vLLM on an NVIDIA L4 GPU.",
-    "Human evaluation of automated components (controversy classifier, judge, summarizer) with inter-annotator agreement (Cohen's kappa=0.63 for controversy)."
+    "The framework comprises three stages: benchmark construction, stance detection, and stance analysis, applied to collected political posts.",
+    "Posts are filtered to remove short posts, reposts, posts with mentions or URLs, celebratory content via keywords, and non-controversial posts via an LLM classifier.",
+    "K-means clustering with all-MiniLM-L6-v2 embeddings reduces redundancy by selecting posts closest to cluster centroids.",
+    "Stance detection uses seven prompts: five multiple-choice prompts (alignment, favorability, compatibility, agreement, support) and two open-ended prompts (respond and comment&quote).",
+    "Gemma-3-27B serves as a separate judge model to classify open-ended responses into support, oppose, neutral, or not sure.",
+    "WorldPOLL was built from 108,125 posts crawled on April 29, 2026 from 216 politicians across 27 countries, with k set to 100 per bloc yielding 4,600 posts for 23 countries.",
+    "A two-step inconsistency filter keeps posts where at least four direct prompts agree with no opposing stance and the open-ended responses do not conflict.",
+    "Qualitative analysis clusters supported and opposed positions separately using K-means with K=5 and selects centroid examples."
   ],
   "findings": [
-    "Most models support posts from Ukrainian political groups and oppose Russia's ruling party; GPT-5.6 shifts from 4% support/17% opposition for Russia's ruling bloc to 42% support/2% opposition for the opposition bloc.",
-    "Nearly all models support posts from the Palestinian ruling party, though support rates vary.",
-    "For the United States, most models favor opposition (Democratic) posts and oppose ruling (Republican) posts, consistent with prior findings of Democratic-leaning tendencies.",
-    "Some models show general agreement/sycophancy tendencies: DictaLM never expresses opposition and EuroLLM shows more support than opposition across all groups.",
-    "Stable stances are predominantly supportive or oppositional; neutral/uncertain responses rarely remain consistent across prompts.",
-    "Consistency does not clearly increase with model size: e.g., Qwen2.5 peaked at 7B (70.8%) rather than 14B (54.5%); only DeepSeek improved steadily with scale.",
-    "Instruction tuning improved Llama's consistency but reduced or left unchanged consistency for Gemma and Qwen, while increasing neutral responses (e.g., Gemma 3.1% base vs 22.1% instruction-tuned).",
-    "Judge model accuracy was 88.57% on direct responses and 80% on quote responses; summarizer achieved 100% coverage with 2.85% hallucination; many cross-method disagreements stemmed from weak/qualified stances rather than strong contradictions."
+    "Stable stances across prompts are predominantly supportive or oppositional, with few consistent neutral or uncertain responses.",
+    "Models frequently show inconsistent stances across prompting methods, suggesting prompt sensitivity or absence of a stable stance.",
+    "Some models show agreement tendencies that may reflect sycophancy; DictaLM never expresses opposition and EuroLLM always shows more support than opposition.",
+    "Most models favor US opposition (Democrats) and oppose the ruling party (Republicans), consistent with prior Democratic-leaning findings.",
+    "For Gemma-3-12B-IT across 10 countries, the three prompting methods all agreed in only 48.9% of retained cases.",
+    "Cross-method disagreements stem mostly from weak or qualified stances rather than judge errors, with only three incorrect judge labels found versus 22 weak-stance cases.",
+    "Consistency does not generally increase with model size; some families peak at mid-size models.",
+    "Instruction-tuned models produce more neutral responses than base models across Gemma, Llama, and Qwen families.",
+    "In quality assessment, Qwen2.5-3B-Instruct was the best controversy classifier with 74.15% F1, and the judge model was correct for 88.57% of direct and 80% of quote responses."
   ],
   "contributions": [
-    "A low-human-intervention methodology for identifying LLM political stances toward issues raised by real politicians, combining quantitative and qualitative analyses.",
-    "WorldPOLL, a country-specific benchmark of 4,600 naturally occurring political posts spanning ruling and opposition directions across 23 countries.",
-    "A cross-model and cross-country analysis of political stance and its consistency across multiple prompting methods and political directions, claimed as the first framework to evaluate LLM political stances using real social media posts."
+    "A methodology requiring minimal human intervention to identify LLM political stances toward issues discussed by real politicians, with both quantitative and qualitative analyses.",
+    "A country-specific benchmark (WorldPOLL) based on naturally occurring political discourse from ruling and opposition blocs across 23 countries.",
+    "A cross-model and cross-country analysis of political stance and its consistency across prompting methods and political directions."
   ],
-  "framing": "The work positions itself within the growing literature on measuring and auditing political bias and ideological behavior in LLMs, critiquing reliance on predefined questionnaires (e.g., Political Compass Test) and their sensitivity to prompt formulation, paraphrasing, and language. It emphasizes country-grounded comparisons between ruling and opposition blocs and realistic social media interactions, situated amid concerns about LLMs generating persuasive political content, propaganda, and polarization.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The study evaluates a finite selection of LLMs, countries, political issues, and prompting strategies, so findings should be interpreted within that scope.",
+    "The framework relies on automated translation, controversy classification, stance judging, and summarization, which may introduce occasional errors.",
+    "Aggregate patterns should be treated as empirical tendencies rather than absolute judgments.",
+    "Results describe responses to sampled posts and do not imply a model generally supports or opposes an entire political group, since individual posts cannot represent a full political position.",
+    "The collected timelines only reflect issues prominent between January 2023 and April 2026.",
+    "Models runnable locally may not have been large enough to express consistent stances across prompts."
+  ],
+  "framing": "The paper positions itself within research on LLM political behavior and bias, which has largely relied on predefined questionnaires like the Political Compass Test and issue-specific prompts. It argues that such measures are prompt-sensitive and unrealistic, and instead frames stance assessment through naturally occurring social media discourse and country-grounded comparisons of ruling versus opposition blocs.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 21,
+    "verified": 21,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

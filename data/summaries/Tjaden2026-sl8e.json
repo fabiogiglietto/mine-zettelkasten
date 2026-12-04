@@ -1,37 +1,114 @@
 {
-  "abstract": "This study investigates whether TikTok's algorithm disproportionately exposes non-partisan, politically disinterested users to far-right political content in Germany. Using an automated sock-puppet audit of 118 simulated non-partisan users during three 2024 regional elections and the 2025 federal election (266,161 videos observed), the authors measure incidental exposure to party content while holding individual user behavior, networks, location, and time constant. They find that political content comprises roughly 5–7% of these users' feeds and that, among unsolicited political videos, content mentioning and supporting the far-right AfD party dominates relative to all other parties. Descriptive analysis attributes this advantage to a greater volume of accounts posting pro-AfD content and more viral AfD videos rather than overt platform favoritism.",
+  "abstract": "The paper audits how much and what kind of unsolicited political content new, non-partisan TikTok users in Germany encounter in their feeds around the 2024 regional elections and 2025 federal election. Using 118 automated sock-puppet accounts that never engaged with political content, the authors measure exposure to content mentioning and supporting Germany's seven major parties. They find that political content makes up 5-7% of these users' feeds and that content mentioning and supporting the far-right AfD appears substantially more often than content for any other party, a disparity they link to a larger number of supportive accounts and viral videos rather than individual user behavior.",
   "key_claims": [
-    "Non-partisan TikTok users are more frequently exposed to political content mentioning and supporting populist, right-wing parties (the AfD) than to content about moderate parties (H1).",
-    "The AfD exposure advantage is not driven by individual user behavior, since the audit design holds user preferences, likes, networks, location, and timing constant.",
-    "Posts mentioning or supporting the AfD benefit from greater 'supply and demand' — more accounts posting supportive content and more viral posts — relative to moderate parties (H2).",
-    "The disparity is interpreted as emerging from content popularity and volume (especially from non-party 'multiplier' accounts) rather than algorithmic favoritism toward a particular ideology.",
-    "Incidental exposure disparities among non-partisan users raise concerns for fair elections, consumer/minor protection, and the amplification of populists' 'discursive power.'"
+    "Non-partisan TikTok users are exposed to far more content mentioning and supporting the far-right AfD than any other German party.",
+    "Because individual user behavior was held constant by design, the observed partisan exposure disparities cannot be attributed to personalized user preferences.",
+    "The AfD exposure advantage is associated with a greater volume of supportive accounts and viral videos rather than platform ideological favoritism.",
+    "Incidental exposure to political content matters most for non-partisan, politically disinterested users, who are the focus of the study."
   ],
   "methods": [
-    "Sock-puppet audit using 118 automated, non-partisan user accounts (34 in 2024 regional elections, 84 in 2025 federal election).",
-    "Bots scrolled the 'For You' feed ~1 hour/day for ~4–6 weeks, liking only non-political interest content (e.g., #comedy, #cooking, #nature) and performing occasional non-political searches, while a blacklist of political keywords prevented engagement with political content.",
-    "Collected all videos shown to users (exposure), including engagement metrics, creator accounts, and descriptions; downloaded available videos and transcribed audio via Voxtral.",
-    "Classified political content, party mentions, and party sentiment (support) using large language models (Gemini 3.1 Flash-Lite Preview; earlier round compared six LLMs with Gemini 2.5 Pro best), validated against human coders (binary political F1=0.93; Krippendorff's alpha=0.84).",
-    "Identified official party/politician accounts using the Barth et al. (2025) list; classified seven major German parties (AfD, BSW, Die Linke, CDU, SPD, FDP, Greens) along a left-right dimension.",
-    "Analyzed exposure with linear mixed-effects models (random intercepts for users, videos nested within users), estimated separately per party, with parametric bootstrap (N=100) confidence intervals; conducted exploratory descriptive analysis of engagement, viral posts, and uploader accounts."
+    "The authors ran a sock-puppet audit with 118 automated accounts emulating new, non-partisan users, split across the 2024 regional elections (34 users) and 2025 federal election (84 users).",
+    "Each automated user was online about one hour daily, watching and liking only non-political interest videos while a blacklist of political keywords prevented engagement with political content.",
+    "Videos were classified using large language models based on transcripts (available for 60% of videos) or video descriptions, validated against human coders.",
+    "Exposure was analyzed using linear mixed-effects models with random intercepts for users, estimated separately per party with bootstrapped confidence intervals.",
+    "Data were collected around East German regional elections (Aug-Oct 2024) and the German federal election (Jan-Apr 2025), totaling 266,161 videos."
   ],
   "findings": [
-    "Overall probability a video was political: 6.6% (2025 federal) and 4.8% (2024 regional); users encountered roughly 35–49 political videos per week without engaging with political content.",
-    "Probability a video mentioned the AfD was 0.8% (regional) and 1.7% (federal) — 1.8x (regional) and 3.4x (federal) more likely than any other party.",
-    "Probability a video supported the AfD was 0.3% (regional) and 0.7% (federal) — 3.3x (regional) and 3.9x (federal) more likely than any other party.",
-    "Exposure to pro-AfD content occurred faster: after ~400 videos (~1 hour), 53% (regional) and 89% (federal) of users had encountered pro-AfD content, versus far lower shares for other parties.",
-    "Far-left and far-right parties had the highest share of supportive-to-mention videos (Die Linke 69%, BSW 46%, AfD 40%) versus moderate parties (CDU/CSU 12%, FDP 22%, Greens 23%, SPD 27%).",
-    "AfD had the lowest share of supportive content coming from official party/politician accounts (20% regional, 35% federal), indicating heavy reliance on unofficial supporters/'multipliers.'",
-    "AfD videos were not notably different in mean/median likes but deviated strongly in number of viral posts (>100,000 likes) and number of unique accounts uploading supportive content.",
-    "A robustness check using only exposure to official party accounts confirmed the AfD advantage (AfD videos 1.5x more likely from an official account than the next-highest party, SPD)."
+    "Political content comprised roughly 5-7% of non-political users' feeds, around 6.6% during the federal election and 4.8% during the regional elections.",
+    "Videos were 1.8 times (regional) and 3.4 times (federal) more likely to mention the AfD than any other party.",
+    "Videos supporting the AfD were 3.3 times (regional) and 3.9 times (federal) more likely to appear than support for any other party.",
+    "Users encountered AfD-supportive content faster than content for any other party; by about one hour of scrolling 89% had seen pro-AfD content in the federal election.",
+    "AfD had the lowest share of supportive content coming from official party politicians, implying non-party multipliers drove its visibility.",
+    "AfD content was not markedly different in average likes but deviated substantially in number of viral posts and number of unique uploading accounts."
   ],
   "contributions": [
-    "Provides rare empirical evidence on political communication and algorithmic curation specifically on TikTok, where prior research is scant relative to Facebook, X, and YouTube.",
-    "Demonstrates a design that isolates algorithmic/content effects by holding individual user behavior, networks, location, and time constant, ruling out personalization as the driver of observed disparities.",
-    "Extends evidence of a right/conservative visibility advantage (previously shown for US TikTok, X, Facebook, YouTube) to the German multi-party context during real election periods.",
-    "Offers a simplified three-input model of algorithmic curation (content/supply, collective behavior/demand, individual behavior) to interpret exposure disparities.",
-    "Illustrates how sock-puppet audits can supply independent accountability for large platforms amid restricted researcher data access."
+    "Provides rare empirical evidence on political communication on TikTok, where prior research had focused mainly on Facebook, X, and YouTube.",
+    "Introduces an audit design that holds individual user behavior, networks, location, and time constant, isolating content and collective behavior as drivers of exposure disparities.",
+    "Demonstrates a measurable right/conservative exposure advantage for the AfD among non-partisan German users during real election periods.",
+    "Offers a method of platform accountability through audit studies in an environment where researcher access to platform data is restricted."
   ],
-  "framing": "The paper situates itself in political communication research on algorithmic curation, incidental exposure, and the 'discursive power' of political actors on social media, engaging debates about whether populist right-wing parties enjoy a reach advantage online. It frames TikTok as a consequential and understudied platform for young voters and uses the German case—with its strict offline media-balance regulations and the AfD's rising youth support—to probe fairness and accountability concerns in algorithmically mediated political exposure.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Sock puppets are limited in the number of users they can simulate and in approximating real human behavior.",
+    "The design prioritizes internal validity over external validity, and East German regions have limited external validity.",
+    "Descriptive analyses cannot support causal inference, and factors like user self-selection, targeted ads, and content-level style were not assessed.",
+    "The authors cannot determine whether multiplier accounts promoting AfD content were real users or automated bots, or whether they were operated from abroad."
+  ],
+  "framing": "The paper situates itself in political communication research on algorithmic curation and the \"discursive power\" of parties on social media, extending a literature documenting right-wing/populist advantages on Facebook, X, and YouTube to the understudied TikTok platform. It foregrounds incidental exposure among non-partisan voters as a concern for fair elections and protection of (young) minors in Germany's distinctive media-regulatory context.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

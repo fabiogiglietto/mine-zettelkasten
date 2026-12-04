@@ -1,37 +1,146 @@
 {
-  "abstract": "This study investigates how ordinary media users, rather than journalists or scholars, define what counts as 'news' in hybrid media environments across four countries. Drawing on chat-based focus groups and in-depth and think-aloud interviews with 232 participants in Brazil, India, the UK, and the US, the authors identify two coexisting public definitions of news: a 'core' definition aligned with traditional journalism and an 'expanded' definition emerging in digital contexts. Both are structured around three criteria of 'news-ness': content, format, and relevance. The paper argues that users perform their own everyday boundary work, distinguishing news from non-news in ways that increasingly diverge from professional definitions online.",
+  "abstract": "This study investigates how ordinary media users—rather than journalists or scholars—define what counts as news across traditional and digital media environments. Drawing on eight chat-based focus groups and 162 in-depth and think-aloud interviews with 232 participants in Brazil, India, the UK, and the US, the authors identify two public definitions of news: a shared 'core' definition aligned with traditional journalism and an 'expanded' definition that emerges in digital contexts. Both are structured around three criteria of 'news-ness': content, format, and relevance.",
   "key_claims": [
-    "Users share a stable 'core' definition of news centered on consequential/political and negative content, journalistic tone and format, and current national/global relevance.",
-    "In digital media contexts, users adopt an 'expanded' definition that includes positive, entertaining, humorous, commercial, older, local, and personally relevant content from non-journalistic sources.",
-    "News-ness is evaluated along three key dimensions—content (what is communicated), format (how it is communicated), and relevance (temporal and spatial)—and not all criteria are mandatory; format alone can render information news regardless of content.",
-    "There is a growing gap between public perceptions of 'news' and professional journalistic practice: not all journalism is seen as news, and much of what users call 'news' online is not journalistic.",
-    "Users engage in everyday boundary work, actively defining what is 'not news' (e.g., dismissing entertainment, gossip, or outdated coverage even from established outlets like the BBC or CNN)."
+    "Users share a core understanding of news based on content (politics, negativity), format (journalistic tone and style), and social relevance (current, national information), but these criteria expand in digital contexts to include positivity, entertaining news, and personal updates.",
+    "Format alone can render information news regardless of its content, meaning not all news-ness criteria are mandatory.",
+    "Professional authority alone does not guarantee that content is considered news—users dismiss entertaining or outdated coverage even from established brands as 'not really news.'",
+    "Users distinguish between journalism and news: not all journalism is seen as news, and not everything people call news is journalistic.",
+    "This is claimed to be the most expansive and global empirical investigation of what news means to the public to date."
   ],
   "methods": [
-    "Qualitative secondary analysis of a dataset originally collected for the Reuters Institute's Trust in News Project (2021–2022).",
-    "Eight chat-based focus groups (70 participants) conducted by YouGov, split by higher- and lower-trust participants across the four countries.",
-    "62 in-depth video interviews probing platform experiences, feelings about news, and attitudes toward journalism.",
-    "100 think-aloud interviews with lower-trust participants interacting in real time with Google, Facebook, and (in India and Brazil) WhatsApp.",
-    "Cross-national comparative design spanning Global North (UK, US) and Global South (Brazil, India) media markets, with variation in age, gender, and news trust.",
-    "Inductive, iterative coding in NVivo with a shared coding framework, at least two coders per transcript, and translation of Portuguese and Hindi data into English."
+    "The study is a secondary analysis of qualitative data collected for a news-trust project, combining eight chat-based focus groups, 62 in-depth interviews, and 100 think-aloud interviews with a total of 232 participants.",
+    "The four countries were selected to span the Global North and South, offering variation in media systems, politics, and journalistic cultures.",
+    "Chat-based focus groups were conducted by YouGov in January 2021, with two groups per country (one higher-trust, one lower-trust), opening with the question about associations with the word 'news.'",
+    "Think-aloud interviews involved participants engaging with Google, Facebook, and (in India and Brazil) WhatsApp in real time, describing content and identifying what they considered news.",
+    "Data were coded iteratively and inductively in NVivo using a shared coding framework, with each transcript coded by at least two researchers who resolved discrepancies by agreement."
   ],
   "findings": [
-    "Core definition — Content: participants associated news with politics and negativity, and strongly excluded entertainment; even legacy outlets (BBC, Fox, Indian TV) were dismissed as 'not news' when deemed too entertaining.",
-    "Core definition — Format: users expected a formal, professional journalistic tone, separation of facts from opinion, and an authoritative journalistic voice (though some preferred transparent opinion over pretended neutrality).",
-    "Core definition — Relevance: news was expected to be up-to-date ('current events') and to cover national and global affairs; 'old' or 'recycled' information often lost its news status.",
-    "Expanded definition — Content: on digital platforms users included positive, entertaining/soft news (celebrities, animals, human drama) and, especially in India, commercial content mimicking journalism.",
-    "Expanded definition — Format: users accepted news from non-journalistic actors (politicians, influencers, ordinary users, content creators) and tolerated satire/humor, though accuracy remained central.",
-    "Expanded definition — Relevance: digital news broadened to include intentionally revisited older content ('slow news'), local news via Facebook/WhatsApp, and personally useful updates from friends, family, and work-related interests.",
-    "The expanded definition surfaced mainly in individual (especially think-aloud) interviews, while normative core definitions dominated group discussions.",
-    "Demographic and cross-national patterns: older, more news-interested users and those familiar with Anglo-American journalism leaned on core definitions; younger and less news-oriented users, and participants in India and Brazil, emphasized personal relevance and practical/local information."
+    "At its core, participants defined news by consequential topics (politics, negativity), journalistic format, and current national and global relevance, often explicitly rejecting non-political or entertaining content as non-news.",
+    "Participants described news as dominated by negativity but often criticized and avoided it for this very quality, revealing a definitional tension.",
+    "A strong boundary was that news should be non-entertaining; even legacy outlets like Fox News or the BBC were dismissed when deemed too entertaining.",
+    "In digital settings, users became more flexible, including positive, entertaining, and commercial content as news, with commercial content treated as news especially in India.",
+    "Users accepted updates from non-journalistic actors such as politicians, content creators, and ordinary users on platforms like YouTube, Twitter, Facebook, and WhatsApp as news.",
+    "Digital media broadened news to include personally relevant, useful, and local information, including updates from acquaintances and family.",
+    "The expanded definition surfaced primarily in interviews, especially think-aloud interviews, and had limited presence in focus groups, which elicited more normative, socially agreed definitions.",
+    "Cross-national differences were modest but indicative: UK participants emphasized traditional ideals with the BBC as benchmark, while Indian and Brazilian participants prioritized personal relevance and practical information."
   ],
   "contributions": [
-    "Provides what the authors describe as the most expansive and global empirical investigation to date of what news means to the public, including Global South contexts often overlooked in prior research.",
-    "Develops a bottom-up, audience-centered typology of news distinguishing 'core' and 'expanded' definitions organized around content, format, and relevance.",
-    "Extends the concept of 'news-ness' and applies boundary work theory to audiences rather than journalists, documenting how users decide what is 'not news'.",
-    "Demonstrates that different qualitative methods elicit different definitions (abstract associations in focus groups vs. context-based judgments in think-aloud tasks) and that platforms shape lay understandings of news.",
-    "Proposes two possible mechanisms (contextual vs. personal) for how core and expanded definitions operate, flagging directions for future quantitative work."
+    "Provides a large-scale, cross-national bottom-up account of how users define news, spanning the Global North and South and multiple age and trust groups.",
+    "Introduces a two-layer framework distinguishing a 'core' and an 'expanded' public definition of news, each structured by content, format, and relevance.",
+    "Demonstrates that users perform everyday boundary work, articulating not only what news is but what it is not, enriching scholarship on news-ness and lay definitions.",
+    "Shows that different qualitative methods elicit different understandings of news—abstract associations in focus groups versus context-based judgments in think-aloud tasks.",
+    "Highlights a growing divergence between public perceptions of news and professional journalistic practice, particularly in digital contexts."
   ],
-  "framing": "The paper positions itself within the 'audience turn' in journalism studies, moving from top-down professional and normative conceptions of news (news values, boundary work) toward a user-centered, lived-experience view. It situates news as a relational media genre defined through comparison with other genres in a hybrid, platformized media environment, engaging debates about journalism's legitimacy and trust crises across the Global North and South.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The study primed participants to think about news from the outset and did not systematically compare definitions across platforms or sectors, nor elicit definitions without priming.",
+      "page": 21,
+      "quote": "we primed the topic of news from the outset, and focused on definitions emerging from users’ evaluations and everyday platform use."
+    },
+    {
+      "text": "Because datasets spanned different participants across methods, the authors could not disentangle whether varying definitions reflect contextual activation or stable personal differences, requiring quantitative follow-up.",
+      "page": 20,
+      "quote": "Since our datasets span different participants across methods, we cannot disentangle these mechanisms, which requires systematic quantitative analysis"
+    },
+    {
+      "text": "Findings were shaped by the COVID-19 pandemic timing, when the role of news intensified, warranting revisiting in more routine times and other crises.",
+      "page": 21,
+      "quote": "Our findings are also shaped by the study’s timing during the COVID-19 pandemic, when the role of news intensified globally"
+    },
+    {
+      "text": "Think-aloud protocols centered on digital platforms and incidental exposure, with only occasional reflections on legacy media.",
+      "page": 21,
+      "quote": "think-aloud protocols centered on digital platforms and incidental exposure (Palmer and Toff 2024), with occasional spontaneous reflections on legacy media."
+    }
+  ],
+  "framing": "The paper positions itself within the 'audience turn' in journalism studies, advocating a bottom-up, user-centered perspective on news in contrast to top-down professional and normative definitions rooted in news values theory (Galtung and Ruge) and boundary work (Carlson). It situates news at the intersection of journalistic practices, media genres, and public interpretation, drawing on the concept of 'news-ness' within a hybrid, platformized media environment.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 10,
+    "relocated": 8,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }
