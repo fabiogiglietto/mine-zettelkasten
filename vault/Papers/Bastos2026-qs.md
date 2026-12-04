@@ -12,6 +12,7 @@ source_url: https://doi.org/10.4324/9781003359524-28
 podcast_url: 
 pdf_available: true
 discovery_date: 2026-12-04T01:50:45.564150Z
+supersedes: Bastos2025-ya
 ---
 
 # So Long Twitter, and Thanks for All the Tweets

@@ -18,7 +18,6 @@ Papers that step back from primary empirical study to critically assess the misi
 - [[Bak-Coleman2025-pm]]
 - [[Bak-Coleman2026-mk]]
 - [[Balluff2026-if]]
-- [[Bastos2025-ya]]
 - [[Bastos2026-qs]]
 - [[Baym2026-tr]]
 - [[Bechmann2026-dr]]
