@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1080/10584609.2026.2679475
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bechmann2026-dr.mp3
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-07-01T17:29:31.849022Z
 ---
 
@@ -22,25 +22,35 @@ discovery_date: 2026-07-01T17:29:31.849022Z
 
 ## Summary
 
-Bechmann argues that political communication research is stuck in an individual-level, causal-effects paradigm that is poorly suited to studying platforms as they actually operate — and as they are increasingly regulated under the EU's Digital Services Act. The paper proposes reframing platforms as *democratic infrastructure* and shifting analytic attention to *platform collective behavior*: the aggregate, infrastructural dynamics through which platforms shape public life. The DSA's data access and transparency regime, in this view, is not just a compliance mechanism but an opening for a new research agenda that treats collective and infrastructural phenomena — rather than isolated user effects — as the primary object of study.
+This Forum contribution argues that online platforms have become infrastructural to democratic life, yet their influence is too often studied through narrow experimental causal-effect models that miss systemic socio-technical dynamics. Bechmann introduces the concept of **platform collective behavior**—socio-algorithmic patterns emerging across populations from intertwined human-AI agency—as an alternative analytical lens that shifts attention from whether a single message persuades an individual to whether socio-algorithmic structures produce distortions in participation, exposure, and representation at population scale (PDF p. 3). The paper then evaluates whether Article 40 of the European Digital Services Act (DSA), which grants vetted researchers access to platform data, can enable robust investigation of systemic risks to democracy, concluding that such access is necessary but insufficient (PDF p. 6).
 
 ## Key Contributions
 
-- Introduces "platform collective behavior as democratic infrastructure" as a reframing concept for political communication scholarship.
-- Articulates a critique of dominant causal-effects paradigms as inadequate for platform-era phenomena.
-- Connects EU regulatory developments (notably the DSA) to methodological and theoretical renewal.
-- Sketches a forward-looking research agenda oriented around aggregate, infrastructural analysis.
+- Introduces **platform collective behavior** as a conceptual framework for analyzing emergent socio-algorithmic patterns—unequal participation, differential misinformation exposure, bot amplification, subgroup segregation—beyond narrow causal-effect models (PDF p. 3).
+- Offers a four-actor typology (users, professional actors, platform companies, regulatory institutions) mapping distinct forms of agency and influence in digital democracies (Table 1, PDF p. 4).
+- Provides a structured evaluation of what DSA Article 40 data access can and cannot enable for research on systemic democratic risks (PDF p. 3–6).
+- Identifies specific blind spots and future research directions, including standardized auditing scripts, longitudinal data stability, and integration of AI-content and moderation labels (PDF p. 6–7).
 
 ## Methods
 
-The paper is a conceptual and theoretical intervention rather than an empirical study. It builds its argument through engagement with the DSA's regulatory architecture and with existing debates in political communication and platform studies, using the regulatory shift as leverage to reframe field-level assumptions about what platforms are and how they should be studied.
+The paper is a conceptual Forum contribution. It develops the concept of platform collective behavior by drawing on collective-dynamics research and Science and Technology Studies (PDF p. 3), and analytically disaggregates platform influence into four actor types, each with distinct agency and influence (PDF p. 4). Methodologically it centers on trace data from naturalistic settings—historically accessed via APIs, scraping, GDPR data donations, and vetted datasets—and evaluates Article 40 of the DSA as a regulatory mechanism for vetted researcher access to both public and nonpublic platform data (PDF p. 3). No new data were created or analyzed.
 
 ## Findings
 
-- Political communication research systematically under-theorizes collective and infrastructural dimensions of platforms.
-- The causal-effects framework, while methodologically rigorous, misses the aggregate dynamics through which platforms mediate democracy.
-- DSA data access and transparency provisions materially enable research designs that go beyond individual-level causal inference.
-- Treating platforms as democratic infrastructure has consequences both for research questions and for how scholars should engage with regulators.
+- Platforms are infrastructural actors, not mere intermediaries; several very large platforms have user bases exceeding the population of any single nation-state, generating asymmetrical power over territorially bounded regulators (PDF p. 2).
+- DSA access lets researchers analyze engagement metrics, posts, exposure patterns, and network structures, but trace data alone cannot reveal user motivations, demographic profiles, or offline consequences without linked survey data or shared IDs (PDF p. 4).
+- DSA can disclose professional-actor agency and amplification dynamics but cannot determine whether online mobilization causes offline action or vice versa (PDF p. 5).
+- Algorithmic neutrality is untenable: platforms are inherently political because AI systems reflect corporate priorities, training data, and design decisions (PDF p. 5).
+- DSA provides limited leverage to investigate broader infrastructural and economic power—third-party data flows, hardware ownership, geopolitical leverage, and lobbying fall largely outside its research-access provisions (PDF p. 5–6).
+- Three blind spots undermine DSA access: its restriction to systemic risks (not democratic benefits), its dependence on platform-provided datasets with validity concerns, and its inability to capture infrastructural and economic influence through trace data (PDF p. 6).
+- Cases have already been filed with the EU Commission where adequate access was not provided despite legitimate vetted-researcher requests, and litigation timelines often exceed research project cycles (PDF p. 6).
+- The deepest democratic risk is the potential fusion of infrastructural platform power and sovereign state power into a single vertically integrated influence system, especially pertinent amid democratic backsliding (PDF p. 6).
+
+## Limitations
+
+- The paper is a conceptual Forum contribution; no new data were created or analyzed.
+- The proposed research agenda depends on effective DSA implementation and platform-provided data, whose completeness and consistency cannot be guaranteed.
+- Trace data alone cannot establish causal pathways between online exposure and democratic outcomes, nor capture infrastructural, economic, and geopolitical dimensions of platform power.
 
 ## Connections
 

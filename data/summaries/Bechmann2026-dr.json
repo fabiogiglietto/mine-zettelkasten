@@ -1,23 +1,108 @@
 {
-  "abstract": "This paper argues that political communication research should move beyond a narrow focus on causal effects of platform content on individual users toward analyzing platform collective behavior as a form of democratic infrastructure. Situated in the context of the EU's Digital Services Act (DSA), Bechmann contends that emerging regulatory and data access regimes require new conceptual and methodological frameworks. The piece calls for reorienting the field to study aggregate, infrastructural dynamics of platforms rather than isolated causal chains.",
+  "abstract": "This Forum contribution argues that online platforms have become infrastructural to democratic life, yet their influence is too often studied through narrow causal-effect models that miss systemic socio-technical dynamics. The author introduces the concept of 'platform collective behavior'—socio-algorithmic patterns emerging across populations from intertwined human-AI agency—as an alternative analytical lens. It evaluates whether Article 40 of the European Digital Services Act (DSA), which grants vetted researchers access to platform data, can enable robust investigation of systemic risks to democracy, concluding that such access is necessary but insufficient.",
   "key_claims": [
-    "Dominant causal-effects paradigms in political communication research are insufficient for understanding contemporary platform environments.",
-    "Platform collective behavior should be conceptualized as democratic infrastructure rather than as a set of discrete effects on individuals.",
-    "The DSA era creates both new opportunities and new imperatives for infrastructural, collective-level analysis of platforms."
+    "Platforms are not merely intermediaries of discourse but infrastructural actors embedded in economic, political, and technological systems, with user bases exceeding the population of any single nation-state and generating asymmetrical power over regulators.",
+    "Platform collective behavior should be analyzed as emergent socio-algorithmic patterns at the population level rather than as isolated individual persuasion effects.",
+    "DSA Article 40 data access is necessary but insufficient for fully assessing platform influence on democracy because its scope is limited to systemic risks and it depends on platform-provided datasets.",
+    "Algorithmic neutrality is untenable; platforms are inherently political because AI systems reflect corporate priorities, training data, and design decisions.",
+    "The deepest democratic risk is the potential fusion of infrastructural platform power and sovereign state power into a single vertically integrated influence system."
   ],
   "methods": [
-    "Conceptual and theoretical argument rather than empirical study.",
-    "Engagement with the regulatory framework of the EU Digital Services Act as context for reframing research agendas."
+    "The paper is a conceptual Forum contribution that develops the concept of platform collective behavior by drawing on collective dynamics research and Science and Technology Studies.",
+    "It analytically disaggregates platform influence into four actor types—users, professional actors, platform companies, and regulatory institutions—each with distinct agency, as laid out in Table 1.",
+    "The approach centers methodologically on trace data from naturalistic settings, historically accessed via APIs, scraping, GDPR data donations, and vetted datasets.",
+    "The analysis evaluates Article 40 of the DSA as a regulatory mechanism for vetted researcher access to public and nonpublic platform data."
   ],
   "findings": [
-    "Current research paradigms in political communication under-theorize collective and infrastructural dimensions of platforms.",
-    "The DSA's data access and transparency provisions enable research approaches beyond individual-level causal inference."
+    "DSA access lets researchers analyze engagement metrics, posts, exposure patterns, and network structures, but trace data alone cannot reveal user motivations, demographic profiles, or offline consequences without linked survey data.",
+    "DSA can disclose professional actor agency and amplification dynamics but cannot determine whether online mobilization causes offline action or vice versa.",
+    "DSA provides limited leverage to investigate broader infrastructural and economic power such as third-party data flows, hardware ownership, geopolitical leverage, and lobbying.",
+    "Three blind spots undermine DSA research access: its restriction to systemic risks, its dependence on platform-provided datasets with validity concerns, and its inability to capture infrastructural and economic influence through trace data.",
+    "Cases have already been filed with the EU Commission where adequate access was not provided despite legitimate vetted-researcher requests, and litigation timelines often exceed research project cycles."
   ],
   "contributions": [
-    "Proposes 'platform collective behavior as democratic infrastructure' as a reframing for political communication scholarship.",
-    "Links regulatory developments (DSA) to methodological and theoretical renewal in the field.",
-    "Provides a research agenda for moving beyond causal-effects paradigms."
+    "Introduces 'platform collective behavior' as a conceptual framework for analyzing emergent socio-algorithmic patterns beyond narrow causal-effect models.",
+    "Offers a four-actor typology (users, professional actors, platform companies, regulatory institutions) mapping distinct forms of agency and influence in digital democracies.",
+    "Provides a structured evaluation of what DSA Article 40 data access can and cannot enable for research on systemic democratic risks.",
+    "Identifies specific blind spots and future research directions, including standardized auditing scripts, longitudinal data stability, and integration of AI-content and moderation labels."
   ],
-  "framing": "The paper positions itself within political communication and platform governance scholarship, engaging debates about the limits of media effects research and the role of digital infrastructures in democracy. It responds specifically to the shifting European regulatory landscape shaped by the DSA.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    "The paper is a conceptual Forum contribution; no new data were created or analyzed.",
+    "The proposed research agenda depends on effective DSA implementation and platform-provided data, whose completeness and consistency cannot be guaranteed.",
+    "Trace data alone cannot establish causal pathways between online exposure and democratic outcomes, nor capture infrastructural, economic, and geopolitical dimensions of platform power."
+  ],
+  "framing": "The paper positions itself within political communication and computational communication research, challenging the field's tradition of experimental causal-effect studies of persuasion. It draws on collective dynamics research and Science and Technology Studies to reframe platform influence as systemic, distributed human-AI agency, and engages directly with EU platform regulation (the DSA) as both an opportunity and constraint for democratic accountability research.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 14,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

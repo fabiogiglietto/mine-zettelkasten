@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.4324/9781003628088-6
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/FitzGerald2025-nv.mp3
-pdf_available: false
+pdf_available: true
 discovery_date: 2025-11-15T00:00:00Z
 ---
 
@@ -22,22 +22,33 @@ discovery_date: 2025-11-15T00:00:00Z
 
 ## Summary
 
-This paper examines how coordinated informational manipulation campaigns persist over time by adapting to and appropriating emerging events. Rather than treating influence operations as discrete, short-lived bursts, the authors frame them as ongoing, opportunistic enterprises that maintain relevance by latching onto new crises, controversies, and news cycles. The central argument is that persistence itself is a strategic property of manipulation campaigns, achieved through the continual appropriation of whatever is salient in the public information environment.
+This book chapter introduces the concept of **"conspiratorial publics"** to explain how enduring, digitally networked communities of conspiracy theorists persist on social media and repeatedly fold emerging events into an existing body of belief. The authors argue that conspiracy theories endure because of a dynamic interaction between the social nature of digitally mediated communication and the technical affordances of platforms (PDF p. 2). Through a case study of the #MauiPsyOps hashtag that spread on X (formerly Twitter) after the 2023 Maui wildfires, they show how conspiracy theorists exploit affordances—especially co-hashtagging and "trading up the chain"—to amplify conspiratorial narratives alongside legitimate crisis information. They position these practices as a form of Strategic Digital Information Operation (SDIO) and introduce the notion of a maintained "conspiratorial canon" to explain the recurrence of tropes across different events.
 
 ## Key Contributions
 
-- Reframes informational manipulation as a durable, adaptive phenomenon rather than a series of isolated campaigns.
-- Highlights the appropriation of emerging events as a core mechanism through which manipulation operations sustain attention and influence.
-- Provides a conceptual vocabulary for analyzing the longevity and opportunism of coordinated influence efforts.
+- Introduces **"conspiratorial publics"**: enduring, digitally networked collectives that sustain and propagate conspiracy theories by continually integrating emerging events into an evolving conspiratorial canon (PDF p. 9).
+- Develops **"conspiratorial canon"** as a narrative "hook" that lets developing events be caught and incorporated into existing conspiratorial narratives, positioning conspiracy theorists like fans engaging with a fictional world (PDF p. 8).
+- Connects these community practices to the volume's framework of **SDIOs**, arguing members deliberately manipulate the information environment to reinforce ideologically aligned beliefs (PDF p. 17).
+- Provides an empirical case study (#MauiPsyOps) demonstrating co-hashtagging and trading up the chain as amplification mechanisms (PDF p. 13).
+- Distinguishes conspiratorial publics from existing frameworks of **issue publics** and **ad hoc publics**, chiefly by their consistent presence versus formation around a single verified event (PDF p. 7).
 
 ## Methods
 
-Not specified in the available abstract.
+The authors collected posts containing #MauiPsyOps via the Twitter API between August 14 and 22, 2023, purposively sampling the hashtag for its high proportion of conspiratorial content (PDF p. 10). They conducted a qualitative reading of the key originator account (a "nano-sized" account of ~10,000 followers, anonymised as @UserM) to trace how conspiratorial narratives were attached to the fires (PDF p. 10). Accounts were anonymised by audience size—nano-sized accounts hidden, micro-influencers (over 25,000 followers) displayed by username. They also analysed co-hashtag usage and post volume over time, visualising hourly post volume and the hashtags most frequently paired with #MauiPsyOps (PDF p. 14).
 
 ## Findings
 
-- Manipulation campaigns persist over extended timeframes rather than dissipating after their initial deployment.
-- Persistence is achieved by appropriating emerging events, allowing campaigns to remain topically relevant and continue accumulating engagement.
+- #MauiPsyOps was used from the outset alongside both mainstream crisis hashtags like #MauiFires and dedicated conspiratorial hashtags like #WEF and #DEW, letting conspiratorial content reach new audiences (PDF p. 13).
+- The hashtag spread through **"trading up the chain,"** moving from the nano-sized originator @UserM to micro- and meso-influencers with hundreds of thousands of followers (PDF p. 13).
+- The conspiratorial public formed in two stages: an initial **mobilisation** period of fringe accounts critical of FEMA's delayed aid, followed by an **amplification** stage ascribing blame to groups such as the WEF, the Democratic party, and Oprah Winfrey (PDF p. 16).
+- Conspiratorial hashtags such as #DEW, #WEF, and #SaveTheChildren persist at low but consistent levels across platforms (X, TikTok, Gab) and are reinvigorated by new events, never fully disappearing (PDF p. 17).
+- Epistemic uncertainty and lost situational control from power and telecommunication outages during the fires left the community especially vulnerable to misinformation (PDF p. 11).
+
+## Limitations
+
+- The case study is situated within the Anglosphere and is therefore Western-centric.
+- Further research is needed on how conspiratorial publics emerge outside Western contexts and across cultural, linguistic, and platform-specific differences.
+- Future work should explore how localised sociopolitical conditions, digital infrastructures, and algorithmic ecosystems shape conspiratorial public dynamics.
 
 ## Connections
 

@@ -1,33 +1,119 @@
 {
-  "abstract": "This paper evaluates how X's Community Notes operates across diverse polarization contexts. As of 1 March 2025 X had disclosed 1.88 million notes and 135.17 million ratings (the abstract rounds these to 1.9 million and 135 million); after X's own preprocessing (notes with at least five ratings, raters with at least 10 ratings) the analyzed set is 1.45 million notes on 886,370 posts, rated 133.20 million times by 821,250 contributors. Replicating X's matrix factorization and comparing its latent ideology with multidimensional ideology scaling of follower networks in 13 countries, the authors show that the Community Notes model captures each country's main polarizing divide. Because only notes with cross-ideological agreement are surfaced, polarizing content is, by design, systematically undermoderated, as notes on four elections show.",
+  "abstract": "The paper evaluates X's Community Notes crowd-sourced moderation system across diverse national polarization contexts. Analyzing 1.9 million notes and 135 million ratings through March 2025 alongside multidimensional ideological scaling in 13 countries, the authors show that the system reliably captures each country's main polarizing dimension and surfaces only notes with cross-partisan support. They argue that this design feature means polarizing content—especially around elections—is systematically undermoderated, posing risks to electoral integrity.",
   "key_claims": [
-    "The latent ideological dimension inferred by Community Notes reliably identifies the main ideological divide in all 13 countries studied, aligning with Left-Right and, to varying degrees, an Anti-Elite dimension.",
-    "Because the system surfaces only notes that receive broad cross-ideological agreement, content that strongly activates polarization is systematically undermoderated, regardless of its factuality.",
-    "The fraction of polarizing content left unresolved is a platform design choice, set by the ideological diversity threshold and the regularization of the model's parameters.",
-    "Substituting crowd-sourced for expert fact-checking introduces a \"demonstrable and structural asymmetry\" in the moderation of politically salient content such as elections."
+    "Because Community Notes only displays notes that garner broad cross-ideological agreement, polarizing content is systematically undermoderated by design.",
+    "The latent ideological dimension inferred by Community Notes captures the main polarizing dimension across all 13 countries studied.",
+    "Notes related to recent elections are systematically less likely to be moderated than other notes, creating risks for electoral processes.",
+    "Relying on consensus rather than factuality is an inherent limitation of the system when addressing polarizing content."
   ],
   "methods": [
-    "Data: X's public Community Notes release as of 1 March 2025 (1.88M notes, 135.17M ratings from 1.15M contributors; 4.83M note requests). After X's preprocessing: 1.45M notes on 886,370 posts, rated 133.20M times by 821,250 contributors. Post content and authors were collected for 616,104 posts associated with 83.5% of non-deleted notes.",
-    "Replication of X's regularized matrix factorization to infer note and rater biases and latent ideologies; inferred note biases predict Helpful Status with an AUC of 0.92 and Not Helpful Status with an AUC of 0.97.",
-    "Multidimensional ideology scaling of accounts following MPs in 23 countries (correspondence analysis, mapped to Global Party Survey Left-Right and Anti-Elite dimensions), analyzed for the 13 countries where at least a thousand positioned accounts authored posts with proposed notes.",
-    "Topic classification (Antypas et al. taxonomy; Manifestoberta for political topics) and keyword curation of election-related notes for the 2024 US presidential, 2024 UK general, 2024 French legislative and 2025 German federal elections, compared with all notes from one month before to one week after each election."
+    "The authors analyzed X's publicly disclosed Community Notes dataset of 1.88 million notes receiving 135.17 million ratings from 1.15 million contributors as of March 2025.",
+    "They replicated X's regularized matrix factorization to infer global, rater, and note biases and latent ideologies for notes and raters.",
+    "They used follower-network ideological scaling calibrated with the Global Party Survey to position accounts on Left-Right and Anti-Elite dimensions.",
+    "Topic classification used translation to English plus general topic taxonomy models and the Manifestoberta model trained on the Manifesto Corpus for political classification.",
+    "They focused on 13 geographically diverse countries with at least a thousand X accounts with inferred political positions."
   ],
   "findings": [
-    "Of proposed notes arguing a post is misinformed or potentially misleading (73.0% of all notes), 11.97% reach Helpful Status, 2.81% reach Not Helpful Status, and 85.22% reach no conclusive status because they \"lacked sufficient ratings from diverse contributors\".",
-    "Election-related notes reach Helpful Status less often than all notes in the same period: US 2024 6.9% vs 14.7%; UK 2024 8.2% vs 10.9%; France 2024 12.8% vs 16.8%; Germany 2025 8.6% vs 11.9%. For comparison, 20.5% of scam notes and 17.1% of manipulated-media notes reach Helpful Status.",
-    "Note writing is concentrated: 1% of the 405 thousand contributors with note-writing privileges authored 31.2% of all proposed notes, and 35.8% of notes concern posts by only one thousand accounts.",
-    "A user's position on each country's main political dimension predicts the sign of the latent ideology of notes on their posts with AUCs from 0.729 (Israel) to 0.850 (Poland), averaging 0.808 across the 13 countries.",
-    "Politically divisive accounts rarely get Helpful notes: 3% of Elon Musk's annotated posts and less than 0.1% of the Kamala Harris campaign's.",
-    "In the US, 12.9% of annotated posts by Right-leaning users receive Helpful notes against 8.3% for Left-leaning users, consistent with Renault et al., though the authors caution that differential post deletion may partly explain the gap.",
-    "Expert fact-checking articles appear in only 3.5% of proposed notes; in the US, notes citing them reach Helpful Status at higher rates (21.3%).",
-    "Stated limitations: a snapshot up to 1 March 2025, a heuristic country segmentation, analysis limited to posts still available at collection, and a self-selected contributor population."
+    "Only about 12% of proposed notes arguing a post is misleading reach Helpful Status and become visible, while 85% lack sufficient diverse ratings for a conclusive status.",
+    "Election-related notes reached Helpful Status less often than overall notes in the same period across all four elections studied, e.g., 6.9% vs 14.7% in the US.",
+    "In the US, note latent ideology closely tracks Left-Right leaning, with 95% of notes on Republican members' posts having negative latent ideology.",
+    "The latent axis learned by X aligns closely with each country's most structuring political direction, averaging an AUC of 0.808 across 13 countries.",
+    "Notes citing expert fact-checking sources attained Helpful Status at significantly higher rates than average, by about 21 percentage points.",
+    "Expert fact-checking articles appeared in only 3.5% of proposed notes, while news outlets were the dominant source.",
+    "Community Notes usage is highly unequal, with 1% of eligible contributors authoring 31.2% of all proposed notes."
   ],
   "contributions": [
-    "First cross-national test (13 countries) of the key hypothesis behind Community Notes' design: that its latent dimension captures the structuring political divide outside the United States.",
-    "Shows that undermoderation of polarizing content is a property of the bridging design rather than an operational glitch.",
-    "Provides election-specific evidence from four national elections of lower Helpful rates for election-related notes.",
-    "Informs policy as Meta, YouTube and TikTok deploy similar systems, Meta explicitly using X's open-source algorithm as the basis of its rating system."
+    "Provides the first empirical, global comparative test of the key hypothesis underlying X's Community Notes design across 13 countries.",
+    "Demonstrates that the learned latent axis aligns with both Left-Right and Anti-Elite dimensions of national politics beyond the US.",
+    "Identifies a structural asymmetry whereby politically salient and electoral content is systematically undermoderated regardless of factuality.",
+    "Offers a timely characterization relevant as other platforms (YouTube, TikTok, Meta) adopt similar crowd-sourced moderation systems."
   ],
-  "framing": "The paper engages research on crowd-sourced fact-checking and the bridging algorithm behind Community Notes, and debates over platforms replacing expert fact-checking with crowd-sourced moderation. It asks whether a system designed around a single US ideological dimension works in other national polarization structures, and what that implies for electoral integrity.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The analysis relies on a single snapshot of data up to 1 March 2025 and disregards fine-grained temporal dynamics.",
+    "Country segmentation is based on a heuristic using MP-following and national language rather than platform metadata.",
+    "Post analysis is restricted to non-deleted content, introducing potential bias since Helpful-Status posts are more likely removed by authors.",
+    "Contributors are self-selected and the platform provides no demographic or political information to characterize them."
+  ],
+  "framing": "The paper is situated in computational social science and misinformation research, engaging the debate over expert fact-checking versus crowd-sourced moderation. It positions itself against prior work that validated Community Notes mainly in the single-dimensional US context, arguing for assessing how the system's design assumptions generalize across diverse national polarization structures.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }

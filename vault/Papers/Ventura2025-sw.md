@@ -10,7 +10,7 @@ citation_count: 4
 open_access: false
 source_url: https://doi.org/10.1086/737172
 podcast_url: 
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-12-04T01:50:45.564236Z
 ---
 
@@ -22,24 +22,41 @@ discovery_date: 2026-12-04T01:50:45.564236Z
 
 ## Summary
 
-This paper uses a field experiment in Brazil to estimate the causal effects of deactivating WhatsApp on users' political knowledge, beliefs, and exposure to misinformation during an electoral period. Its central argument is that encrypted messaging platforms play a distinct role in political information ecosystems compared to feed-based social media like Facebook and Twitter, and that understanding misinformation requires moving beyond public-facing feeds into private, closed messaging spaces. By inducing participants to stop using WhatsApp and comparing treated and control users, the study brings experimental causal evidence to a platform that has been central to political communication in the Global South yet understudied relative to its Western counterparts.
+This paper reports a randomized field experiment run during the 2022 Brazilian presidential election that tests the causal effects of reducing exposure to multimedia content on WhatsApp, the dominant messaging app across much of the Global South and a known channel for political misinformation (PDF p. 1). Rather than asking participants to deactivate the app entirely, the authors asked treated users to disable automatic multimedia downloads and refrain from viewing images, videos and audio for three weeks before the election — a design motivated by the observation that multimedia is the dominant format for WhatsApp misinformation (PDF p. 2). The intervention significantly lowered recall of widely circulating false rumors but, consistent with media minimal-effects theory, did not change belief accuracy, political polarization or subjective well-being (PDF p. 1).
 
 ## Key Contributions
 
-- Delivers experimental causal evidence on the political effects of a major encrypted messaging platform, extending a literature dominated by Facebook and Twitter.
-- Broadens the empirical scope of misinformation research to private, non-feed-based platforms.
-- Provides evidence from Brazil, a key non-U.S. context where WhatsApp is central to political life, contributing to debates about platform effects in the Global South.
+- Provides the first causal evidence on how WhatsApp usage affects misinformation exposure and political attitudes, extending deactivation research beyond Facebook and the US context (PDF p. 2).
+- Introduces a novel multimedia-deactivation design with behavioral compliance verification via WhatsApp storage screenshots, working around the measurement challenges posed by an encrypted messaging app (PDF p. 8).
+- Adds to the media minimal-effects tradition by showing that reduced misinformation recall does not translate into changed beliefs, polarization or well-being.
+- Documents heterogeneous effects among heavy political-news consumers and underscores the need for social-media research in the Global South.
 
 ## Methods
 
-- Field experiment built on a WhatsApp **deactivation design**, in which participants were induced to stop using the platform for a defined period.
-- Conducted in Brazil, around an electoral period, comparing treated (deactivated) and control users.
-- Outcomes measured include political knowledge, political beliefs, and exposure to misinformation.
+- A multimedia deactivation field experiment with Brazilian WhatsApp users in the three weeks before the October 2, 2022 presidential election (PDF p. 2).
+- Participants were recruited through Facebook ads to a Qualtrics baseline survey, then filtered by willingness, more than 10 minutes of daily WhatsApp use, and mobile-only use (PDF p. 7).
+- Treatment was block randomized across age, education and gender, assigning users to a three-week treatment group or a three-day control group (PDF p. 7).
+- Compliance was measured behaviorally via weekly screenshots of WhatsApp storage statistics showing bytes of media downloaded, yielding a 74.8% compliance rate (PDF p. 8).
+- A post-treatment survey three days after the election measured self-reported exposure and belief accuracy for four true and four false stories (scraped from fact-checking sites and Google News), plus polarization and well-being (PDF p. 10).
+- Analyses used intention-to-treat OLS models (unadjusted and covariate-adjusted) with HC2 robust standard errors, alongside complier average causal effect models via instrumental variables (PDF p. 9).
 
 ## Findings
 
-- Reports causal effects of WhatsApp deactivation on users' information environments and political attitudes in Brazil (specific magnitudes not available from the abstract alone).
-- Reinforces the claim that private messaging platforms shape political information differently than public feeds, warranting distinct empirical attention.
+- Deactivation reduced behavioral multimedia consumption and produced a small reduction in overall self-reported WhatsApp usage (PDF p. 10).
+- Self-reported exposure to false rumors fell by 0.38 SD — roughly 40% — with treated participants recalling 0.61 versus 1.02 false headlines in control (PDF p. 10).
+- The reduction in exposure was larger for false than for true stories, a difference that was 66% higher and statistically significant (PDF p. 12).
+- There was no statistically significant effect on belief accuracy for either true or false stories (PDF p. 12).
+- No significant effect appeared on the aggregate polarization index, though social polarization showed a modest reduction (PDF p. 13).
+- No effects were found on the subjective well-being index or any of its five component measures (PDF p. 15).
+- Heavy WhatsApp political-news consumers became better at identifying false rumors after deactivation, while infrequent users became worse (PDF p. 13).
+- Treated users did not substitute other social media platforms but reported watching more television (PDF p. 3).
+
+## Limitations
+
+- Because WhatsApp's end-to-end encryption prevents behavioral measurement of content exposure, exposure could only be captured through self-report and recall (PDF p. 2).
+- The study's scope cannot rule out WhatsApp's role as a coordination and mobilization tool, such as in the January 8, 2023 events (PDF p. 15).
+- Running the experiment during a highly polarized election creates a high-information, high-choice environment where motivated reasoning may act as a boundary condition and television substitution may bias results (PDF p. 16).
+- The study is powered to detect only small effects (Cohen's d above 0.2 SD) and may miss smaller population effects; heterogeneous effects were not preregistered with adequate power (PDF p. 16).
 
 ## Connections
 

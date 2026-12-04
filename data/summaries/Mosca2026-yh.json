@@ -1,24 +1,143 @@
 {
-  "abstract": "This article proposes the Strategic Delegitimization and Selective Amplification (SDSA) model to reconceptualize accusations of 'fake news' as rhetorical weapons in political conflict rather than merely as instances of misinformation. Focusing on Italian newspapers, the authors examine how political actors deploy fake news accusations strategically and how media outlets selectively amplify these claims. The framework repositions fake news discourse within the study of negative campaigning and political communication.",
+  "abstract": "This article reconceptualizes 'fake news' accusations not as indicators of misinformation but as rhetorical weapons of strategic epistemic delegitimization in political conflict. It introduces the Strategic Delegitimization and Selective Amplification (SDSA) model, which treats fake news accusations as a triadic interaction among an accuser, a target, and a media outlet that may selectively amplify accusations in line with editorial tendencies. Using a dataset of 2778 Italian newspaper articles (2020–2024) and LLM-assisted coding, the study maps who accuses whom and how partisan media mediate these exchanges, finding that populist parties are disproportionately targets of such accusations and that media selectivity operates mainly by emphasizing accusations against ideologically distant actors.",
   "key_claims": [
-    "Fake news accusations function as strategic communicative practices, not just responses to misinformation.",
-    "Political actors weaponize accusations of fake news for delegitimization purposes in negative campaigning.",
-    "Media outlets selectively amplify certain fake news accusations, shaping their political impact.",
-    "A dedicated theoretical model (SDSA) is needed to capture the rhetorical and strategic dimensions of fake news discourse."
+    "Fake news accusations should be understood as strategic rhetorical tools of epistemic delegitimization rather than merely as a misinformation problem.",
+    "The SDSA model integrates fake news as a strategic label, negative campaigning, and political parallelism into a relational framework conceptualizing accusations as a triadic interaction between accuser, target, and media outlet.",
+    "Populist parties occupy a dual position in fake news disputes, acting as both prolific accusers and frequent targets of epistemic delegitimization.",
+    "Contemporary political parallelism operates through negative epistemic gatekeeping—marking certain actors as unreliable—rather than through affirmative promotion of allied voices."
   ],
   "methods": [
-    "Development of a novel theoretical framework (the Strategic Delegitimization and Selective Amplification model).",
-    "Empirical focus on Italian newspapers as sites where fake news accusations are amplified (further methodological detail not available from the abstract)."
+    "The study analyzed articles from five ideologically diverse Italian newspapers (La Repubblica, Corriere della Sera, il Giornale, il Fatto Quotidiano, il Manifesto) from January 2020 to December 2024.",
+    "Articles were retrieved via the Factiva database using the terms 'fake news' and 'notizia falsa' alongside references to major Italian parties or leaders, yielding a corpus of 2778 articles after filtering and de-duplication.",
+    "GPT-4 was used with a zero-shot prompting approach to classify actors as accusers or targets, with outputs returned in structured JSON format.",
+    "Validation involved manual annotation of a stratified 5% random sample compared with LLM outputs, reaching 75% agreement; party affiliations were assigned manually.",
+    "Ideological distance was operationalized using Chapel Hill Expert Survey left-right scores, and accusation frequency between party pairs was modeled with negative binomial regression; populism was coded following The PopuList."
   ],
   "findings": [
-    "Specific empirical findings are not stated in the available abstract."
+    "Populist parties account for about half of accusations made, showing no significant difference from non-populists, so the hypothesis that they are more likely to accuse (H1) was not supported.",
+    "Populist parties constitute nearly 70% of accused actors, strongly supporting the hypothesis that they are disproportionate targets of fake news accusations.",
+    "A chi-square test showed a statistically significant association between party type and rhetorical role, driven primarily by the accused role.",
+    "Over 80% of accusation dyads occur across ideological blocs, and ideological distance is positively associated with accusation frequency (about 10% increase per point), though not statistically significant.",
+    "Media selectivity operates mainly on the target dimension: four of five newspapers disproportionately emphasize accusations against ideologically distant parties, giving stronger support to H5 than to H4.",
+    "Il Giornale deviates from the dominant pattern, showing a relatively symmetrical distribution of accusations despite its right-wing positioning."
   ],
   "contributions": [
-    "Introduces the SDSA model as a new conceptual tool for analyzing fake news accusations.",
-    "Reframes fake news scholarship from a misinformation problem to a strategic rhetorical practice.",
-    "Connects the study of fake news to literatures on negative campaigning and political delegitimization.",
-    "Provides an Italian case-based lens for understanding media amplification of political accusations."
+    "Advances the study of negative campaigning by incorporating media selectivity into the analysis of epistemic delegitimization.",
+    "Provides systematic evidence from a novel dataset on how fake news discourse functions in a multiparty, high-parallelism system like Italy.",
+    "Clarifies the dual role of populist parties as both accusers and targets while showing how editorial tendencies shape coverage.",
+    "Introduces the SDSA model as a replicable analytical framework for investigating fake news rhetoric across different media systems."
   ],
-  "framing": "The paper positions itself against dominant approaches that treat fake news as a misinformation problem, aligning instead with research on negative campaigning, political rhetoric, and strategic communication. It contributes to political communication scholarship by theorizing accusations of fake news as tools of delegitimization amplified through partisan media ecosystems.",
-  "pdf_source": "abstract_only"
+  "limitations": [
+    {
+      "text": "The relationship between ideological distance and accusation frequency does not reach conventional statistical significance, constrained by the limited number of distinct party pairs.",
+      "page": 11,
+      "quote": "even if the limited number of distinct party pairs (41) constrains statistical power"
+    },
+    {
+      "text": "The study does not assess the factual accuracy of statements, focusing only on the strategic use of the 'fake news' label.",
+      "page": 3,
+      "quote": "the present study does not aim to assess the factual accuracy of statements but focuses on the strategic use of the label"
+    },
+    {
+      "text": "The populism classification is a heuristic operationalization that does not capture the fluid, context-dependent nature of populist discourse.",
+      "page": 17,
+      "quote": "the classification used here should be understood as a heuristic operationalization"
+    },
+    {
+      "text": "The distinction between governing and opposition parties falls outside the analysis's scope though it likely interacts with the model's dynamics.",
+      "page": 16,
+      "quote": "Although this dimension falls outside the scope of the present analysis, it is likely to interact with both strategic delegitimization and media amplification"
+    }
+  ],
+  "framing": "The paper positions itself within political communication scholarship that reconceptualizes 'fake news' as a strategic discursive label rather than a content-accuracy problem, drawing on literatures on negative campaigning, populist communication, and Hallin and Mancini's political parallelism. It engages debates about epistemic legitimacy, affective polarization, and how media-politics relationships evolve in post-ideological, low-trust contexts.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": false
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": false
+      },
+      {
+        "page": 14,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 11,
+    "relocated": 1,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 3
+      },
+      {
+        "field": "findings",
+        "index": 4
+      },
+      {
+        "field": "findings",
+        "index": 5
+      }
+    ],
+    "ratio": 0.8
+  },
+  "pdf_source": "drive",
+  "text_source": "paperpile"
 }
