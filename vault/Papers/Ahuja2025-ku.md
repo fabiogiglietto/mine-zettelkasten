@@ -22,29 +22,36 @@ discovery_date: 2026-03-22T08:20:48.605728Z
 
 ## Summary
 
-This paper builds a "law-to-design" framework that connects HCI research on dark patterns with Article 25 of the EU Digital Services Act, which prohibits interface designs that deceive, manipulate, or distort/impair user autonomy. Rather than moving from design taxonomies toward legal categories (the usual "design-to-law" direction), the authors reverse the flow: they start from the DSA's three legally grounded autonomy violation types and ask which design characteristics make a given pattern violate the law. Through qualitative coding, they map all 59 meso- and low-level patterns in Gray et al.'s unified ontology onto these violation types and distill eight underlying design factors split between an "information space" and a "choice space." The framework is designed to be extensible and enforcement-relevant, demonstrated on attention-capture patterns and on the live EU Commission case against X over its paid blue checkmarks.
+This paper builds a bridge between HCI dark-patterns scholarship and EU legal interpretation of the Digital Services Act (DSA). Its core argument is that Article 25 of the DSA — which prohibits online platforms from designing interfaces that "deceive or manipulate" users or "materially distort or impair" their ability to make free and informed decisions — can be operationalised as three distinct autonomy violation types (deception, manipulation, distortion/impairment), and that each known dark pattern can be mapped to one or more of these violations through concrete, articulable design reasoning (PDF p. 3). Working from the Gray et al. ontology of dark patterns and Santos et al.'s legal interpretation of Article 25, the authors map 59 meso- and low-level patterns to autonomy violations and derive eight underlying design factors, organised into an Information Space and a Choice Space, that explain *why* a design constitutes a given violation. They frame this as a novel "law-to-design" direction of analysis, distinct from prior design-to-law interdisciplinary work (PDF p. 3).
 
 ## Key Contributions
 
-- The first comprehensive systematic mapping of 59 dark patterns to the three DSA Article 25 autonomy violation types (deception, manipulation, distortion/impairment).
-- An eight-factor design vocabulary — Information Availability, Correctness, Framing, Presentation (Information Space) and Choice Availability, Effort, Simplification, Presentation (Choice Space) — giving concrete diagnostic criteria.
-- Structured natural-language reasoning templates explaining *why* each pattern constitutes a given violation, released as appendix text and a supplementary CSV.
-- Demonstration of extensibility to emerging pattern categories and to a real enforcement case.
-- A translational argument that HCI methods can underpin regulatory design auditing and compliance-by-design.
+- A systematic mapping of 59 meso- and low-level dark patterns from the Gray et al. ontology to the three DSA Article 25 autonomy violation types, with explicit written reasoning for each pattern (reported in full in the appendix).
+- Eight design factors organised into an **Information Space** (Information Availability, Correctness, Framing, Presentation) and a **Choice Space** (Choice Simplification, Presentation, Availability, Effort), each tied to a specific violation type — two for deception, four for manipulation, two for distortion/impairment (PDF p. 10).
+- A "law-to-design" framework distinguishing it from prior design-to-law work, enabling regulators, designers and scholars to reason about whether and how a practice violates autonomy (PDF p. 3).
+- Demonstrated extensibility by applying the framework to attention-capture damaging patterns (from Monge Roffarello et al.) and to the live EU Commission case against platform X's paid blue checkmarks (PDF p. 15).
+- Practical implications for compliance-by-design, regulatory enforcement, expert testimony, and future legislation such as the Digital Fairness Act (PDF p. 19).
 
 ## Methods
 
-The authors adopted Santos et al.'s legally grounded reading of Article 25 as their codebook, defining deception (interfering with perceptions of truth), manipulation (steering behavior), and distortion/impairment (constraining behavior). Two authors independently labeled each of the 59 patterns from Gray et al.'s ontology in AirTable, resolving disagreements over three rounds of consensus. Design factors were inductively derived from coder rationale memos, then deductively re-applied to 34 low-level patterns (Cohen's Kappa = 0.679, substantial agreement). Two further authors refined labels and reasoning. External validity was tested against 11 attention-capture damaging patterns from Monge Roffarello et al. and the EU Commission's case against X.
+The authors adopted the three autonomy-violation definitions from Santos et al.'s legal interpretation of DSA Article 25 as their coding framework, structured as: deception (interfering with perceptions of truth), manipulation (steering behaviour), and distortion/impairment (constraining behaviour) (PDF p. 6). They analysed the 59 meso- (N=25) and low-level (N=34) patterns of the Gray et al. ontology, excluding the five high-level patterns as too abstract to specify a mechanism of influence (PDF p. 6). Two authors independently coded all 59 patterns in AirTable, assigning one or more violations and documenting rationale memos, then resolved discrepancies over three discussion rounds (PDF p. 7). Design factors were derived inductively from the reasoning memos (on the 34 low-level patterns) and then applied as a deductive codebook; the two coders agreed on 136 of 162 binary factor codes, Cohen's κ = 0.679 (substantial agreement) (PDF p. 8). A structured textual reasoning was written for each pattern, with a third author reviewing flagged patterns (changing labels for 11 of 59) and a fourth author validating all reasoning (PDF p. 8).
 
 ## Findings
 
-- 17 of 59 patterns map to a single violation type; 42 implicate multiple types, and 11 trigger all three.
-- The deception–manipulation pairing is the largest combination (22 patterns), suggesting a continuum between the two, whereas manipulation–distortion combinations are rare (only 2).
-- High-level strategies are internally consistent: all Sneaking patterns involve deception, all Obstruction involve distortion/impairment, all Social Engineering involve manipulation; Forced Action is the most diverse.
-- Violations co-occur in three modes: separately, through temporal progression (e.g., drip pricing shifting from deception to manipulation), or by reinforcing each other (e.g., Sneak into Basket).
-- Each design factor drives a specific violation: Information Availability/Correctness → deception; Framing, Presentation, Choice Simplification/Presentation → manipulation; Choice Availability/Effort → distortion/impairment.
-- Meso-level patterns sometimes carry fewer labels than their low-level constituents because low-level definitions specify additional execution detail.
-- Applied to X's paid blue checkmarks, the framework supports reasoning that the redesigned verification icon constitutes deception under Article 25.
+- Of the 59 patterns, 17 mapped to a single autonomy violation and 42 mapped to multiple violations (31 to two, 11 to all three) (PDF p. 8).
+- Eight design factors were identified and distributed as two for deception, four for manipulation, and two for distortion/impairment, organised into Information and Choice Spaces (PDF p. 10).
+- Several high-level categories are internally consistent: all Sneaking patterns constitute deception, all Obstruction patterns constitute distortion/impairment, and all Social Engineering patterns constitute manipulation (PDF p. 9).
+- The deception–manipulation pairing was the largest combination subset (22 patterns), which the authors attribute to conceptual similarity — the two often appearing as "two sides of a continuum of influence" separated by a severity threshold — whereas the manipulation–distortion pair had the fewest (2 patterns) (PDF p. 10).
+- Multiple-violation patterns can occur separately ("one or the other"), together via temporal progression or mutual reinforcement, or as context-dependent "additional" violations (PDF p. 9).
+- The framework was applied to 11 attention-capture damaging patterns and to X's paid blue checkmark, which maps to the Parasocial Pressure pattern and constitutes both manipulation (framing accounts as trustworthy) and deception (false endorsement when paid accounts are not genuinely authentic) (PDF p. 15–17). The authors note this aligns with the EU Commission's December 2025 €120 million fine to X (PDF p. 17).
+- The compounding of multiple violations is argued to carry implications for cumulative and systemic risk under DSA Articles 34 and 35 (PDF p. 18).
+
+## Limitations
+
+- The framework is anchored to the DSA legal interpretation and may not generalise to non-EU jurisdictions or broader philosophical conceptions of autonomy (PDF p. 19).
+- The analysis relies exclusively on the Gray et al. ontology, excluding its five high-level patterns and patterns from other literature (PDF p. 19).
+- The work does not measure resultant harm or verify whether the mappings align with firsthand user perceptions (PDF p. 20).
+- Pattern definitions were interpreted strictly, so meso-level and low-level violation assignments do not always match 1:1, and broader contextual situations are not captured (PDF p. 20).
 
 ## Connections
 

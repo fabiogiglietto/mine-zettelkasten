@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/02673231261458935
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Mosca2026-yh.mp3
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-07-04T07:23:37.877297Z
 ---
 
@@ -22,25 +22,33 @@ discovery_date: 2026-07-04T07:23:37.877297Z
 
 ## Summary
 
-This article reframes the concept of "fake news" away from its familiar treatment as a misinformation problem, arguing instead that accusations of fake news operate as **rhetorical weapons** in political conflict. The authors propose the **Strategic Delegitimization and Selective Amplification (SDSA) model**, which theorizes how political actors deploy fake news charges to delegitimize opponents and how media outlets selectively amplify those charges to shape their political impact. Drawing on the case of Italian newspapers, the paper situates fake news discourse within the study of negative campaigning and strategic political communication rather than epistemology or fact-checking.
+This article reconceptualizes accusations of "fake news" not as indicators of misinformation but as rhetorical weapons of strategic epistemic delegitimization in political conflict (PDF p. 3). Building on Egelhofer and Lecheler's notion of "fake news" as a strategic label, the literature on negative campaigning, and Hallin and Mancini's political parallelism, the authors propose the **Strategic Delegitimization and Selective Amplification (SDSA) model**, which treats a fake news accusation as a triadic interaction between an accuser, a target, and a media outlet that may selectively amplify the exchange in line with editorial tendencies (PDF p. 5). Applying the model to Italy — a high-parallelism, low-trust, multiparty system — they analyze 2778 newspaper articles (2020–2024) with LLM-assisted coding. The central finding is that populist parties are disproportionately the *targets* of such accusations rather than exceptional accusers, and that media selectivity operates mainly through "negative epistemic gatekeeping" — emphasizing accusations against ideologically distant actors rather than promoting allied voices (PDF p. 15).
 
 ## Key Contributions
 
-- Introduces the **SDSA model** as a conceptual tool for analyzing fake news accusations as strategic practices.
-- Reframes fake news scholarship from a misinformation problem toward a **rhetorical and strategic practice** of delegitimization.
-- Connects fake news research to literatures on **negative campaigning** and **political delegitimization**.
-- Offers an Italian case-based lens on how partisan media ecosystems amplify political accusations.
+- Advances negative-campaigning scholarship by folding media selectivity into the analysis of epistemic delegitimization.
+- Introduces the SDSA model as a replicable relational framework integrating three strands: "fake news" as strategic label, negative campaigning, and political parallelism (PDF p. 5).
+- Provides systematic evidence from a novel dataset on how fake-news discourse functions in a multiparty, high-parallelism system (PDF p. 3).
+- Clarifies the dual position of populist parties as both accusers and targets, while showing how editorial tendencies shape coverage (PDF p. 4).
 
 ## Methods
 
-The paper is primarily theory-building: its central methodological move is the development of the SDSA framework. Empirically, it focuses on Italian newspapers as sites where fake news accusations circulate and are amplified. Detailed empirical procedures are not specified in the available abstract.
+The study draws on five ideologically diverse Italian dailies — La Repubblica, Corriere della Sera, il Giornale, il Fatto Quotidiano, and il Manifesto — covering January 2020 to December 2024, a period spanning COVID-19, the Ukraine invasion, and migration contestation (PDF p. 7). Articles were retrieved via Factiva using "fake news" and "notizia falsa" alongside references to major parties or leaders, yielding 2778 articles after filtering and de-duplication (PDF p. 7). Text windows around each occurrence were classified with GPT-4 using a zero-shot prompt returning structured JSON, labeling actors as accusers or targets (PDF p. 7). Validation against a stratified 5% manually annotated sample reached 75% agreement; party affiliations were assigned manually, producing 1082 coded observations (PDF p. 8). Populism was coded following The PopuList (M5S, FdI, Lega, Forza Italia), ideological distance was operationalized via Chapel Hill Expert Survey left–right scores, and accusation frequency between party pairs was modeled with negative binomial regression (PDF p. 8).
 
 ## Findings
 
-- Fake news accusations function as strategic communicative acts, not merely reactions to false information.
-- Political actors weaponize such accusations for delegitimization within negative campaigning.
-- Media outlets do not amplify all accusations equally — **selective amplification** shapes which claims gain political traction.
-- Specific quantitative empirical results are not reported in the available abstract.
+- Populist parties made ~50.9% of accusations, not significantly above parity, so H1 (populists as disproportionate accusers) was **not** supported (PDF p. 8).
+- Populist parties constituted ~70% of accused actors, strongly supporting H2 that they are disproportionate targets; a chi-square test showed a significant association between party type and rhetorical role (χ²(1) = 18.58, p < .001), driven by the accused role (PDF p. 9, PDF p. 10). The Lega and FdI were especially likely to be accused rather than accusers.
+- Over 80% of accusation dyads crossed ideological blocs; ideological distance was positively associated with accusation frequency (~10% increase per point) but did not reach significance (p = .11), constrained by only 41 distinct party pairs (PDF p. 10, PDF p. 11).
+- Media selectivity operated mainly on the target dimension: four of five newspapers disproportionately emphasized accusations against ideologically distant parties (stronger support for H5 than H4), a pattern holding across the ideological spectrum (PDF p. 12).
+- Il Giornale deviated from the dominant pattern, showing a relatively symmetrical distribution despite its right-wing positioning — interpreted as "normalizing" fake-news rhetoric rather than wielding it as a selective gatekeeping tool (PDF p. 15).
+
+## Limitations
+
+- The ideological-distance effect does not reach conventional statistical significance, constrained by the limited number (41) of distinct party pairs (PDF p. 11).
+- The study does not assess the factual accuracy of statements, focusing only on the strategic use of the label (PDF p. 3).
+- The populism classification is a heuristic operationalization that does not capture the fluid, context-dependent nature of populist discourse (PDF p. 17).
+- The governing/opposition distinction, likely to interact with the model's dynamics, falls outside the analysis's scope (PDF p. 16).
 
 ## Connections
 

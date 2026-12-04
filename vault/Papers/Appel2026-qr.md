@@ -22,33 +22,41 @@ discovery_date: 2026-04-11T07:41:51.831048Z
 
 ## Summary
 
-This study offers the first large-scale measurement of *actual exposure* to deceptive online networks across an entire major platform user base during a US election. Combining Meta's platform-level data on 49 networks (13 coordinated inauthentic behavior networks and 36 financially motivated operations) with individual-level survey data from the US 2020 Facebook and Instagram Election Study (FIES), the authors document that these networks reached roughly 37 million Facebook users (15% of adult active users) and 3 million Instagram users. Crucially, most exposure was indirect—driven by reshares from ordinary, unaffiliated accounts rather than direct posting by network actors—and reach was extraordinarily concentrated, with just three networks accounting for nearly 80% of Facebook viewers. The paper argues for broadening the analytic frame from "influence operations" to "deceptive online networks," treating financially motivated operations that produce political content as deserving equal scrutiny, and it cautions strongly against causal interpretation of exposure–outcome correlations.
+This pre-registered study, part of the US 2020 Facebook and Instagram Election Study, uses platform-level aggregated data supplied by Meta to characterize 49 "deceptive online networks"—coordinated efforts that use identity deception to pursue political or financial goals—that engaged in US political discourse around the 2020 elections. The authors show these networks reached at least 37 million Facebook and 3 million Instagram users (roughly 15% and 2% of active US adult users), but that reach was extraordinarily concentrated: just three networks accounted for over 70% of all users reached (PDF p. 1). Their central empirical contribution is that accounts *unaffiliated* with the networks drove most of this reach by resharing network content, making ordinary users unwitting amplifiers. A conceptual contribution is the "deceptive online networks" framing, which deliberately folds financially motivated operations (often dismissed as spam) together with politically motivated influence operations, since both produced heavy political content and reached demographically similar audiences (PDF p. 2).
 
 ## Key Contributions
 
-- Introduces the broader concept of **"deceptive online networks"** encompassing both politically and financially motivated coordinated identity-deception operations.
-- Provides the **first platform-wide measurement of actual exposure** (not engagement proxies) to deceptive networks during a US election.
-- Documents the central role of **unaffiliated "non-network" reshares** in amplifying deceptive content, shifting analytic focus from network actors to user amplification dynamics.
-- Shows that **financially motivated networks producing political content** can out-reach politically motivated ones and warrant equal scholarly attention.
-- Releases a de-identified dataset via the Social Media Archive (SOMAR/ICPSR).
-- Offers methodological caution about causal inference from observational exposure data, illustrating how user-characteristic confounding produces spurious associations.
+- Introduces and operationalizes "deceptive online networks" as coordinated online efforts that mislead audiences about who is behind them, regardless of whether their goals are political or financial, broadening the field beyond foreign influence operations (PDF p. 2).
+- Provides a population-level, *direct* measurement of exposure (actual views) rather than relying on engagement proxies like following or mentioning accounts, which prior external research was limited to (PDF p. 1).
+- Demonstrates the pivotal role of non-network accounts in amplifying deceptive content through resharing (PDF p. 10).
+- Makes de-identified data and code available through the Social Media Archive (SOMAR) for further research (PDF p. 10).
 
 ## Methods
 
-Pre-registered observational study covering 49 networks targeting US users between June 2020 and February 2021. The authors distinguish **direct exposure** (via network accounts) from **indirect exposure** (via reshares by non-network accounts), using cascade measures of size, depth, breadth, and structural virality. Content was classified with Meta's Topic and Civic classifiers. Individual-level analysis drew on ~73,000 consenting FIES participants across five survey waves, using **entropy balancing** to reweight non-exposed participants for pre-exposure covariate balance across nine sequential model specifications, plus pre-registered sensitivity analyses for unobserved confounding and a post hoc look at FIES feed interventions.
+- Analyzes Meta-provided aggregated platform data on networks Meta identified as targeting US users around the 2020 elections, split into two subsets: coordinated inauthentic behaviour (CIB) networks and financially motivated operations (FMO) networks flagged by an informal internal Meta taskforce (PDF p. 2).
+- Covers networks operating on Facebook and Instagram targeting the US between 26 June 2020 and 15 February 2021, including networks identified by Meta through 3 November 2021 (PDF p. 2).
+- Reach is measured directly as views by active users; a view counts when a post renders in the visible portion of a device for more than 250 milliseconds (PDF p. 10).
+- A downstream individual-level analysis used 72,962 consenting survey participants, applying entropy balancing to adjust for pre-exposure characteristics and pre-registered sensitivity analyses for unobserved confounding (PDF p. 7, p. 11).
 
 ## Findings
 
-- Networks reached ~37 million Facebook users (14.85%) and ~3 million Instagram users (1.86%), generating 175M Facebook and 70M Instagram views.
-- Three networks—Rally Forge (US), FMO27 (Kosovo), and FMO34—accounted for ~80% of unique Facebook viewers; one network (CIB10) for ~95% of Instagram viewers.
-- CIB networks originated mostly from Russia, the US, and Iran; FMO networks concentrated in the Balkans (16) and South Asia (11).
-- Politics/social issues made up 65% of CIB and 32% of FMO direct Facebook content, despite FMO networks being financially motivated.
-- Exposure was highly concentrated: 1% of Facebook users accounted for 55% of exposures; on Instagram, 1% accounted for 96%.
-- For Rally Forge, 13M of 13.4M viewers were reached *indirectly* via reshares versus only 1.3M directly.
-- Only 5.67% of exposed Facebook users (0.34% on Instagram) reshared network content, yet drove disproportionate reach.
-- Network content averaged just 0.3% of political content views for exposed participants in the 41 days before the election.
-- After entropy balancing, associations between exposure/engagement and factual discernment, election legitimacy, and partisan news clicks largely vanished and proved sensitive to unobserved confounding.
-- Feed interventions (no reshares, chronological) reduced exposure but also engagement; effects were underpowered.
+- Meta identified 13 CIB and 36 FMO networks; CIB networks originated from Russia, the US, Iran, China and Romania, while FMO networks concentrated in the Balkans and South Asia (PDF p. 3).
+- Politics and social issues were the most frequent topics for both types, accounting for 65% of CIB and 32% of FMO direct content on Facebook (PDF p. 3).
+- Reach was highly concentrated: on Instagram 1% of active users accounted for 96% of views; on Facebook 1% accounted for 55% (PDF p. 3).
+- Nearly 80% of unique Facebook viewers were reached by three networks (CIB9, FMO27, FMO34); nearly all Instagram viewers were reached by one network (CIB10) (PDF p. 5).
+- The top network, Rally Forge (CIB9), reached only 1.3 million viewers directly but 13 million indirectly via non-network resharing, for 13.4 million total (PDF p. 5).
+- Only a small share of exposed users reshared content (5.67% on Facebook, 0.34% on Instagram), yet their participation disproportionately amplified reach (PDF p. 6).
+- Exposed users were disproportionately conservative, older, heavier Facebook users, and more exposed to untrustworthy sources—consistent whether reached directly or indirectly (PDF p. 6).
+- Deceptive network content averaged only about 0.3% of participants' political content views on Facebook in the 41 days before the election (PDF p. 3).
+- After adjusting for pre-exposure characteristics, strong raw associations between network exposure/engagement and political outcomes largely disappeared and proved highly vulnerable to unobserved confounding (PDF p. 8).
+
+## Limitations
+
+- Reach figures are a likely lower bound: not all networks were detected, only an 8-month period and adult users are covered, and some network data were not preserved (PDF p. 9).
+- Downstream associations between exposure/engagement and political outcomes should not be interpreted as causal due to confounding (PDF p. 9).
+- The study relies entirely on data and attributions provided by Meta, whose completeness cannot be independently verified (PDF p. 11).
+- Content excludes network comments and non-English/Spanish posts for topic classification, so content and reach figures are underestimates (PDF p. 11).
+- The authors cannot determine how non-network accounts facilitate spread, including whether networks deliberately targeted high-follower accounts (PDF p. 9).
 
 ## Connections
 

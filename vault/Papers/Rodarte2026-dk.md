@@ -22,28 +22,37 @@ discovery_date: 2026-05-17T08:06:58.350420Z
 
 ## Summary
 
-This article investigates how Brazilian federal deputies competed to define the narrative of the January 2021 Manaus oxygen crisis on Twitter, treating the moment as a critical window onto how political elites contest journalistic gatekeeping during a public health collapse. Drawing on hybrid media systems theory and gatekeeping scholarship, Rodarte, Kuahara, and Arif argue that parliamentarians no longer merely act as sources for the press but operate as media producers vying for epistemic authority. From a network and content analysis of 47,728 tweets by 450 deputies, they distill three distinct legitimation strategies — objectivity-by-derivation, direct claims of authority, and proximity-based brokerage — each underwritten by a different theory of why their account of the crisis should be believed.
+This paper examines how Brazilian federal parliamentarians waged narrative contests on Twitter (now X) during the Covid-19 healthcare collapse in Manaus, Amazonas, in late 2020 and early 2021. Analyzing 47,728 tweets from 450 deputies (88% of the chamber), the authors treat the Manaus crisis as a "critical moment" that turned an epidemiological emergency into an epistemic one, as political elites contested which media sources deserved trust (PDF p. 3). They identify three distinct modes of narrative construction tied to different claims to epistemic authority: objectivity (government critics), authority (government allies), and proximity (local parliamentarians). The central argument is that politicians increasingly compete over gatekeeping positions traditionally held by the press, appropriating or rejecting journalistic credibility to legitimize their own narratives.
 
 ## Key Contributions
 
-- Introduces **"derivative reporting"** as a concept for how politicians repackage and ideologically inflect journalistic content to borrow its credibility.
-- Proposes a tripartite typology of epistemic-authority claims — **objectivity, authority, and proximity** — for analyzing political narrative contests in hybrid media.
-- Extends gatekeeping and hybrid media theory by showing that non-journalistic actors *appropriate* journalistic credibility rather than simply bypassing the press.
-- Offers rare empirical grounding for Latin American political communication, focused on Brazil's polarized Bolsonaro-era information environment.
-- Demonstrates a mixed methodological pipeline combining word embeddings, network analysis, and qualitative coding for studying crisis narratives.
+- Introduces the concept of **derivative reporting** to describe how politicians curate, repackage, and reproduce journalistic content and formats to advance their own agendas while tapping into the credibility of the press (PDF p. 2).
+- Proposes a typology of three claims to epistemic authority in political communication: **authority**, **objectivity**, and **proximity** (PDF p. 2).
+- Demonstrates empirically how Brazilian parliamentarians establish and sever connections with news media and social media users during a crisis.
+- Shows that network analysis can effectively identify political alliances within Brazil's highly fragmented, world-record party system.
+- Advances understanding of how crises become politicized and how contests over gatekeeping unfold on hybrid media.
 
 ## Methods
 
-A computational grounded theory design combining network and textual analysis. The authors collected tweets from 450 federal deputies (88% of the Chamber) via 4CAT over ten weeks beginning December 2020, used word embeddings and pointwise mutual information to select Manaus-relevant tweets, and built a @mentions network in Gephi (eigenvector centrality, ForceAtlas2, Louvain at resolution 1.5). They inductively developed a codebook of praise/blame and thematic features, dual-coded 4,427 tweets (98% agreement; Brennan–Prediger κ = 0.96), and conducted qualitative textual and visual analysis of the ten most central accounts in each cluster.
+The authors combined network analysis with quantitative and qualitative textual analysis in what they describe as a computational grounded theory approach (PDF p. 7). Tweets were selected using word embedding and regular expressions around the term "Manaus," yielding 47,728 posts (PDF p. 3). A @mentions network was built in Gephi, with eigenvector centrality determining node size, ForceAtlas2 for layout, and the Louvain method for community detection (PDF p. 8). The ten most central politicians in each of three groups were then content-coded across 4,427 posts using an inductively developed codebook, reaching 98% agreement and Brennan-Prediger's κ = 96% (PDF p. 9). Data were retrieved with the 4CAT Capture and Analysis Toolkit on 31 March 2023 (PDF p. 21).
 
 ## Findings
 
-- The mentions network split into two highly polarized clusters — a pro-Bolsonaro cluster (126 deputies, ~9,000 tweets) and an opposition cluster (77 deputies, ~17,719 tweets) — plus a small group of six Amazonas deputies; overall density was extremely low (0.001).
-- Opposition tweets blamed the Bolsonaro administration (41.3%) and called for impeachment (10%); pro-government tweets praised the administration (24.4%) and deflected onto the Supreme Court or state governors.
-- Six of the opposition's top ten linked domains were news outlets; the pro-government cluster largely avoided news media, favoring video and alternative platforms.
-- Opposition deputies mimicked journalistic visual conventions (headlines, logos, breaking-news framing) while stripping ambiguity from the underlying reporting — e.g., recasting approval-poll coverage as direct evidence for impeachment.
-- Pro-government deputies attacked mainstream media, amplified state-produced infographics and ministerial statements as authoritative, and framed Twitter's moderation as an attack on state legitimacy.
-- Amazonas deputies rarely assigned blame (9%) or praise (5%), instead publicizing their own brokerage (13.2%) and amplifying citizen testimony and state-level officials — a proximity-based legitimation strategy that escaped the polarized axis.
+- Network analysis revealed two major clusters reproducing Brazil's left-right polarization: a red (anti-government/PT, including Lula) cluster and a blue (pro-government/PL, including Bolsonaro) cluster (PDF p. 11).
+- The opposition was far more active, tweeting over 17,000 times (mean 272 per deputy), but the blue cluster achieved higher engagement, surpassing the red cluster's retweets, likes, and replies by more than a million (PDF p. 11).
+- The red cluster blamed the Bolsonaro administration in 41% of coded tweets and called for impeachment (10% of tweets), emphasizing scientific guidance (PDF p. 12).
+- The blue cluster praised the administration (24.4% of tweets) while deflecting blame, citing Supreme Court obstruction of Bolsonaro's authority (PDF p. 12).
+- Critics substantiated narratives via derivative reporting: six of the top ten referenced URL domains were news outlets, and they emulated journalistic formats (headlines, logos, breaking-news visuals) while stripping away the ambiguities of original coverage (PDF p. 13).
+- Allies severed ties with news media, attacked mainstream press as corrupt, and relayed state statements (e.g., from the Health Ministry) as unbiased, authoritative truth—leveraging even Twitter's content moderation to reassert state authority (PDF p. 16).
+- Amazonas parliamentarians positioned themselves as brokers between the state and constituents, with only 9% of posts assigning blame and 5% offering praise, grounding credibility in firsthand proximity and citizens' testimonies (PDF p. 12).
+
+## Limitations
+
+- The sampling approach privileges highly connected parliamentarians over others in the network (PDF p. 9).
+- A single case study cannot capture whether epistemic orientations shift when parties move between government and opposition (PDF p. 20).
+- Data may be incomplete because politicians under scrutiny for misinformation could have deleted posts before collection (PDF p. 20).
+- Some thematic codes had strongly marginal distributions, requiring alternative reliability statistics to avoid Kappa's paradox (PDF p. 9).
+- The label "derivative reporting" risks overstating politicians' adherence to actual journalistic practices (PDF p. 19).
 
 ## Connections
 

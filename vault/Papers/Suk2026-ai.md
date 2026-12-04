@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1080/08838151.2026.2694048
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Suk2026-ai.mp3
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-07-01T08:59:17.676710Z
 ---
 
@@ -22,25 +22,35 @@ discovery_date: 2026-07-01T08:59:17.676710Z
 
 ## Summary
 
-This conceptual paper proposes a multilevel framework for studying public trust in generative AI, arguing that the emerging AI trust literature should build on decades of communication research on trust in mass media and social media. The authors treat generative AI as the next site in a longer trajectory of trust in information and communication technologies, and synthesize prior media-trust scholarship to identify the levels of analysis — from broad institutional and technological trust down to more granular interactions — that empirical work on generative AI should address. Rather than presenting new data, the paper offers a theoretical scaffold and research agenda.
+This theoretical paper proposes a multilevel framework for understanding trust in generative AI (GAI), situating GAI on a continuum with earlier media and communication technologies — mass media and social media (PDF p. 3). The authors argue that existing trust-in-AI scholarship overemphasizes the *dimensionality* of trust (e.g., ability/benevolence/integrity, or human-like vs. technical) while neglecting the distinct *targets* or referents that constitute GAI, blurring what the specific object of trust actually is (PDF p. 2). Drawing on media-trust research that foregrounds the "referent" problem, they specify five levels of trust — output, agent, system, provider, and phenomenon — and advance three propositions about how trust forms at each level, spills over across levels, and is moderated by individual and contextual factors (PDF p. 2). The normative aim is not more or less trust but *calibrated and healthy* trust, understood as alignment between the type/degree of trust and its target (PDF p. 3).
 
 ## Key Contributions
 
-- Articulates a **multilevel framework** for conceptualizing trust in generative AI.
-- Bridges communication scholarship on **media and platform trust** with emerging questions about **AI trust**.
-- Positions generative AI within a historical trajectory alongside mass media and social media as objects of public trust.
-- Sets out a research agenda to guide future empirical inquiry into AI trust.
+- Advances a novel five-level framework (output, agent, system, provider, phenomenon) that foregrounds trust *targets* rather than only trust dimensions (PDF p. 7).
+- Situates GAI on a continuum with mass and social media, generalizing the framework to media and communication technologies broadly (Tables 1–2, PDF p. 7).
+- Integrates previously separate strands of scholarship on trust in news media, social media, and AI/automation (PDF p. 3).
+- Provides a theoretical foundation for designing layered GAI literacy interventions, system design, and governance aimed at calibrated trust (PDF p. 16).
+- Outlines three concrete research programs with testable hypotheses to validate and extend the framework (PDF p. 16).
 
 ## Methods
 
-Conceptual and theoretical synthesis. The authors review prior literature on trust in mass media and social media, extract recurring analytic levels and mechanisms, and translate them into a framework applicable to generative AI.
+The paper is a conceptual/theoretical contribution that synthesizes scholarship on technology, AI, and mass/social media to build a multilevel framework (PDF p. 2). The authors review existing literature on trust in mass media, social media, and AI, identifying gaps in referent clarity — most notably the tendency of trust-in-AI work to emphasize dimensionality over targets (PDF p. 6). To identify interpretive dimensions of technology, they draw on Couldry's four meanings of "media" and Van Dijck's account of social media as technology, organizational structure, content, and users (PDF p. 4). They then outline three future research programs to (1) validate the level structure, (2) test cross-level dynamics, and (3) compare predictive power against traditional trust models (PDF p. 16).
 
 ## Findings
 
-- The paper is theoretical; no empirical findings are reported.
-- It argues that trust in generative AI is **distinct but continuous** with trust in earlier communication technologies.
-- It contends that single-level accounts (e.g., trust in "AI" as a monolith) are inadequate and must be disaggregated across multiple levels.
-- Lessons from the trajectory of media trust research — including its shift from institutional to platform-level and interpersonal dynamics — can pre-empt analogous confusions in AI trust research.
+- **Output-level** trust is primarily shaped by perceived realism and processing fluency, with cues like the realism heuristic ("it looks real, so it must be true") functioning as shortcuts signaling veracity (PDF p. 9).
+- **Agent-level** trust is anchored in anthropomorphic, social, and relational cues, drawing on the Computers Are Social Actors (CASA) paradigm (PDF p. 9).
+- **System-level** trust emerges primarily from the "machine heuristic" — generalized beliefs about machine competence and rationality — because the system's opacity makes systematic evaluation impossible; paradoxically, opacity can itself signal sophistication (PDF p. 10).
+- **Provider-level** trust is anchored in brand reputation and governance/accountability signals, and trust in AI can reflect trust in its maker (PDF p. 11).
+- **Phenomenon-level** trust is driven by public discourse, elite rhetoric, media framing, and generalized cultural attitudes toward GAI as a whole (PDF p. 11).
+- In GAI, output, agent, and underlying system are structurally coupled as products of the same machine-learning process, making trust transfer more diffuse than in mass/social media where these layers remain analytically and organizationally separable (PDF p. 12).
+- Reduced system-level **diagnosability** — frequent model updates, nondeterministic and irreproducible outputs — further compounds this diffuseness (PDF p. 13).
+- GAI literacy promotes compartmentalization when it helps users distinguish GAI's components, whereas limited knowledge encourages spillover; generalized trust climates differ across societies and may shape whether cross-level transfer takes positive or negative form (PDF p. 15).
+
+## Limitations
+
+- The paper is a conceptual framework and does not itself empirically validate the five-level structure; it calls for future scale development and testing (PDF p. 16).
+- The framework's empirical separability, cross-level dynamics, and incremental predictive power over existing trust models remain open questions to be tested (PDF p. 16).
 
 ## Connections
 

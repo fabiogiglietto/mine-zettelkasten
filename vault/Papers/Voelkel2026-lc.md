@@ -22,32 +22,38 @@ discovery_date: 2026-01-15T00:00:00Z
 
 ## Summary
 
-This registered-report megastudy tests the ten most-cited climate messaging strategies against a common control on a large US national sample (N=13,544), preceded by five pilot replications (N=3,216) of three canonical strategies. Most messages produce small but real shifts on pro-environmental attitudes, concern, policy support, and political behavioural intentions (typically 1–4 percentage points), and these effects are remarkably similar across partisans — undercutting claims that Democrats and Republicans require distinct framings. Critically, no message reliably increased incentivized pro-environmental donations, and the most effective attitude-shifter (Scientific Consensus 2) actually *reduced* donations. The authors argue that short-form messages can move stated attitudes but have clear limits for inducing costly behaviour, and that the field needs commensurate, well-powered comparisons rather than further isolated demonstrations.
+This registered-report megastudy tests the robustness and relative persuasiveness of the ten most-cited climate change messaging strategies among US adults. It was preceded by five pilot replication studies (N = 3,216) that found largely null effects for three highly cited strategies, raising concerns about temporal validity, underpowered originals, or false negatives (PDF p. 2). The main megastudy (N = 13,544) deployed a single commensurate design—identical outcome measures, a pooled control condition, and a national non-probability sample matched to US benchmarks—so that strategies could be compared head-to-head rather than across incommensurable published studies. The headline finding is that many messages reliably but modestly shift pro-environmental attitudes and behavioural intentions (effects of roughly 1–4 percentage points), yet no message raised actual pro-environmental donations, and persuasiveness varied surprisingly little by political party. The authors conclude that several strategies work but short-form messaging has clear limits, especially for costly behaviours.
 
 ## Key Contributions
 
-- First systematic, head-to-head test of the 10 most-cited climate messaging strategies under identical measures and outcomes.
-- Updates the temporal validity of canonical climate communication findings via preregistered replication-and-extension, with original authors permitted to revise treatments.
-- Demonstrates the megastudy design as a corrective for underpowered, non-commensurate prior work in climate communication.
-- Challenges the dominant assumption that audience-targeted (e.g., Republican-specific) framings are necessary.
-- Documents a robust attitude–behaviour divergence, including a scientific-consensus backfire on donations.
-- Releases a curated database of 157 climate messaging papers with citation-based selection metrics.
+- Provides a rigorous, commensurate head-to-head comparison of the ten most-cited climate messaging strategies under identical conditions and measures, drawn from 157 candidate papers (PDF p. 2).
+- Offers a corrective to the widespread claim that climate messaging must be tailored differently for Democrats and Republicans (PDF p. 8).
+- Documents a divergence between messaging effects on attitudes/intentions and actual costly behaviour (donations) (PDF p. 10).
+- Measures multiple pro-environmental attitudes and behavioural intentions rather than a single outcome, clarifying how these outcomes relate to one another (PDF p. 2).
 
 ## Methods
 
-The authors identified 157 candidate papers via meta-analyses, reviews, expert input, and targeted searches, then ranked them by three citation metrics to select 10 strategies. After five pilot replications, the main Stage 1-accepted megastudy randomly assigned a demographically matched US sample to one of 10 treatment arms or a pooled control. Four preregistered primary outcomes (belief, concern, policy support, political behavioural intentions) plus an incentivized donation behaviour were measured pre- and post-treatment. Analyses used OLS with pre-treatment controls, partisan-subsample tests, Bayesian comparisons, and exploratory moderation/mediation. Power exceeded 99% for full-sample detection of d ≥ 0.10.
+Five pilot replication studies tested three highly cited strategies and generally found null effects (PDF p. 2). For the megastudy, ten highly cited strategies—spanning moral/ideological framings (care, free-market, just-world, patriotism, purity, system preservation), two scientific-consensus messages, and social-distance/gains framings—were each compared to a pooled control condition (N = 3,132) (PDF p. 2, p. 6). Treatment effects were estimated with OLS regressions controlling for the pre-treatment score of the same outcome; the study was powered to detect effects of Cohen's d ≥ 0.10 and tested effects separately among Democrats and Republicans, using Bayes factors alongside p values with p values as the primary inference criterion (PDF p. 2–3). Four primary outcomes (belief in climate change, concern, general policy support, political behavioural intentions) plus additional exploratory outcomes including donations were analysed; nine of ten author teams revised their original treatments for the study (PDF p. 7).
 
 ## Findings
 
-- 6/10 messages increased belief in climate change; Scientific Consensus 2 was largest (~3.12 pp, ~14% of the partisan gap).
-- 7/10 increased concern (largest: Purity Framing, 2.47 pp); Warmth Framing produced a small backfire (-0.76 pp).
-- 6/10 increased general policy support; 8/10 increased political behavioural intentions (largest: System Preservation Framing, 3.67 pp).
-- No treatment increased donations; Scientific Consensus 2 backfired (-3.95 pp), and Gains Framing reduced Republican donations.
-- Partisan heterogeneity was minimal: only 12/90 partisan interaction tests were significant.
-- Attitude/intention effects were strongly intercorrelated but uncorrelated (or negatively related) with donation effects — a clear attitude–behaviour gap.
-- Pre-treatment concern was the most consistent moderator (26/90 interactions significant); already-concerned respondents moved more.
-- Effective messages shifted multiple mediators simultaneously (patriotism, threat to American way of life, disgust, personal relevance), obscuring single mechanisms.
-- Megastudy effects exceeded pilot effects; extent of author revision correlated r=0.29 with effect size.
+- Six treatments significantly increased belief in climate change with none reducing it; the overall effect was 1.16pp and Scientific Consensus 2 had the largest effect (3.12pp, ~14% of the partisan gap) (PDF p. 5).
+- Scientific Consensus 2 was the only top-performing treatment, outperforming others for increasing belief in climate change across all subgroups; for every other outcome, no single treatment stood out (PDF p. 6).
+- Largest effects on other outcomes came from System Preservation Framing (political behavioural intentions, 3.67pp), Purity Framing (concern, 2.47pp; general policy support, 1.65pp), and Gains Framing (specific policies, 2.05pp) (PDF p. 5–6).
+- No treatment increased pro-environmental donations; Scientific Consensus 2 significantly *reduced* them (−3.95pp backfire) (PDF p. 6).
+- Treatment effects were strikingly similar for Democrats and Republicans—only 12 of 90 interaction effects were significant, and treatments stronger among Democrats tended to be stronger among Republicans too (average r = 0.57) (PDF p. 6).
+- The largest treatment effects equalled only 5–19% of the baseline partisan gap between Democrats and Republicans (PDF p. 6).
+- Pre-treatment climate change concern moderated the most treatment effects (26 of 90), generally yielding stronger effects among more-concerned participants (PDF p. 6).
+- Mediation analyses suggested multiple mediators (e.g., perceived patriotism, impact on the American way of life, disgust, personal relevance) drive the largest effects, precluding clean mechanistic inference (PDF p. 7–8).
+
+## Limitations
+
+- Causal mechanism inference was limited because the most impactful messages influenced multiple mediators, and mediation analyses do not support strong causal claims (PDF p. 7).
+- The study was underpowered to rule out small heterogeneous (interaction) treatment effects (PDF p. 6).
+- Effects are likely to diminish over time and be smaller in field settings than in the experiment (PDF p. 6).
+- Pro-environmental donations were not preregistered as a primary outcome, and no pre-treatment donation measure was collected (PDF p. 10).
+- The treatment-level sample is small (n = 10), limiting analyses of correlations across outcomes (PDF p. 10).
+- The impact of collecting outcomes before treatment on effect sizes could not be directly tested (PDF p. 7).
 
 ## Connections
 

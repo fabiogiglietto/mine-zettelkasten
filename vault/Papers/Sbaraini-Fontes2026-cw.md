@@ -10,7 +10,7 @@ citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/02673231261473432
 podcast_url: 
-pdf_available: false
+pdf_available: true
 discovery_date: 2026-08-16T07:33:34.800442Z
 ---
 
@@ -22,24 +22,35 @@ discovery_date: 2026-08-16T07:33:34.800442Z
 
 ## Summary
 
-This paper examines what shapes Italian audiences' trust in AI depending on where and how the technology is deployed in the information ecosystem. The authors draw a key distinction between two configurations: AI acting as an *intermediary* that produces automated search results, and AI *embedded within news organizations* to help produce journalism. Using a representative survey of Italian adults conducted in September 2025, they compare trust patterns across these contexts and find that automated search results are trusted more than AI-produced news. The paper argues that trust in AI is not a monolithic attitude but is contingent on the configuration in which the technology operates, and it highlights the growing prominence of automated search intermediaries in how people access and evaluate information.
+This article examines what drives Italian audiences' trust across two configurations of AI in the information ecosystem: AI acting as an intermediary through automated search results, and AI embedded within journalistic organisations. Drawing on a representative survey of Italian adults (N=2017) conducted in September 2025, the authors find that AI-generated search results are trusted *more* than news in general, and that trust in news is *positively* associated with trust in news produced with AI regardless of source (PDF p. 1). These findings challenge the prevailing "algorithmic aversion" framework even in a traditionalist, technology-resistant media setting like Italy. The authors argue that trust in AI-produced content is better understood through pre-existing institutional trust patterns than through a human-versus-algorithm binary, pointing to a shift in the foundations of media trust toward platform-based infrastructures (PDF p. 2).
 
 ## Key Contributions
 
-- Provides empirical evidence on audience trust in AI across distinct use cases within the information ecosystem.
-- Offers a comparative framing that separates AI as a search intermediary from AI embedded in news production.
-- Contributes national-level (Italian) survey data on public perceptions of AI-mediated information, extending trust research beyond Anglophone contexts.
+- Provides empirical evidence on Italian audiences' trust in AI across two configurations: AI as a search intermediary and AI embedded in journalistic production.
+- Challenges the "algorithmic aversion" framework by showing trust in news transfers positively to AI-produced content (PDF p. 1).
+- Demonstrates a potential shift in informational authority from journalistic institutions toward platform-based infrastructural systems (PDF p. 12).
+- Combines broad and granular (source-specific) measures of trust in news in one research design.
+- Raises implications for the economic sustainability of news organisations in a platform-driven ecosystem (PDF p. 14).
 
 ## Methods
 
-- Representative survey of Italian adults fielded in September 2025.
-- Comparative analysis of trust patterns across two AI configurations: AI producing automated search results versus AI embedded in news organizations.
+A cross-sectional online survey was administered by Doxa to a representative sample of Italian adults (N=2017) between 1 and 18 September 2025, weighted to population proportions on gender, age, region, geographic area, education and employment (PDF p. 4–5). Analysis relied on descriptive statistics, t-tests for means comparisons, and a series of linear regression models (PDF p. 5). Trust was measured on 7-point scales at multiple granularities, with indices built for news in general, television, traditional newspapers, digital outlets, and social media news accounts. Dependent variables were trust in AI-generated search results and trust in news produced with AI — the latter measured both without a source and across eight distinguished sources (PDF p. 6).
 
 ## Findings
 
-- AI-generated search results receive higher trust than AI-produced news among Italian audiences.
-- Trust in AI is configuration-dependent rather than uniform, varying with the role AI plays in the information environment.
-- The trust gap points to the increasingly significant position of automated search as an information intermediary (fuller detail truncated in the available abstract).
+- Trust in AI-generated search results (mean 4.48) exceeded trust in news in general (3.64) and all specific media types except information from Google (4.59) (PDF p. 7).
+- Paired t-tests showed respondents trusted AI-generated search results 0.74 more than news and 0.71 more than news produced with AI (PDF p. 7).
+- The regression model for trust in AI-generated search results explained 48.5% of variance, with use of AI-generated search results the strongest predictor (standardised beta 0.456) (PDF p. 7–8).
+- Trust in news had a positive effect on trust in AI-generated search results, contrary to algorithmic aversion expectations (PDF p. 7).
+- Across all eight source-specific models, trust in news was a positive and statistically significant predictor of trust in news produced with AI, contradicting H1b (PDF p. 10).
+- Among AI-produced news sources, traditional news organisations (3.69) and Google/YouTube (3.56) received the highest trust levels (PDF p. 9).
+- Women, younger adults (18–24), and centrist respondents tended to trust AI-generated search results most; political leaning was not a significant predictor (PDF p. 7, 13).
+- Use of AI was the strongest predictor of trust in news produced with AI, while knowledge about AI was largely not significant (PDF p. 9).
+
+## Limitations
+
+- The study did not examine how trust varies across news topics, which prior research suggests matters (PDF p. 14).
+- The analysis is based on cross-sectional data from a single country, limiting generalisability and precluding causal claims (PDF p. 14).
 
 ## Connections
 

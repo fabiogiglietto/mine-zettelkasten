@@ -22,29 +22,38 @@ discovery_date: 2025-05-15T00:00:00Z
 
 ## Summary
 
-This paper proposes **Cluster Affiliation Network Embedding (CANE)** and a temporal variant **t-CANE**, a platform-agnostic method for building user-user networks from shared participation in latent narrative clusters rather than from reposts, follows, or other platform-specific signals. By embedding posts with MPNet, clustering them with DP-Means, and linking users via TF-IDF-weighted affiliation vectors (accelerated with FAISS-HNSW), the authors construct discourse networks that match or exceed interaction- and similarity-based baselines on information operation detection, ideological stance prediction, and a newly introduced cross-platform engagement prediction task — using a fraction of the data. Applied to Truth Social and X during the 2024 U.S. Presidential election, the framework uncovers a small set of "bridge users" (0.33% of users) who introduce roughly 70% of narratives that migrate between the two platforms, reframing cross-platform influence as a structural phenomenon rooted in discursive alignment rather than direct ties.
+This paper introduces CANE (Cluster Affiliation Network Embedding), a platform-agnostic framework for reconstructing user-user social graphs from shared participation in latent discourse narratives rather than platform-specific interaction signals such as reposts, mentions, or follower ties (PDF p. 1). Motivated by the post-API fragmentation of political discourse across ideologically distinct platforms, the authors model users as distributions over latent narratives, linking them through shared participation in semantic clusters of ideas (PDF p. 1). Applied to Truth Social and X during the 2024 U.S. Presidential election, the framework reveals that narrative migration between the platforms was structured, directional, and driven by a tiny set of "bridge users" — just 0.33% of users and 2.14% of posts — who served as the first cross-platform carriers for nearly 70% of migrating narratives (PDF p. 2). The authors frame these bridge users through classic network theories of weak ties, boundary spanners, and brokerage.
 
 ## Key Contributions
 
-- A content-driven, platform-agnostic framework (CANE / t-CANE) for reconstructing user networks from latent narrative participation, bypassing reliance on increasingly inaccessible interaction data.
-- A novel **cross-platform engagement prediction** benchmark that tests whether discourse-based graphs encode behavioral alignment across fragmented ecosystems.
-- Empirical evidence that political narrative diffusion between Truth Social and X is structured, directional, and concentrated in a small bridge population.
-- A theoretical link between computational discourse-network analysis and classical sociological constructs — Granovetter's weak ties, Gould–Fernandez brokers, and boundary spanners.
-- Released anonymized code, datasets, and a cross-platform Truth Social/X corpus.
+- A content-driven, platform-agnostic, unsupervised framework (static **CANE** and temporal **t-CANE**) for constructing discourse networks robust to missing behavioral metadata (PDF p. 3).
+- A new benchmark task for **cross-platform engagement prediction** that tests whether graph structure captures behavioral alignment across ecosystems (PDF p. 6).
+- Empirical evidence that cross-platform narrative diffusion during the 2024 U.S. election is structured, directional, and driven by a small set of structurally embedded bridge users (PDF p. 2).
+- A connection between the empirical bridge-user findings and sociological theories of weak ties, boundary spanners, and brokerage (PDF p. 9).
 
 ## Methods
 
-Posts are embedded with MPNet and clustered into latent narratives via DP-Means (cosine threshold ≈0.65). Users are represented as TF-IDF-weighted distributions over clusters; user-user edges are computed via cosine similarity with FAISS-HNSW nearest-neighbor search. The temporal extension t-CANE applies a Hawkes-process-inspired decay over discrete timesteps. Evaluation spans (i) state-backed information operation detection on China/Iran datasets, (ii) ideological stance prediction on labeled X and TikTok 2024 election data using GCN/node2vec classifiers, and (iii) a new cross-platform engagement task over 321 narrative themes from May–Nov 2024 Truth Social/X posts. Cross-platform diffusion is analyzed with Transfer Entropy (permutation-tested), Louvain communities, Shannon entropy for identifying mixed-platform bridge zones, and a fear-speech classifier for content analysis.
+CANE embeds posts with MPNet into 768-dimensional vectors, clusters them into latent narratives using DP-Means (chosen for linear-time efficiency and a single interpretable distance threshold λ), and connects users via TF-IDF-weighted cluster-affiliation cosine similarity, with FAISS-HNSW for scalable nearest-neighbor edge construction (PDF p. 3–4). The temporal extension t-CANE applies a Hawkes-process-inspired memory update rule (parameters α, β) that reinforces repeated alignment across timesteps while decaying lapsed connections (PDF p. 4). The framework is evaluated on three tasks — information operation detection, ideological stance prediction, and the new cross-platform engagement prediction benchmark — holding the downstream model fixed to isolate graph quality (PDF p. 4). IO detection uses labeled China and Iran state-backed campaigns with node2vec embeddings and a random forest classifier (PDF p. 5). Narrative migration between Truth Social and X is characterized using DP-Means clustering of multilingual MPNet embeddings, Transfer Entropy for directional flow with permutation tests, Louvain community detection, and Shannon entropy to identify high-overlap bridge zones (PDF p. 7).
 
 ## Findings
 
-- t-CANE achieves state-of-the-art results across all tasks (e.g., F1 0.83/AUC 0.98 on China IO; F1 0.35/AUC 0.94 on cross-platform engagement vs. best baseline F1 0.11/AUC 0.64).
-- CANE/t-CANE reach 95% of peak AUC using only 5–10% of available content, dramatically outperforming baselines in data efficiency.
-- Of 1,552 cross-platform migrating narratives, 238 (15.3%) show statistically significant directional diffusion via Transfer Entropy; **Truth Social is overrepresented as origin by ~11–14× relative to its post share**.
-- Truth-Social-originating narratives contain ~22.5% more fear-laden language than X-originating ones (log-odds +0.22, p<0.01).
-- A single high-entropy community of 2,864 users (0.33% of users, 2.14% of posts) is the first carrier of ~68–69% of migrating narratives; 122 users account for all earliest introductions of Truth Social narratives into X, with 4 users responsible for ~25%.
-- Narratives where bridge users engage early (first 5% of participants) receive significantly higher likes, replies, and reposts than matched controls — robust even for low-virality narratives.
-- Ablations confirm TF-IDF affiliation weighting beats raw counts/softmax, and FAISS-HNSW matches brute-force similarity at far lower cost.
+- t-CANE achieved the highest IO detection performance, reaching 0.90 Macro-F1 and 0.94 AUC on the Iran dataset, with strong results on the China dataset (PDF p. 5).
+- The method reaches near-optimal performance (95% of peak AUC) with just 5–10% of training data, while semantic-similarity baselines plateau at lower performance (PDF p. 5).
+- On cross-platform engagement prediction, t-CANE reached 0.35 Macro-F1 and 0.94 AUC, more than tripling the best baseline's accuracy (PDF p. 6).
+- 1,552 narratives exhibited simple migration and 238 showed statistically significant directional migration between platforms (PDF p. 7).
+- Truth Social, despite accounting for only ~1.7% of post volume across migrating narratives, served as origin for 18.9% of them — over eleven times more likely than chance — functioning as an incubator and upstream source (PDF p. 7).
+- Truth Social-seeded narratives contained significantly more fear-laden language than X-originating ones, with a +0.22 log-odds ratio and 22.5% relative increase (PDF p. 7).
+- A single high-entropy bridge community (entropy 0.72) of 2,864 users served as first cross-platform carriers for 68% of simple and 69% of significant migrating narratives (PDF p. 8).
+- Bridge users' activity metrics sat near the global median, indicating their influence stems from structural position, not volume or popularity (PDF p. 8).
+- Narratives with early bridge-user participation received significantly more engagement, with large effect sizes for likes (0.60) and reposts (0.46), robust even among low-virality narratives (PDF p. 8).
+- The discourse method identified 67.7% of cross-platform narrative introductions using only 0.33% of users, over 21× more efficient than the best baseline Fused Graph (PDF p. 21).
+
+## Limitations
+
+- Analysis is limited to two platforms (X and Truth Social) and does not capture the full broader information ecosystem (PDF p. 9).
+- Semantic clustering may miss subtle variations or near-synonymous discursive drift (PDF p. 9).
+- Observational data cannot definitively establish intentional coordination among bridge users (PDF p. 9).
+- The temporal extension is slightly less computationally efficient than the k-NN Embedding Graph baseline (PDF p. 14).
 
 ## Connections
 

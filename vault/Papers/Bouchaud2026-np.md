@@ -22,31 +22,34 @@ discovery_date: 2026-07-02T04:41:34.956800Z
 
 ## Summary
 
-This paper evaluates how X's Community Notes operates across diverse polarization contexts. The bridging algorithm infers a latent ideological dimension for notes and raters and surfaces only notes with cross-ideological support. Using X's public data release as of 1 March 2025 — 1.88 million notes and 135.17 million ratings, rounded in the abstract to 1.9 million and 135 million, of which 1.45 million notes rated 133.20 million times remain after X's own preprocessing — and ideology scaling of follower networks in 13 countries, the authors show that the algorithm captures each country's main polarizing divide. That success has a cost: by design, content that strongly activates polarization is systematically undermoderated, regardless of its factuality. Notes on the 2024 US, UK and French elections and the 2025 German election reach Helpful Status less often than other notes from the same period, which the authors present as a risk for electoral processes as Meta, YouTube and TikTok adopt similar systems.
+This paper offers the first global, comparative audit of X's Community Notes crowd-sourced moderation system, analyzing all 1.9 million notes and 135 million ratings disclosed through March 2025 against multidimensional ideological scaling in 13 countries. The authors replicate X's matrix-factorization model, which positions notes and raters on a latent ideological axis and surfaces only notes that attract cross-partisan agreement. They demonstrate that this latent axis reliably captures each country's main polarizing dimension — and argue that precisely because the system requires cross-ideological consensus to display a note, it systematically *undermoderates* the most polarizing content regardless of its factuality. The authors show this is especially acute around elections, where notes are resolved far less often, posing structural risks to electoral integrity. (PDF p. 1)
 
 ## Key Contributions
 
-- First cross-national test (13 countries) of the key hypothesis behind Community Notes' design: that its latent dimension captures the structuring political divide outside the United States.
-- Shows that undermoderation of polarizing content is a property of the bridging design rather than an operational glitch; the share left unresolved is a platform design choice (diversity threshold, regularization).
-- Provides election-specific evidence from four national elections.
-- Informs policy as other platforms deploy similar systems, Meta explicitly building on X's open-source algorithm.
+- Provides the first empirical, global comparative test of the key hypothesis underlying Community Notes' design — that a single learned latent axis captures ideological alignment — across 13 countries beyond the US (PDF p. 6).
+- Shows the learned latent axis aligns with both Left-Right and, with cross-country variation, Anti-Elite dimensions of national politics (PDF p. 5).
+- Identifies a structural asymmetry whereby politically salient and electoral content is systematically undermoderated by design, regardless of factuality (PDF p. 6).
+- Offers a timely characterization as YouTube, TikTok, and Meta adopt similar crowd-sourced systems — the latter explicitly reusing X's open-source algorithm (PDF p. 6).
 
 ## Methods
 
-- **Data:** X's public Community Notes release as of 1 March 2025 (1.88M notes, 135.17M ratings from 1.15M contributors). After X's preprocessing (notes with ≥5 ratings, raters with ≥10), the analyzed set is 1.45M notes on 886,370 posts, rated 133.20M times by 821,250 contributors. Post content was collected for 616,104 posts linked to 83.5% of non-deleted notes.
-- Replication of X's regularized matrix factorization; the inferred note biases predict Helpful Status with AUC 0.92 and Not Helpful Status with AUC 0.97.
-- Multidimensional ideology scaling of accounts following MPs (correspondence analysis, mapped to Global Party Survey Left–Right and Anti-Elite dimensions), analyzed for 13 countries.
-- Topic classification and keyword curation of election-related notes for four elections, compared with all notes from one month before to one week after each election.
+The authors used X's publicly disclosed dataset: 1.88 million notes receiving 135.17 million ratings from 1.15 million contributors as of 1 March 2025, retaining notes with at least five ratings and contributors who rated at least 10 notes (PDF p. 2). They replicated X's regularized matrix factorization to infer global, rater, and note biases plus latent ideologies for notes and raters; their inferred note biases predict Helpful Status with an AUC of 0.92 (PDF p. 2). To interpret the latent axis, they applied follower-network ideological scaling calibrated with the Global Party Survey, positioning accounts on Left-Right and Anti-Elite dimensions (PDF p. 2). Topics were classified by translating posts to English and applying a general taxonomy model plus the Manifestoberta model trained on the Manifesto Corpus (PDF p. 7). Analysis focused on 13 geographically diverse countries, each with at least a thousand X accounts carrying inferred political positions (PDF p. 2).
 
 ## Findings
 
-- Of proposed notes arguing a post is misinformed or potentially misleading (73.0% of all notes), 11.97% reach Helpful Status, 2.81% Not Helpful Status, and 85.22% no conclusive status because they "lacked sufficient ratings from diverse contributors".
-- Election-related notes reach Helpful Status less often than all notes in the same period: US 2024 6.9% vs 14.7%; UK 2024 8.2% vs 10.9%; France 2024 12.8% vs 16.8%; Germany 2025 8.6% vs 11.9%.
-- Note writing is concentrated: 1% of the 405 thousand contributors with note-writing privileges authored 31.2% of all proposed notes.
-- The Community Notes latent dimension aligns with each country's main political dimension: AUCs from 0.729 (Israel) to 0.850 (Poland), averaging 0.808 across 13 countries.
-- Divisive accounts rarely get Helpful notes: 3% of Elon Musk's annotated posts and under 0.1% of the Kamala Harris campaign's.
-- In the US, 12.9% of annotated posts by Right-leaning users receive Helpful notes against 8.3% for Left-leaning users, consistent with Renault et al.; the authors caution that differential post deletion may partly explain this.
-- Expert fact-checking articles appear in only 3.5% of proposed notes.
+- Only about 12% of notes arguing a post is misleading reach Helpful Status; 85.22% lack sufficient diverse ratings for a conclusive status, and 2.81% reach Not Helpful Status (PDF p. 3).
+- Election-related notes reached Helpful Status less often than overall notes across all four elections studied — e.g., 6.9% vs 14.7% (US), 8.2% vs 10.9% (UK), 12.8% vs 16.8% (France), 8.6% vs 11.9% (Germany) (PDF p. 4).
+- In the US, note latent ideology closely tracks Left-Right leaning: 95.0% of notes on Republican members' posts have negative latent ideology and 94.6% on Democratic members' posts are positive (PDF p. 4).
+- The latent axis learned by X aligns with each country's most structuring political direction, averaging an AUC of 0.808 across 13 countries (0.850 in Poland to 0.729 in Israel) (PDF p. 5).
+- Notes citing expert fact-checking sources attained Helpful Status at rates about 21 percentage points above average, yet appeared in only 3.5% of proposed notes; news outlets dominated sourcing (at least 25.9%) (PDF pp. 3–4).
+- Usage is highly unequal: 1% of eligible contributors authored 31.2% of all proposed notes (PDF p. 2).
+
+## Limitations
+
+- The analysis relies on a single data snapshot up to 1 March 2025 and disregards fine-grained temporal dynamics (PDF p. 6).
+- Country segmentation uses a heuristic based on MP-following and national language rather than platform metadata (PDF p. 6).
+- Post analysis is restricted to non-deleted content, introducing bias since Helpful-Status posts are more likely to be removed by authors (PDF p. 6).
+- Contributors are self-selected, and the platform provides no demographic or political information to characterize them (PDF p. 6).
 
 ## Connections
 
