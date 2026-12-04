@@ -24,6 +24,7 @@ Papers examining methodological challenges in survey-based measurement, includin
 - [[Lyons2026-ca]]
 - [[Mattis2026-gu]]
 - [[Messing2026-sl63]]
+- [[Oser2026-tr]]
 - [[Schemer2026-mh]]
 - [[Simon2012-pe]]
 - [[Stagnaro2025-pz]]

@@ -1,0 +1,150 @@
+{
+  "abstract": "The paper examines how six prevalent operational definitions of 'political influencer' — rooted in audience size, elite ties, network importance, and message engagement — shape empirical conclusions about who influences political discourse on social media. Applying all six definitions to a single panel of 597,815 registered U.S. voters on Twitter during the 2020 presidential campaign, the authors assess convergence and divergence across definitions. They find that different definitions largely identify disjoint populations of influencers with distinct characteristics, and that these upstream definitional choices cascade downstream to the demographic and partisan composition of followers.",
+  "key_claims": [
+    "Scholarly conclusions about who shapes political discourse diverge because leading studies operationalize 'political influencer' in fundamentally different ways.",
+    "Definitions differing in scale rarely converge on the same influencers, so different lenses reveal largely distinct influencer groups.",
+    "Elite-based criteria surface highly political, centrally positioned senders with compact but engaged followings, whereas follower- and engagement-based criteria capture much larger, more heterogeneous groups that address politics only episodically.",
+    "Conceptual choices about defining influencers cascade downstream to the characteristics of influencers' audiences, producing systematic shifts in followers' demographics and partisanship.",
+    "Existing definitions capture distinctive dimensions of political influence with limited overlap, implying political influence is a multidimensional phenomenon.",
+    "The choice of definition is a substantive theoretical commitment rather than a neutral prelude to analysis, because it shapes what any analysis can find."
+  ],
+  "methods": [
+    "The authors surveyed the literature, searching Web of Science for 'political influencer*' through May 2026 (110 records) plus Google Scholar and snowball sampling, to identify common operational definitions.",
+    "They synthesized the literature into four central dimensions of influence — audience size, elite connections/status, network importance, and audience engagement — operationalized as six specific definitions.",
+    "The six definitions (Following Micro+, Following Top, Elite Followers, Elite Lists, Network Importance, Engagement) were applied to a single dataset for comparison.",
+    "The analysis used a pre-existing panel of registered U.S. voters matched to Twitter accounts by cross-referencing names and locations from voter records with Twitter profiles.",
+    "The dataset contained 1,127,162 candidate influencer accounts active during August–November 2020, meeting lenient inclusion criteria (at least 1,000 followers, at least one political tweet in the Decahose, followed by at least one panelist).",
+    "Political content was classified using a classifier trained and validated for the 2020 election, with sociodemographic data drawn from voter records and the vendor TargetSmart.",
+    "Statistical comparison across definitions used Kruskal–Wallis tests on measures of political sharing, social media presence, and audience composition."
+  ],
+  "findings": [
+    "The number of accounts captured by different definitions varies by several orders of magnitude, with elite-based and Following Top definitions yielding small, selective groups and others identifying much larger populations.",
+    "Small-scale definitions are largely contained within larger ones (80%–100% overlap) but constitute only 0.6%–4% of the larger definitions' members.",
+    "Overlap between definitions of the same scale is below 40% most of the time and never exceeds 65.2%, indicating they capture substantively different populations.",
+    "Elite connectivity, network importance, and Following Top definitions identify users more consistently engaged in political discourse, whereas Following Micro+ identifies a population with diffuse political engagement.",
+    "The engagement-based definition shows a bimodal distribution of political sharing, capturing both politically active and popular but less politically engaged accounts.",
+    "Influencers identified by engagement metrics post very frequently, while elite-based definitions are skewed toward lower posting activity.",
+    "Smaller, selective definitions (Elite Followers, Elite Lists, Following Top) concentrate at the upper end of followers, network importance, and engagement distributions.",
+    "Audience composition varies by definition: for instance, the median Network Importance influencer's audience averages about 50 years old versus about 7 years younger for the median Engagement influencer, and Republicans are consistently underrepresented across definitions.",
+    "Engagement and Micro+ definitions exhibit the highest audience diversity across demographic and partisanship measures."
+  ],
+  "contributions": [
+    "Demonstrates empirically, using a single high-quality dataset, that six prevalent operational definitions of political influencer identify largely disjoint populations with limited overlap.",
+    "Synthesizes the fragmented literature into four central dimensions of influence (audience size, elite connections, network importance, engagement) and six concrete operationalizations.",
+    "Shows that upstream definitional choices systematically shape downstream audience demographics and partisanship.",
+    "Argues for a transparent, multidimensional framework for conceptualizing political influence to avoid the illusion of cumulative knowledge across incomparable definitions.",
+    "Provides practical guidance that researchers and practitioners should select operational definitions matched to the conceptual dimension most relevant to their work."
+  ],
+  "limitations": [
+    "The data are specific to Twitter in 2020; subsequent platform changes in policy, user demographics, and algorithms may alter influence dynamics, and findings may not generalize to other platforms or later periods.",
+    "Computational constraints and data availability precluded methods requiring complete network data such as PageRank and k-core decomposition.",
+    "Several dimensions central to influencer theory — personalized communication, monetization, authenticity, and autonomy — are not captured by the dataset.",
+    "The reliance on platform-available behavioral traces (followers, engagement, network ties) likely privileges measurable dimensions over qualitative ones like authenticity and monetization."
+  ],
+  "framing": "The paper positions itself within communication and political science debates on media effects and opinion leadership, extending Katz and Lazarsfeld's two-step flow model to the decentralized digital era and the concept of 'proximal mass opinion leaders.' It responds explicitly to Riedl et al.'s call for definitional investigation of influence and influencers, foregrounding conceptualization and measurement as the central scholarly concern.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 22,
+    "verified": 21,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

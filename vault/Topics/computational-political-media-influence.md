@@ -63,6 +63,7 @@ Papers using large-scale computational or quasi-experimental methods to study po
 - [[Much2026-gu]]
 - [[Ng2026-og]]
 - [[Nyhan2023-gb]]
+- [[Oser2026-tr]]
 - [[Prochaska2026-pr]]
 - [[Rauchfleisch2026-fa]]
 - [[Scalco2026-bd]]

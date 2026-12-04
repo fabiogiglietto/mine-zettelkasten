@@ -57,7 +57,7 @@ The paper is a historical and conceptual review rather than an empirical study (
 
 ## Connections
 
-This chapter speaks directly to the platform-data-access-governance literature, complementing work on the collapse and reconstruction of researcher access and on the DSA Article 40 vetted-researcher regime discussed in [[McNally2025-dn]], [[Davidson2026-unknown]] notwithstanding. Its reframing of the "post-API era" and its account of scraping as a poor substitute connect to foundational data-access arguments echoed across the register's governance work, while its treatment of influence-operation datasets ties it to disinformation and coordinated-inauthentic-behaviour research such as [[Giglietto2022-b30e8b4e]] and [[Righetti2025-sl2a]]. The assessment of Bluesky and Mastodon as successor data sources overlaps with platform-migration and alternative-platform studies in this register.
+This chapter speaks directly to the platform-data-access-governance literature, complementing work on the collapse and reconstruction of researcher access and on the DSA Article 40 vetted-researcher regime discussed in [[McNally2025-dn]], Davidson2026-unknown notwithstanding. Its reframing of the "post-API era" and its account of scraping as a poor substitute connect to foundational data-access arguments echoed across the register's governance work, while its treatment of influence-operation datasets ties it to disinformation and coordinated-inauthentic-behaviour research such as [[Giglietto2022-b30e8b4e]] and [[Righetti2025-sl2a]]. The assessment of Bluesky and Mastodon as successor data sources overlaps with platform-migration and alternative-platform studies in this register.
 
 ## Podcast
 

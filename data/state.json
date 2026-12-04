@@ -1592,9 +1592,9 @@
         "cross-national-election-studies"
       ],
       "pdf_source": "drive",
-      "content_hash": "aa1662d582684f87fccc1b119d311c9a385d5edfd36025787f2c2bf932dad91a",
-      "podcast_linked": false,
-      "last_processed": "2026-12-04T01:54:04.851845+00:00",
+      "content_hash": "5e06a5bae41fd79d7f3f004a951a791bbd5909e9476005108f4f6c4b826bd1ad",
+      "podcast_linked": true,
+      "last_processed": "2026-12-04T21:54:56.116956+00:00",
       "assign_fp": "abcc422009a0d70567413aba4292a74bc00de9295f4acdd3de406cc380b597c3"
     },
     "bibtex:Waight2025-al": {
@@ -5693,10 +5693,27 @@
       "social_pending": true,
       "last_processed": "2026-12-04T10:22:46.617611+00:00",
       "supersedes": "Bastos2025-ya"
+    },
+    "bibtex:Oser2026-tr": {
+      "note_path": "Papers/Oser2026-tr.md",
+      "topics": [
+        "survey-measurement-validity",
+        "computational-political-media-influence"
+      ],
+      "assign_fp": "db3f5614b22233931f50e3ed7086d41bdce41ded7d72f83c7b368e47ad1459b2",
+      "doi": "10.1177/20563051261475920",
+      "title": "How definitions shape our understanding of political influencers on social media",
+      "pdf_source": "drive",
+      "content_hash": "f8a7643d3966d4d9795a303293616d7f1d3220a15f88edd7c7f88dab3a141245",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-04T21:54:36.109366+00:00"
     }
   },
   "last_full_cluster": "2026-11-30T15:19:45.205118+00:00",
-  "papers_since_cluster": 5,
+  "papers_since_cluster": 6,
   "register_signals_hash": "c327b21775e64aa7f8bb3ec53bf5ea949f6bcdd5c3537b9c7ca2311e96eeb776",
   "emergent_fp": "7ddcb4b0ff7b7990a4b2ad30fddf237713cf30f4ca2cf712d46c9d75cd08f924",
   "structure_fps": {
