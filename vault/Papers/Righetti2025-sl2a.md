@@ -25,35 +25,36 @@ discovery_date: 2026-07-08T13:08:04.166484Z
 
 ## Summary
 
-CooRTweet is an R package (available on CRAN) for detecting and analyzing coordinated behavior on and across social media platforms. Its distinctiveness lies in a *generalized* architecture derived from a minimal, abstract definition of coordinated behavior, which lets it apply to mono-modal, multi-modal, and cross-platform networks and to any uniquely identifiable shared content — URLs, hashtags, images, texts, or complex combinations thereof (p. 1). The authors ground the tool in the established synchronicity-and-repetition detection paradigm, describe its two-step R implementation, and validate it against both simulated data and the 86-million-tweet South Korean NIS dataset from Keller et al. (2019) (p. 2). A key conceptual move is treating the shared "object" as any uniquely identifiable content element, imposing no restrictions on what a researcher chooses to track (p. 5).
+CooRTweet is an R package (available on CRAN) for detecting and analyzing coordinated behavior on and across social media platforms. Its central argument is that a *minimal, abstract* conceptualization of coordinated behavior — distilled from the synchronicity-and-repetition tradition in computational communication research — yields a tool that is platform- and content-agnostic. By treating any uniquely identifiable content as an "object," the software handles mono-modal, multi-modal, mono-platform, and cross-platform networks alike (p. 1). The authors demonstrate the package on cross-platform coordination during the 2021 German elections and validate it against the Keller et al. (2019) South Korean NIS disinformation dataset of 86 million tweets (p. 2). They present this generalized, API-change-resilient design as a model for how social-media research tools should be built (p. 18).
 
 ## Key Contributions
 
-- Presents the first universally applicable R tool for detecting coordinated networks regardless of platform and content type (p. 18).
-- Introduces an abstract definition of "object" as uniquely identifiable content, enabling mono-modal, multi-modal, and cross-platform analysis (pp. 5–6).
-- Offers flexibility beyond fixed thresholds via binary tagging of sub-threshold accounts, `subgraph` options, and the `flag_speed_share` utility (p. 10).
-- Supplies a built-in `simulate_data` function for generating synthetic networks and benchmarking (p. 15).
-- Serves as a methodological example of building platform-independent, API-resilient research tools (p. 18).
+- Introduces CooRTweet, the first R package claimed to be universally applicable for coordinated network detection regardless of platform or content type (p. 18).
+- Provides an abstract, minimal definition of coordinated behavior built on the notion of an "object" as "uniquely identifiable content," imposing no restriction on the empirical nature of what is tracked (p. 6).
+- Offers a flexible threshold approach that preserves sub-threshold accounts, enabling study of organic amplification alongside explicit coordination (p. 10).
+- Includes a built-in `simulate_data` function for generating synthetic networks for benchmarking and performance testing (p. 15).
+- Serves as a methodological example of generalized, API-change-resilient research software (p. 18).
 
 ## Methods
 
-Detection proceeds in two sequential steps via `detect_groups` and `generate_coordinated_network` (p. 8). The approach rests on two criteria: accounts sharing the same object within a predefined time interval τ (the *first criterion*), and *repeated* engagement in such actions (the *second criterion*) (p. 6). From these, the package builds an undirected, weighted `igraph` object where edge weights count co-shares; a percentile-based edge-weight threshold (default: the median) separates likely-coordinated pairs, and an "edge symmetry score" (1 for balanced contributions, approaching 0 for unequal ones) controls for the time-window problem where hyperactive accounts inflate edge weights (p. 7). Validity was tested against the NIS disinformation dataset — over 86 million tweets, 1,385,730 unique accounts, with court-published lists of participating accounts as ground truth (p. 13). Performance was benchmarked over 1000 simulations varying parameters, capturing peak memory and elapsed time (p. 15).
+Detection follows the established two-criterion logic: **synchronicity** (two accounts share the same object within a time window τ) and **repetition** (the same account pairs co-share repeatedly) (p. 6). The workflow runs through two sequential functions — `detect_groups` and `generate_coordinated_network` — operating on a four-column dataset (`object_id`, `account_id`, `content_id`, `timestamp_share`) (p. 8). From the first-stage output, an undirected weighted graph is built where account pairs are linked by edges weighted by the number of shared objects, with a percentile-based edge-weight threshold (default = median) (p. 7). An **edge symmetry score** is computed to counter the "time window problem," where hyperactive accounts inflate edge weights by sharing the same object many times within τ (p. 7). Validation used the Keller et al. (2019) NIS dataset (86M+ tweets; 801 court-recorded campaign accounts as ground truth), and performance was benchmarked over 1000 simulations with varied parameters using `simulate_data` (p. 13).
 
 ## Findings
 
-- On the NIS dataset, CooRTweet detected 731 (91%) of NIS accounts in the co-retweet network and 139 (17%) in the co-tweet network (p. 14).
-- A combined co-tweet and co-retweet network detected 737 (92%) of the known NIS accounts (p. 14).
-- The suspect-marking method retrieved 90.8% of NIS accounts from the withheld test set based on adjacency to known NIS accounts (pp. 14–15).
-- As in the original study, co-retweeting was the campaign's preferred coordination mode, while co-tweeting was not widely used (p. 14).
-- `detect_groups` memory usage increases linearly with dataset size but quadratically with the number of unique objects; `generate_coordinated_network` needs much less memory and scales linearly (p. 15).
+- The co-retweet network detected 731 (91%) of NIS accounts and the co-tweet network 139 (17%); a combined network detected 737 (92%) (p. 14).
+- For suspect marking, the combined network retrieved 90.8% of NIS accounts from the withheld test set (p. 15).
+- Co-retweeting was the campaign's preferred coordination mode; co-tweeting was not widely used — consistent with Keller et al.'s original conclusion (p. 14).
+- `detect_groups` memory usage scales linearly with dataset size but quadratically with the number of unique objects; `generate_coordinated_network` scales linearly and uses much less memory (p. 15).
+- The `flag_speed_share` utility and `subgraph` options let researchers apply secondary, narrower time windows and retain sub-threshold accounts for manual inspection (p. 10).
 
 ## Limitations
 
-- The threshold-based synchronicity-and-repetition method covers only certain forms of coordination and cannot detect all coordination types (p. 18).
-- Accounts that deliberately share content only once (e.g., some TikTok networks) can evade detection (p. 18).
-- Validation is constrained by the general absence of ground truth; the NIS network is only one of many coordinated network types (p. 19).
-- The method is inherently rigid due to its threshold-based design, though CooRTweet adds flexibility through tagging and manual re-inspection (p. 18).
+- The method only captures coordination detectable through synchronized co-sharing and does not cover all coordination types (p. 18).
+- It cannot detect evasive strategies such as accounts that deliberately share content only once (e.g., reported TikTok networks) (p. 18).
+- The threshold-based approach is inherently rigid, though CooRTweet adds flexibility to mitigate this (p. 18).
+- Validating coordination detection is difficult given the typical absence of ground-truth data (p. 19).
+- The NIS network is just one of many coordinated-network types, and detection methods require ongoing development (p. 19).
 
 ## Connections
 
-CooRTweet operationalizes the "near-simultaneous sharing" paradigm most closely associated with the CooRnet line of work, which it explicitly extends beyond URL networks; see [[Giglietto2020-9d8acdd7]] and related CooRnet-based studies such as [[Giglietto2022-b30e8b4e]] and [[Giglietto2019-0bd8b768]]. Its emphasis on an abstract, generalized definition of coordinated behavior and on cross-platform, multi-modal detection connects it to conceptual and methodological discussions of coordinated inauthentic behavior in works like [[Thiele2025-ol]], [[Righetti2025-slf9]], and [[Rogers2025-sl8f]], and to the Russian pro-Navalny coordination case included as a package dataset ([[Kulichkina2025-sl09]]).
+This paper sits squarely in the synchronicity-and-repetition tradition of coordinated-behavior detection associated with Fabio Giglietto's work — see [[Giglietto2020-9d8acdd7]], [[Giglietto2022-b30e8b4e]], and [[Giglietto2019-0bd8b768]] — and extends the CooRnet lineage beyond URL-sharing to arbitrary objects. Its generalized, platform-agnostic design is directly relevant to concerns about API-dependent methods and coordination measurement raised in [[Righetti2025-slf9]], [[Kulichkina2025-sl09]], and [[Kuznetsova2025-nu]], and to broader methodological debates on detecting coordinated inauthentic behavior in [[Mannocci2025-ig]], [[Minici2024-tf]], and [[Luceri2025-tr]].
