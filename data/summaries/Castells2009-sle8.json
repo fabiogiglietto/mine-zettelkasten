@@ -1,35 +1,155 @@
 {
-  "abstract": "The first volume of Manuel Castells' Information Age trilogy proposes a systematic theory of the 'network society' — a new social structure emerging at the end of the twentieth century, built on digital information and communication technologies that enable networks to expand and reconfigure endlessly across all domains of social life. Castells argues that the global economy, work, culture, space, and time have been fundamentally reorganized around informational networks. This second edition (2010) adds a substantial new preface in which Castells revisits his original hypotheses in light of developments across the 2000s, including the 2008 global financial crisis, the communication revolution, and accelerating global urbanization.",
+  "abstract": "The Rise of the Network Society is the first volume of Manuel Castells' Information Age trilogy, offering a systematic theory of the information society grounded in empirical research across the USA, Asia, Latin America, and Europe. Castells argues that around the end of the twentieth century, technological, economic, social and cultural transformations converged to produce a new social structure—the network society—organized around digital networks in all key dimensions of social life. This second edition adds a substantial 2010 preface in which Castells revisits his hypotheses in light of the global financial crisis, the explosion of Internet and wireless communication, continued urbanization, and shifts in work, space and time. The book distinguishes between capitalism as a mode of production and informationalism as a mode of development, and conceptualizes new phenomena such as the space of flows, timeless time, and the culture of real virtuality.",
   "key_claims": [
-    "A qualitatively new form of social organization, the 'network society,' arose around the end of the second millennium, structured by digital networking technologies that overcome traditional limits on the size and complexity of networks.",
-    "Globalization is inherent to this structure because networks do not stop at national borders, but global networks selectively include some people and territories while excluding others, producing a geography of inequality.",
-    "The nation-state has progressively lost capacity to regulate global flows of wealth, information, and technology, even though states were themselves active agents of globalization.",
-    "A new culture of 'real virtuality' is emerging in which multimodal digital communication makes virtuality a fundamental dimension of lived reality.",
-    "Space and time are being transformed: a 'space of flows' coexists with and reorganizes the 'space of places,' and a 'timeless time' emerges from network dynamics.",
-    "The 2008 financial crisis was a direct consequence of the specific dynamics of the networked global economy — a 'global automaton' that escaped the control of investors, governments, and regulators."
+    "A new form of society, the network society, arose on a global scale as technological, economic, social and cultural transformations converged at the end of the second millennium.",
+    "Digital networking technologies allowed networks—an old organizational form—to expand and reconfigure endlessly, overcoming earlier limits on managing complexity.",
+    "The network society is a global system that includes some people and territories while excluding others, producing a geography of social, economic, and technological inequality.",
+    "Technology does not determine society, nor does society determine technology; rather technology embodies society and the two interact dialectically.",
+    "A new culture of real virtuality forms when digitized networks of multimodal communication become so inclusive of cultural expression that virtuality becomes a fundamental dimension of reality.",
+    "A fundamental contradiction emerges between the space of flows, where power and wealth are organized, and the space of places, where people derive social and cultural meaning.",
+    "The analytical distinction between modes of production (capitalism, statism) and modes of development (industrialism, informationalism) is essential to understanding social dynamics."
   ],
   "methods": [
-    "Grounded, comparative empirical social science analysis rather than futurology or prediction; identification of observable trends and their theoretical interpretation.",
-    "Cross-regional research drawing on the USA, Asia (Japan, Korea, China, the Asian Pacific), Latin America, and Europe.",
-    "Extensive statistical analysis of employment and occupational structure in the G-7 countries (1920–2005), with detailed appendix tables by industry and occupation.",
-    "Analysis of macroeconomic and financial data on productivity, international trade, foreign direct investment, cross-border capital flows, and stock valuations.",
-    "Case studies of organizational forms (e.g., Toyotism, the Cisco networking model, East Asian business networks) and of communication technologies (Minitel, the Internet, wireless, YouTube, Second Life).",
-    "Synthesis of urban research (Sassen, Peter Hall, Peter Taylor and the Loughborough group, Dear and Wolch, and others) to build a theory of space."
+    "Identification and interpretation of empirically observable social, economic and technological trends using standard social science procedures, explicitly avoiding prediction or futurology.",
+    "Comparative empirical research drawing on data from the USA, Asia, Latin America, and Europe.",
+    "Historical and comparative case analysis of technology and the state (e.g., China under the Ming/Qing, Meiji and postwar Japan, the Soviet Union).",
+    "Analysis of statistical data on productivity, employment, trade, finance, and Internet/wireless diffusion, presented in numerous figures and tables (e.g., G-7 employment structure, 1920–2005)."
+  ],
+  "methods_items": [
+    {
+      "text": "Castells states he made no predictions but instead identified observable trends and tried to make sense of them with standard social science procedures.",
+      "page": 18,
+      "quote": "But I identified a number of trends that were already present and observable in the last two decades of the first century, and I tried to make sense of their meaning by using standard social science procedures."
+    },
+    {
+      "text": "The analysis is based on research conducted empirically across global settings to map social and organizational arrangements.",
+      "page": 19,
+      "quote": "By studying empirically the contours of these social and organiza­ tional arrangements on a global scale"
+    },
+    {
+      "text": "The chapter on work analyzes the historical evolution of employment and occupational structure in the G-7 countries over roughly 1920 to 2005.",
+      "page": 9,
+      "quote": "The Historical Evolution of Employment and Occupational Structure in Advanced Capitalist Countries: the G-7, 1920-2005"
+    }
   ],
   "findings": [
-    "Technological change has not reduced aggregate employment but has restructured it, producing a dual labor market of highly educated 'self-programmable labor' ('talent') and 'generic labor,' driving growing inequality.",
-    "Productivity in the US grew nearly 30% cumulatively (1998–2008) while real wages stagnated (rising only ~2%), with financial services capturing a rising share of profits (from 10% in the 1980s to 40% in 2007).",
-    "US household debt as a share of disposable income rose from roughly 3% in 1998 to 130% in 2008, contributing to the mortgage and financial crisis.",
-    "Internet users grew from under 40 million in 1995 to about 1.5 billion in 2009; wireless subscriptions surpassed 3.4 billion (about 52% of world population) by 2008; the digital divide (OECD vs. developing access ratio) fell from 80.6:1 in 1997 to 5.8:1 in 2007.",
-    "Contrary to predictions of the 'end of cities,' the world crossed the 50% urban threshold, entering the largest wave of urbanization in history, organized into polycentric 'metropolitan regions' (e.g., the ~60 million-person Pearl River Delta region).",
-    "Global networks are multilayered and do not share the same geography; nodes where multiple networks overlap (e.g., London, New York) become dominant 'mega-nodes,' while face-to-face 'milieus' remain essential for high-level decision-making."
+    "The 2008 global financial crisis resulted from six combined factors including the technological transformation of finance, deregulation, securitization, global capital imbalances, information turbulences, and lack of supervision.",
+    "US productivity grew nearly 30 percent cumulatively between 1998 and 2008, yet real wages rose only about 2 percent, with college-educated workers' weekly earnings falling 6 percent between 2003 and 2008.",
+    "The global financial market became a 'global automaton' imposing its logic beyond the control of any investor, government or regulator.",
+    "Technological change did not destroy employment in aggregate; the occupational profile was upgraded while labor polarized into 'self-programmable' and 'generic' labor.",
+    "Internet users grew from under 40 million in 1995 to about 1.5 billion in 2009, and wireless subscriptions surpassed 3.4 billion by July 2008.",
+    "Rather than the predicted end of cities, the world is experiencing the largest wave of urbanization in history, with urban population crossing 50 percent and a new form, the metropolitan region, emerging.",
+    "Global networks are multilayered and typically do not share the same nodes; where they overlap they create mega-nodes such as London and New York.",
+    "The state has historically been a leading force for technological innovation, but statist dependence without external incentive can lead to technological stagnation, as with Ming/Qing China and the Soviet Union."
   ],
   "contributions": [
-    "Offers a comprehensive theoretical framework and vocabulary — network society, space of flows, timeless time, real virtuality, network enterprise, self-programmable vs. generic labor, mass self-communication — for analyzing the information age.",
-    "Provides an integrated interpretation linking economy, technology, work, culture, and spatial/temporal transformation into a coherent account of structural social change.",
-    "Introduces the concept of the 'metropolitan region' as the distinctive urban form of the network society and a networked theory of urbanism.",
-    "Establishes a landmark, widely cited reference work for the social scientific study of globalization and information technology."
+    "Provides a systematic theoretical framework—the network society—for understanding the information age as a new social structure rather than merely a society with more information.",
+    "Introduces and develops influential concepts including the space of flows, the space of places, timeless time, glacial time, the culture of real virtuality, mass self-communication, and the network enterprise.",
+    "Distinguishes analytically between modes of production and modes of development, and between 'information society' and 'informational society'.",
+    "Offers a decade-later reappraisal (2010 preface) that connects the original framework to the global financial crisis, the communication revolution, metropolitan regions, and the transformation of time."
   ],
-  "framing": "Castells positions his work within macro-sociology and political economy as an attempt to fill the gap in great sociological theories charting the transition beyond industrial society. He draws on and revises debates about post-industrialism, informationalism versus industrialism, and globalization, insisting that new intellectual categories are needed because inherited concepts from the Modern and industrial ages cannot grasp the emergent social structure.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "Castells states the trilogy does not present a formal, systematic theory of society but rather new concepts and a theoretical perspective.",
+      "page": 19,
+      "quote": "this trilogy, does not present a formal, systematic theory of society, it proposes new concepts and a new theoretical perspective"
+    },
+    {
+      "text": "He concedes that the concept of the space of flows was often not understood, attributing this partly to the obscurity of his formulation.",
+      "page": 31,
+      "quote": "This conceptualization has been widely discussed although not always understood, probably due to the obscurity of my formulation."
+    },
+    {
+      "text": "He acknowledges the work was written of its time and must eventually be superseded as research adds new knowledge.",
+      "page": 45,
+      "quote": "all books are of their time, and must eventually be superseded by the development and rectification of the ideas they contain"
+    },
+    {
+      "text": "He notes the analysis of time can appear highly abstract.",
+      "page": 43,
+      "quote": "this analysis of the transformation of time, however abstract it appears to be"
+    }
+  ],
+  "framing": "The book positions itself within classic sociological theories of post-industrialism and informationalism associated with Alain Touraine and Daniel Bell, while departing from technological determinism and from postmodern celebrations of the 'end of history' and the 'end of reason'. Castells frames his project as a transformative, rationalist social inquiry into a period of historical transition comparable to the industrial revolution, drawing on historians such as Braudel, Needham, and Mokyr and engaging debates on globalization, finance, labor, urbanism, and communication.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 63,
+        "verified": true
+      },
+      {
+        "page": 31,
+        "verified": true
+      },
+      {
+        "page": 39,
+        "verified": true
+      },
+      {
+        "page": 72,
+        "verified": true
+      }
+    ],
+    "methods": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "findings": [
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 32,
+        "verified": true
+      },
+      {
+        "page": 38,
+        "verified": true
+      },
+      {
+        "page": 68,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 12,
+    "relocated": 3,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

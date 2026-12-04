@@ -1,38 +1,116 @@
 {
-  "abstract": "This paper extends the study of coordinated inauthentic behaviour (CIB) on Facebook beyond deceptive influence operations by empirically analyzing near-synchronous link-sharing across a range of coordinating actors. Using CooRnet-based detection on data collected between October 2023 and July 2024, the authors identify 19 highly coordinated communities and develop a typology of 'manufactured attention' that includes influence operations, media groups, political activists, advertising networks (gambling, cyber scams), and hijacked public groups. They argue that Meta's evolving definition of CIB has narrowed from broad 'false amplifiers' to 'adversarial actors', allowing many once-CIB activities to remain on-platform.",
+  "abstract": "The paper studies coordinated inauthentic behaviour (CIB) on Facebook, extending analysis beyond deceptive influence operations to the broader phenomenon of 'manufactured attention.' Using CIB-detection techniques based on near-synchronous link-sharing, the authors surface a range of highly coordinated actors — media groups, political activists, advertising networks promoting gambling and scams, and hijacked public groups — and build a typology comparing their coordination signatures. They argue that coordination tactics alone cannot distinguish authentic from inauthentic behaviour, requiring actor analysis, and they trace how Meta's narrowing definition of CIB increasingly leaves many once-targeted coordinating activities on-platform.",
   "key_claims": [
-    "Coordination signatures identified by CIB-detection techniques cannot by themselves distinguish inauthentic from authentic behaviour; actor and content analysis is required.",
-    "Influence operations and legitimate media groups can exhibit identical coordination signatures (full-scale, equally distributed link-sharing).",
-    "Authenticity should be understood as a continuum ranging from anonymous influence operations to openly identified grassroots political sharers, with intermediate cases of identified actors who do not disclose ties to a master source.",
-    "Meta's definition of CIB has narrowed over time from 'people or organisations working together to mislead' to targeting only 'adversarial threat actors', effectively allowing much coordinated attention manufacture to remain on-platform.",
-    "Platform architecture and engagement-based metrics structurally invite coordination, making high-degree coordination a routine practice rather than an inherently deceptive one."
+    "The same coordination 'signature' (full-scale, equally distributed link-sharing) appears in both a disinformation influence operation and legitimate media groups sharing news stories.",
+    "Coordination tactics alone cannot distinguish authentic from inauthentic behaviour; actor and source types must also be considered.",
+    "Inauthenticity exists on a continuum defined by the degree of actor anonymity and disclosure.",
+    "Meta has narrowed its definition of CIB so that most once-offending coordinated activities now remain on-platform, with the focus shifting to 'adversarial actors'.",
+    "Platform architecture itself invites coordination because success is measured by engagement metrics that reward boosting strategies."
   ],
   "methods": [
-    "Empirical detection of coordinated link-sharing behaviour on Facebook using the CooRnet R package via the CrowdTangle API.",
-    "Data collection running from October 2023 to August 2024 (analysis dataset frozen July 1, 2024), seeded from the Global Map of Coordinated Accounts 2023 and problematic URLs rated by Facebook third-party fact-checkers.",
-    "An iterative workflow collecting up to 100 overperforming posts every six hours from monitored accounts (initially 304 Pages and 2,095 Groups), extracting URLs and identifying co-sharers.",
-    "Coordination operationalized as co-sharing the same URL within a 60-second window more frequently than 99% of accounts, yielding 743 nodes (59 Pages, 684 Groups), 16,670 edges, and 6,200 unique URLs.",
-    "Community detection via the Louvain algorithm producing 19 coordinated communities.",
-    "Chaffee's (1991) concept explication framework applied to build a typology by qualitatively characterizing actors and content and quantitatively assessing degree of centralized coordination.",
-    "Discursive/policy analysis tracing the evolution of Facebook/Meta's definitions of CIB from the 2017 'Information Operations' white paper through 2022-2024 policy statements."
+    "The authors use CooRnet software to detect coordinated link-sharing behaviour, defined by co-sharing timing and frequency parameters on Facebook.",
+    "They started from an initial list of Facebook accounts sharing problematic content (304 pages and 2095 groups), largely drawn from the Global Map of Coordinated Accounts 2023 and fact-checker-rated URLs.",
+    "An iterative data-collection workflow ran from October 2023 until CrowdTangle shut down in August 2024, collecting overperforming posts and expanding the monitored account set.",
+    "They focused on the most highly coordinated accounts (co-sharing more frequently than 99% of accounts, at least 23 URLs posted within 60 seconds), yielding 743 nodes and partitioned into communities via the Louvain algorithm.",
+    "Typology-building followed Chaffee's framework of concept explication, combining qualitative thick descriptions of actors with quantitative measures of coordination degree."
   ],
   "findings": [
-    "19 highly coordinated communities were identified, sorted into six actor-based types: influence operations, media groups sharing news, political activists sharing memes, gambling ad networks, cyber-scam ad networks, and hijacked large public groups spreading ads.",
-    "A Czech influence operation and mainstream/tabloid media outlets (e.g., FOCUS, TAG24) exhibited nearly identical full-scale, evenly distributed coordination signatures.",
-    "Political meme-sharing communities showed varying signatures: Brazilian, Ukrainian, and Slovakian networks had a core-driven pattern, while the pro-AMLO Mexican community showed broadly distributed, more organic 'participatory propaganda'.",
-    "Online gambling communities were among the largest, with one core-driven and one broadly distributed pattern.",
-    "AfD-related networks in Germany included fan groups sharing administrators across pages, sometimes linked to right-wing groups administered by AfD politicians.",
-    "The U.S. Daily Wire case illustrates identified-but-undisclosed coordination, where Pages amplify a single source without disclosing affiliation.",
-    "Meta's terminology evolved from 'fake news' (2016) to 'false news' and 'false amplifiers' (2017) to 'coordinated inauthentic behaviour' (2018) to a narrower focus on 'adversarial threat actors' (2022 onward)."
+    "Nineteen coordinated communities were identified, spanning influence operations, media groups, advertising/gambling and scam networks, hijacked public groups, and political meme-sharers.",
+    "Six (later summarized as five) actor types were characterized, including media groups, advertising networks, hijacked large public groups, political critics/supporters sharing memes, and an influence operation.",
+    "The pro-Amlo Mexican community showed broad, bottom-up distribution suggestive of 'participatory propaganda' rather than centralized control.",
+    "The U.S. Daily Wire Media Group ran Pages with grassroots-seeming names that all amplified its source content without disclosing the link.",
+    "Facebook's definition of CIB evolved from 'false news'/'false amplifiers' and spam networks toward content-agnostic 'coordinated inauthentic behaviour' and finally to 'adversarial threat actors'."
   ],
   "contributions": [
-    "Provides the first empirically-grounded typology of highly coordinated link-sharing behaviours on Facebook that extends beyond disinformation and influence operations.",
-    "Introduces the concept of 'manufactured attention' as a broader analytic frame encompassing both authentic and inauthentic coordination.",
-    "Demonstrates methodologically that content-agnostic coordination detection tools require complementary actor and content analysis to assess inauthenticity.",
-    "Offers a critical policy analysis of how Meta's narrowing definition of CIB shapes what remains permissible on-platform.",
-    "Introduces an authenticity continuum based on actor identification and disclosure of affiliations to master sources or campaigns.",
-    "Documents a data-collection workflow combining CooRnet with iterative monitoring, and notes methodological continuity via the CooRTweet package following CrowdTangle's discontinuation."
+    "Extends CIB study beyond influence operations to a broader spectrum of coordinated attention manufacture.",
+    "Offers the first empirically-based typology of coordinated behaviour types beyond disinformation on Facebook.",
+    "Demonstrates that newsrooms and fake newsrooms can share identical coordination signatures, complicating detection by behaviour alone.",
+    "Provides a critical genealogy of Meta's shifting CIB definitions and shows how the narrowing definition leaves coordinating activities on-platform.",
+    "Introduces 'authentic enough' as a framing for actors deemed non-adversarial who remain on-platform despite high-degree coordination."
   ],
-  "framing": "The paper situates itself within platform studies, computational social science research on CIB and astroturfing, and trust-and-safety/content-moderation scholarship, engaging with Goldhaber's attention economy, Bennett and Segerberg's logic of connective action, and Durkheimian views of ritualistic collective coordination. It positions itself as a critical intervention in debates about how platforms (particularly Meta) define and operationalize inauthenticity, drawing on Graham's notion of CIB as a 'strategically ambiguous concept' and Lindquist's idea of being 'authentic enough'.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The typology is bound to one particular time frame and a single platform (Facebook).",
+    "It includes only networks exhibiting a very high degree of coordination, chosen to minimize false positives while potentially missing less explicit coordination.",
+    "It is a preliminary, first empirically-based effort at sorting coordinated behaviour types.",
+    "The data derives from a platform where content moderation is particularly active, making the typology potentially time-bound.",
+    "Reproducibility is affected by the discontinuation of CrowdTangle and CooRnet in August 2024."
+  ],
+  "framing": "The paper situates itself within computational social science and platform/trust-and-safety research on coordinated inauthentic behaviour, misinformation, and astroturfing, drawing on the attention economy concept of 'manufactured attention.' It positions itself critically against narrow, platform-defined notions of CIB by foregrounding the ambiguity between authentic and inauthentic coordination and interrogating Meta's evolving policy definitions.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

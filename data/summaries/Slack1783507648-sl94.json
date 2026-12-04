@@ -1,41 +1,150 @@
 {
-  "abstract": "The Rise of the Network Society is the first volume of Manuel Castells' trilogy The Information Age: Economy, Society, and Culture, presented here in its second edition with a substantial new preface written for the 2010 reissue. Drawing on multi-continental research, Castells develops a systematic theory of a new social structure — the network society — arising from the interaction of the information technology revolution, capitalist restructuring, and social movements from the late twentieth century onward. The new preface revisits the book's core hypotheses in light of the 2008 global financial crisis, the transformation of work and communication, the diffusion of the Internet and mobile telephony, and the accelerating global urbanization into polycentric metropolitan regions.",
+  "abstract": "The paper presents one of the first large-scale computational analyses of the anti-gender movement's social media communication, focusing on the Italian Facebook ecosystem over roughly a decade. Analyzing over 20,000 posts mentioning gender-theory keywords (plus a larger derived dataset of shared URLs), it combines network analysis, frequency analysis, time series/VAR modeling, and detection of coordinated behavior to map the actors, dynamics, activism practices, and misinformation in the debate. It finds a polarized ecosystem dominated by right-wing and religious actors, a social media debate largely dependent on offline events and news coverage, and evidence of coordinated sharing and pedophilia-related misinformation.",
   "key_claims": [
-    "A new social structure, the network society, has emerged globally, organized around digital networks that operate across all key domains of social organization.",
-    "Informationalism, understood as a distinct mode of development based on knowledge and information processing, has combined with restructured capitalism to produce a new economy characterized by productivity growth, globalization, and networking.",
-    "The global economy operates as a 'global automaton' of interdependent financial markets that has escaped effective regulation by nation-states, as demonstrated by the 2008 financial crisis.",
-    "Work has been restructured into a polarized structure of 'self-programmable labor' and 'generic labor,' generating rising inequality alongside overall skill upgrading.",
-    "Communication has been transformed by the rise of 'mass self-communication' via the Internet, wireless devices, and Web 2.0 platforms, producing a culture of 'real virtuality.'",
-    "Space and time in the network society are reorganized around a 'space of flows' and 'timeless time,' with polycentric metropolitan regions replacing traditional city forms as the dominant spatial pattern.",
-    "Nation-states have been both agents and victims of globalization, losing regulatory capacity over global flows of capital, information, and communication."
+    "The social media ecosystem around the gender theory debate is structured into two opposed factions, LGBTQI+ supporters and anti-gender actors.",
+    "Right-wing populist parties and politicians are central to the anti-gender discourse on social media, while left-wing parties are largely absent.",
+    "Religious-based accounts, led by Radio Maria, were the most engaging voice in the debate, surpassing political accounts in engagement.",
+    "The social media debate tends to follow the news media agenda rather than lead it.",
+    "Social media is used both for traditional activism (petition sharing) and for more sophisticated digital activism such as coordinated link sharing.",
+    "Misinformation linking gender theory to pedophilia circulates on social media to discredit LGBTQI+ people and spread moral panic."
   ],
   "methods": [
-    "Comparative, multi-regional empirical research drawing on studies in the USA, Asia, Latin America, and Europe.",
-    "Synthesis of secondary data on productivity, trade, foreign direct investment, employment, occupational structure, and demographics (G-7 countries, 1920–2005).",
-    "Case studies of technological milieus (e.g., Silicon Valley), East Asian business networks (Japan, Korea, China), and firms such as Cisco.",
-    "Analysis of statistical indicators on Internet and mobile-phone diffusion, media consumption, migration, and urbanization.",
-    "Theoretical construction of new conceptual categories (network society, space of flows, timeless time, real virtuality, network enterprise, mass self-communication) to interpret assembled evidence.",
-    "Grounded, non-predictive social-scientific interpretation, explicitly disavowing futurology."
+    "Collected 20,643 Facebook posts mentioning anti-gender keywords through CrowdTangle, then built a larger dataset of 95,543 posts sharing the same URLs using the CooRnet R package.",
+    "Built a network of accounts linked by shared URLs and applied the Louvain community detection algorithm to identify factions.",
+    "Used frequency analysis to compare posts and engagement across account categories, and time series analysis for temporal questions.",
+    "Fitted a Vector Autoregressive (VAR) model with Granger causality tests using news media data from Media Cloud to assess whether news coverage leads or follows social media posts.",
+    "Analyzed activism by counting petition-related posts and studying coordinated link sharing behavior (CLSB) with the CooRnet package, plus detection of identical 'copypasta' messages.",
+    "Investigated misinformation by searching posts for references to pedophilia."
   ],
   "findings": [
-    "Digital networking technologies allowed networked forms of organization to overcome traditional size and complexity limits, enabling globalization on a new scale.",
-    "US cumulative productivity grew nearly 30% between 1998 and 2008, while real wages stagnated and financial-sector profits rose from 10% to 40% of all profits, fueling the credit and housing bubble.",
-    "Household debt as a share of disposable income in the US grew from 3% (1998) to 130% (2008), and prime mortgage delinquencies rose from 2.5% to 118% of loans.",
-    "Global Internet users grew from under 40 million in 1995 to about 1.5 billion in 2009, while wireless subscriptions grew from ~16 million in 1991 to over 3.4 billion by mid-2008.",
-    "The digital divide (OECD vs. developing countries) narrowed from 80.6:1 in 1997 to 5.8:1 in 2007; China surpassed the US in absolute Internet users by 2008.",
-    "Immigration involves roughly 250 million people worldwide but is concentrated in metropolitan cores, exaggerating its perceived pervasiveness.",
-    "Over half of the world's population is now urban, with polycentric metropolitan regions (e.g., the Pearl River Delta region of ~60 million people; Southern California) emerging as the dominant spatial form.",
-    "Labor markets have polarized between highly educated 'self-programmable' workers and 'generic' executants, with growing use of part-time, temporary, and self-employed arrangements.",
-    "Traditional mass media are converging with Internet-based horizontal communication networks, giving rise to user-generated platforms (YouTube, MySpace, Facebook, Wikipedia, Second Life, MMOGs like World of Warcraft)."
+    "Network analysis revealed two large communities: LGBTQI+-aligned accounts and anti-gender accounts, confirming a dichotomized ecosystem.",
+    "Almost all political-party posts came from right-wing parties, with Lega accounting for 37.8% of party posts, Fratelli d'Italia 19%, and Popolo della Famiglia 16.4%.",
+    "Religious accounts published 2,303 posts (11.2%); combined with anti-gender organizations they produced 17% of all posts and reached the highest engagement.",
+    "Attention peaked around the 2015 Family Day and the start of the 2015 school year, with later peaks for Pope Francis's remarks (2016), the World Congress of Families and the Bibbiano scandal (2019), but no peaks comparable to 2015.",
+    "The Granger causality test showed news coverage strongly forecasts Facebook discussion (F=7.00, p<0.001), while the reverse relation is much weaker (F=2.5, p<0.05).",
+    "474 posts (2.30%) referenced petitions, many created on the ultraconservative CitizenGO platform targeting the Buona Scuola law.",
+    "Coordinated link sharing networks spread anti-gender content, including networks already flagged as broadcasters of black-listed problematic news sources, and a few of religious nature.",
+    "The pedophilia-gender theory association appeared in 416 posts, a prevalence of 2.02%."
   ],
   "contributions": [
-    "Provides a foundational theoretical vocabulary — network society, space of flows, timeless time, informationalism, network enterprise, real virtuality, mass self-communication — that has become widely used in sociology, geography, and communication studies.",
-    "Offers an integrated, empirically grounded account of how technology, economy, culture, and space have been co-transformed in the late twentieth and early twenty-first centuries.",
-    "Introduces a distinction between modes of production (capitalism/statism) and modes of development (industrialism/informationalism), refining classical macro-sociological categories.",
-    "Reframes globalization as a networked, selective process that includes some territories and populations while excluding others.",
-    "The 2010 preface offers a retrospective assessment linking the trilogy's original analyses to the 2008 financial crisis, the mobile Internet era, and contemporary urbanization patterns.",
-    "Advances a network-based theory of urbanism grounded in comparative research on global cities and polycentric metropolitan regions."
+    "Provides one of the first extensive computational communication science analyses of the anti-gender movement's social media communication.",
+    "Fills a gap in Italian-focused research that had relied mostly on anecdotal observations and website case studies.",
+    "Integrates multiple analytical dimensions—network structure, actor engagement, temporal dynamics, activism practices, and misinformation—into a single multidimensional study.",
+    "Documents and distinguishes religious coordinated networks as an underexplored phenomenon within anti-gender online activism."
   ],
-  "framing": "The book positions itself as a major sociological synthesis charting the transition from industrial to informational society, in dialogue with theorists such as Giddens, and with urban and economic geographers including Saskia Sassen, Peter Hall, Peter Taylor, Michael Dear, Anna Lee Saxenian, and Doreen Massey. It combines Weberian and post-Marxian macro-sociology with the sociology of technology and communication, seeking to provide new intellectual categories adequate to a historical transformation that older industrial-era frameworks cannot grasp.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The analysis covers only public pages, groups and profiles, excluding closed and private groups for privacy reasons.",
+      "page": 26,
+      "quote": "the analyzed content is from public pages, groups and profiles, while closed and pri-vate groups are necessarily omitted for privacy reasons"
+    },
+    {
+      "text": "Very small pages and groups were not captured due to limitations of the data collection tool.",
+      "page": 26,
+      "quote": "Very small groups and pages stayed under the radar as well, due to the limitations of the tool used for collecting the data."
+    },
+    {
+      "text": "The research is constrained by the broad, largely unexplored field, requiring further investigation to be fully understood.",
+      "page": 26,
+      "quote": "The research was also necessarily limited by the broad and largely unexplored field, which requires further investigations"
+    }
+  ],
+  "framing": "The paper situates itself within the study of post-secular culture wars and the resurgence of religion in the public sphere, drawing on anti-gender movement scholarship and theories of connective action and digital activism. It positions computational communication science methods as a means to move beyond anecdotal observations about social media's role in religious-conservative mobilization.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 23,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 10,
+    "relocated": 10,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

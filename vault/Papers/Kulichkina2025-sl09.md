@@ -9,7 +9,7 @@ kind: team
 submitted_by: "Nicola Righetti"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1783507489409529
 topics: [coordinated-inauthentic-behavior, political-polarization-partisanship]
-citation_count: 6
+citation_count: 8
 open_access: false
 source_url: https://doi.org/10.1177/14614448241254126
 podcast_url: 
@@ -25,31 +25,35 @@ discovery_date: 2026-07-08T13:08:04.166497Z
 
 ## Summary
 
-This paper investigates the co-evolution of pro-Navalny protest mobilization and pro-government counter-mobilization on Russian Twitter during the 2021 protests. Combining time-series methods (VAR, Granger causality, Impulse Response Functions) with co-retweet network analysis, the authors trace how each camp's activity reacted to offline events and characterize their coordination along three dimensions: synchronization, centralization, and modularity. They argue that Bennett and Segerberg's connective action framework can be productively extended to a notion of "connective counteraction" — coordinated pro-regime activity in authoritarian contexts that mimics grassroots mobilization but relies on organizational brokerage. Pro-Navalny activity was more voluminous and centralized around key figures like @teamnavalny, while the smaller pro-government network was more modular and preemptive, consistent with team-based astroturfing.
+This paper studies the 2021 pro-Navalny protests in Russia as they played out on Twitter, treating the platform as a site of both protest mobilization and government suppression. Using Bennett and Segerberg's connective action framework — extended here to encompass "connective counteraction" by regime supporters — the authors combine time series analysis (VAR, Granger causality, impulse response functions) with co-retweeting network analysis to characterize the two camps' dynamics and coordination. They find pro-Navalny accounts dramatically outpaced pro-government accounts in volume and coordinated within more synchronized, centralized (star-shaped) networks around opposition leaders, while pro-government accounts used preemptive tactics and coordinated in more clustered, modular networks suggestive of multiple teams. Both camps' activity fell sharply after the February protests, likely a consequence of external repression including Twitter throttling and mass arrests (PDF p. 1).
 
 ## Key Contributions
 
-- Theoretical extension of the connective action framework to "connective counteraction" by pro-regime actors under authoritarianism.
-- A three-dimensional operationalization of network coordination — synchronization, centralization, and modularity — mapping onto different modes of connective/collective action.
-- An integrated methodological pipeline combining VAR/Granger/IRF time-series analysis with co-retweet network analysis across multiple time and frequency thresholds.
-- An open-source R tool for coordination detection, later released as the CooRTweet package.
-- Empirical documentation of protest-repression dynamics during the 2021 Russian pro-Navalny protests.
+- Extends Bennett and Segerberg's connective action framework to simultaneously analyze protest *and* counteractive (repressive) networks in an authoritarian setting (PDF p. 2).
+- Proposes three distinct analytical dimensions of coordinated networks — synchronization, centralization, and modularity — as indicators of mobilization strategy and organizational logic (PDF p. 4).
+- Combines time series methods (VAR, Granger causality, IRF) with co-retweeting network analysis within a single framework to study protest-repression dynamics (PDF p. 2).
+- Develops an R application for detecting coordinated networks from digital traces — later released as the CooRTweet package — usable for platform auditing and disinformation research beyond authoritarian contexts (PDF p. 18).
 
 ## Methods
 
-Case study of the 2021 Russian pro-Navalny protests on Russian-language Twitter. Data (729,246 pro-Navalny and 41,642 pro-government tweets, Jan–Dec 2021) were collected via the Twitter Academic API using hashtags identified through daily monitoring of Russian trending topics, with manual validation. Changepoint analysis segmented the timeline into nine protest phases. The authors fit VAR models (16 lags ≈ 4 hours) with wild-bootstrap Granger causality tests and Impulse Response Functions to capture directional influence between camps. Co-retweet networks were built across 15 time intervals (1s–1h) and co-retweet thresholds (1–10), measuring synchronization (share coordinated), centralization (degree-based), and modularity (Louvain).
+The authors collected Russian-language tweets with protest-related hashtags via the Twitter API v2 for Academic Research, published 1 January–18 December 2021, identifying relevant hashtags by daily monitoring of Russian trending topics from Navalny's arrest onward (PDF p. 6). Hashtags were classified as pro-Navalny or pro-government by framing, yielding 729,246 pro-Navalny and 41,642 pro-government tweets (PDF p. 7). For RQ1, changepoint analysis segmented the series into nine phases, after which VAR models and wild-bootstrapped Granger causality tests (with stationarity enforced via differencing) were fit, and IRF analysis gauged the direction and strength of causal relationships (PDF p. 7). For RQ2, an R application identified coordinated accounts through co-retweeting across 15 time intervals (1 second to 1 hour) and up to ten co-retweets, measuring synchronization, degree-based centralization, and Louvain modularity (PDF p. 8).
 
 ## Findings
 
-- Pro-Navalny accounts tweeted ~17.5× more than pro-government accounts overall.
-- Pro-government accounts intensified activity preemptively before protest days, often during lulls in opposition activity.
-- Tweeting declined in both camps after the February protests and around April 21, coinciding with mass arrests and Twitter throttling.
-- Granger causality was event-dependent: pro-Navalny → pro-government on Jan 23 and April 21; pro-government → pro-Navalny during the Feb 14 courtyard protests.
-- IRF: a 1% rise in pro-Navalny tweets on Jan 23 raised pro-government tweets ~0.88% after one hour; April 21 effects were more sustained (10–20% at multiple lags).
-- Pro-Navalny co-retweet networks were highly synchronized and centralized (star-shaped around @teamnavalny); pro-government networks were more modular, consistent with team-based astroturfing.
-- ~50% of users in both camps co-retweeted within 3 minutes at least once; ~25% did so twice or more within 30 minutes.
-- Two-year compliance check: 81.3% of pro-Navalny and 77.4% of pro-government tweets remained accessible, with pro-government losses driven mostly by account suspensions (14.5%).
+- Pro-Navalny accounts were 17.5 times more active in tweet volume than pro-government accounts across the movement (PDF p. 8).
+- The pro-government camp sustained high *preemptive* tweeting before protest days — including the 14 February courtyard protests — during lulls in pro-Navalny activity, with top posts encouraging or threatening via messages to riot police (PDF p. 9).
+- Granger tests showed pro-Navalny tweets preceded pro-government tweets during the 21 April protests (and likely 23 January), while pro-government tweets preceded pro-Navalny counteraction during 14 February (PDF p. 10).
+- IRF analysis found a 1% rise in pro-Navalny tweets produced a 0.88% rise in pro-government tweets after one hour during the 23 January protests (PDF p. 11).
+- Pro-Navalny networks were more synchronized, faster, and more centralized (star-shaped around figures like @teamnavalny), whereas pro-government networks were less centralized but more modular (PDF p. 12).
+- Pro-government coordinated networks organized into more distinct communities, consistent with multiple teams co-retweeting, with signs of deliberately delayed co-retweeting (PDF p. 12).
+- Activity in both camps declined after the February protests and stayed low before 21 April despite its nationwide scale, plausibly due to arrests and Twitter throttling from March to May (PDF pp. 9–10).
+
+## Limitations
+
+- Sampled data omit deleted tweets; roughly 18.7% of pro-Navalny and 22.56% of pro-government tweets were unavailable two years later due to deletions, suspensions, protected accounts, and self-censorship (PDF p. 17).
+- Minor hashtag overlap (under 1%) existed between the two datasets, and some potentially irrelevant or contradictory tweets were retained (PDF p. 17).
+- Twitter does not reflect the general population, so findings cannot be generalized beyond the platform (PDF p. 17).
 
 ## Connections
 
-This paper is closely tied to the CooRTweet toolchain and the broader coordinated-behavior research program it feeds into — see [[Kulichkina2026-zk]] and the CooRTweet/coordination detection line of work developed in [[Righetti2025-slf9]], [[Righetti2025-sl2a]], and the Giglietto series on coordinated link/behavior sharing ([[Giglietto2023-fa71a001]], [[Giglietto2024-cbeb3f70]], [[Giglietto2022-0e951ac5]], [[Giglietto2020-9d8acdd7]], [[Giglietto2019-882f1900]]). It also connects to work on state-linked information operations and protest/repression dynamics online, notably [[Kuznetsova2025-nu]] on the Russian context and [[Starbird2025-jj]] on coordinated activism, and to conceptual/methodological reflections on what "coordination" means empirically ([[Graham2025-gp]], [[Tornberg2025-ir]]).
+This paper sits at the intersection of coordinated-behavior detection and polarized protest/countermovement dynamics; it is methodologically continuous with other co-retweeting and coordinated-network detection work such as [[Giglietto2020-9d8acdd7]], [[Giglietto2019-882f1900]], [[Keller2019-nk]], and [[Nizzoli2020-cf]], whose astroturfing-team findings it echoes. Its focus on Russian digital repression and opposition mobilization connects to [[Kulichkina2026-zk]] and [[Kuznetsova2025-nu]], while its application of coordination concepts to opposing political camps relates to polarization research such as [[Osmundsen2021-et]] and [[Iyengar2019-jj]].

@@ -9,7 +9,7 @@ kind: team
 submitted_by: "GiadaM. / Uniurb"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1783516940679799?thread_ts=1783516940.679799&cid=C0BDU82EBHQ
 topics: []
-citation_count: 1770
+citation_count: 1902
 open_access: false
 source_url: https://doi.org/10.1002/9781444319514
 podcast_url: 
@@ -19,34 +19,43 @@ discovery_date: 2026-07-08T14:17:16.679753Z
 
 # The Rise of the Network Society
 
-> Castells, M. (2009). The Rise of the Network Society. https://doi.org/10.1002/9781444319514
+> Castells, M. (2009). The Rise of the Network Society. *Wiley eBooks*. https://doi.org/10.1002/9781444319514
 >
 > [View paper](https://doi.org/10.1002/9781444319514)
 
 ## Summary
 
-The first volume of Manuel Castells' *Information Age* trilogy advances a systematic theory of the **network society** — a qualitatively new social structure that crystallized at the close of the twentieth century around digital information and communication technologies. Castells argues that these technologies overcome traditional limits on the size and complexity of networks, allowing networked forms of organization to expand and reconfigure endlessly across economy, work, culture, space, and time. The result is a globally interconnected but selectively inclusive world in which some people and places are wired into value-generating flows while others are switched off. The 2010 second edition adds a substantial new preface revisiting the original hypotheses in light of the 2008 financial crisis, the communication revolution, and accelerating global urbanization.
+This is the first volume of Manuel Castells' *Information Age* trilogy, a systematic sociological theory of the information society grounded in empirical research across the USA, Asia, Latin America and Europe. Castells argues that toward the end of the twentieth century, technological, economic, social and cultural transformations converged to produce a new social structure—the network society—organized around digital networks in every key dimension of social life (PDF p. 17). Crucially, he distinguishes *capitalism* (a mode of production) from *informationalism* (a mode of development), and insists that technology neither determines society nor is determined by it: rather, technology embodies society and the two interact dialectically (PDF p. 63). This second edition is prefaced by a substantial 2010 essay in which Castells revisits his hypotheses in light of the 2008 financial crisis, the explosion of Internet and wireless communication, continued urbanization, and shifts in work, space and time.
 
 ## Key Contributions
 
-- Supplies a comprehensive conceptual vocabulary for the information age: *network society*, *space of flows*, *timeless time*, *real virtuality*, *network enterprise*, *self-programmable vs. generic labor*, and *mass self-communication*.
-- Integrates economy, technology, work, culture, and spatio-temporal transformation into a single coherent account of structural social change.
-- Introduces the **metropolitan region** as the distinctive urban form of the network society, embedded in a networked theory of urbanism.
-- Establishes a landmark, heavily cited reference for the social-scientific study of globalization and information technology.
+- Provides a systematic theoretical framework—the network society—treating the information age as a *new social structure* rather than merely a society with more information.
+- Introduces and develops influential concepts: the **space of flows** and the **space of places**, **timeless time** and **glacial time**, the **culture of real virtuality**, **mass self-communication**, and the **network enterprise**.
+- Draws the analytical distinction between *modes of production* (capitalism, statism) and *modes of development* (industrialism, informationalism), and between "information society" and "informational society" (PDF p. 72).
+- Offers a decade-later reappraisal in the 2010 preface, connecting the original framework to the global financial crisis, the communication revolution, metropolitan regions, and the transformation of time.
 
 ## Methods
 
-Castells describes his approach as grounded, comparative empirical social science rather than futurology — identifying observable trends and interpreting them theoretically. The analysis spans multiple regions (the USA, East and Pacific Asia, Latin America, Europe) and draws on extensive statistics: G-7 employment and occupational structure (1920–2005), macroeconomic and financial data (productivity, trade, FDI, capital flows, stock valuations), and case studies of organizational forms (Toyotism, the Cisco model, East Asian business networks) and communication technologies (Minitel, the Internet, wireless, YouTube). The theory of space synthesizes urban research from Sassen, Hall, the Loughborough group, and others.
+Castells works by identifying and interpreting empirically observable social, economic and technological trends through standard social science procedures, explicitly disavowing prediction or futurology—he states he "identified a number of trends that were already present and observable" and tried "to make sense of their meaning by using standard social science procedures" (PDF p. 18). The analysis rests on comparative empirical research mapping social and organizational arrangements on a global scale (PDF p. 19). It is supplemented by historical and comparative case analysis of technology and the state (Ming/Qing China, Meiji and postwar Japan, the Soviet Union) and by extensive statistical data on productivity, trade, finance, employment and Internet diffusion, including a chapter tracing the evolution of employment and occupational structure in the G-7, 1920–2005 (PDF p. 9).
 
 ## Findings
 
-- Technological change restructured rather than reduced employment, producing a dual labor market of *self-programmable* "talent" and *generic* labor, driving rising inequality.
-- US productivity grew nearly 30% cumulatively (1998–2008) while real wages rose only ~2%; financial services' share of profits climbed from 10% in the 1980s to 40% by 2007.
-- US household debt as a share of disposable income rose from ~3% (1998) to ~130% (2008), feeding the mortgage and financial crisis — read as an outgrowth of the networked "global automaton" beyond regulatory control.
-- Internet users grew from under 40 million (1995) to ~1.5 billion (2009); wireless subscriptions passed 3.4 billion (~52% of world population) by 2008; the OECD-vs-developing access ratio fell from 80.6:1 (1997) to 5.8:1 (2007).
-- Contrary to "end of cities" predictions, the world crossed the 50% urban threshold, entering the largest urbanization wave in history, organized into polycentric metropolitan regions (e.g., the ~60-million Pearl River Delta).
-- Global networks are multilayered with divergent geographies; overlapping "mega-nodes" (London, New York) dominate, yet face-to-face milieus remain essential for high-level decision-making.
+- The 2008 global financial crisis resulted from six combined factors: the technological transformation of finance, deregulation, securitization, global capital imbalances, "information turbulences," and the lack of proper supervision (PDF p. 19).
+- US cumulative productivity grew almost 30 percent between 1998 and 2008, yet real wages rose only about 2 percent, with college-educated workers' weekly earnings *falling* 6 percent between 2003 and 2008 (PDF p. 20).
+- The global financial market became a "global automaton," imposing its logic beyond the control of any investor, government or regulator (PDF p. 21).
+- Technological change did not destroy employment in aggregate; the occupational profile was upgraded while labor polarized into "self-programmable" and "generic" labor (PDF p. 23).
+- Internet users grew from under 40 million in 1995 to about 1.5 billion in 2009, and wireless subscriptions surpassed 3.4 billion by July 2008 (PDF p. 25).
+- Rather than the predicted end of cities, the world is undergoing the largest wave of urbanization in history—urban population crossing 50 percent—with the **metropolitan region** emerging as a new spatial form (PDF p. 32).
+- Global networks are multilayered and typically do not share the same nodes; where they overlap they create mega-nodes such as London and New York (PDF p. 38).
+- The state has historically been a leading force for technological innovation, but statist dependence without external incentive can lead to stagnation, as with Ming/Qing China and the Soviet Union (PDF p. 68).
+
+## Limitations
+
+- Castells states the trilogy "does not present a formal, systematic theory of society"; it proposes new concepts and a new theoretical perspective (PDF p. 19).
+- He concedes the concept of the space of flows "has been widely discussed although not always understood, probably due to the obscurity of my formulation" (PDF p. 31).
+- He acknowledges that "all books are of their time, and must eventually be superseded by the development and rectification of the ideas they contain" (PDF p. 45).
+- He notes that the analysis of time can appear "however abstract it appears to be" (PDF p. 43).
 
 ## Connections
 
-No other papers have been supplied under shared topics, so there are no sibling notes to link here. Intellectually, this work sits at the intersection of macro-sociology, political economy, and urban studies, engaging debates on post-industrialism, informationalism, and globalization — a natural anchor for future notes on digital economies, spatial theory, and network organization.
+No other papers were supplied under this topic, so there are no sibling notes to link. Intellectually, the book situates itself within the post-industrialism and informationalism traditions of Alain Touraine and Daniel Bell while departing from technological determinism, and it draws on economic historians such as Braudel, Needham and Mokyr; these connections remain plain text here for lack of corresponding keys.

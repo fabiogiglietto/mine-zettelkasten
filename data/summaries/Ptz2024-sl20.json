@@ -1,29 +1,108 @@
 {
-  "abstract": "This article argues that the impressive dialog performance of LLM-based chatbots like ChatGPT does not stem from an ability to understand text, but from their ability to generate contextually appropriate responses while parasitically drawing on the intelligence and repair work of human users. Drawing on Luhmann's systems theory and conversation analysis, the authors analyze empirical dialogs with ChatGPT (GPT-3.5) to show that the chatbot manages conversational trouble without grasping what the trouble is about. They conclude that improving human-chatbot interaction requires not better machine cognition but a new communicative competence on the part of users.",
+  "abstract": "The paper argues that the impressive dialog performance of LLM-based chatbots like ChatGPT does not rest on an ability to understand text, but on their ability to participate in communication by generating contextually appropriate responses from human input. Drawing on Luhmann's systems theory and conversation analysis, the authors reframe the question from machine intelligence to communicative competence. Through empirical examples of conversational 'repair' with ChatGPT (GPT-3.5), they show that the chatbot manages trouble without understanding, relying instead on feedback from human users. They conclude that interaction strategies should develop a new communicative competence in users rather than improve machines' computational skills.",
   "key_claims": [
-    "The abilities to 'generate' and to 'understand' text should be conceptually separated; LLMs demonstrate the former without possessing the latter.",
-    "LLM-based chatbots can be competent communication partners without understanding, because their performance is parasitic on the intelligence of their human interlocutors and the human-produced training data.",
-    "Chatbots do not identify or initiate repair of conversational trouble on their own; when they appear to handle repair successfully, this is accidental and driven by the surface wording of user input.",
-    "The correct path forward is not to make machines understand, but to cultivate a new communicative competence in users that enables critical, productive interaction with these systems."
+    "The abilities to generate and to understand text should be separated; chatbots' performance depends on participating in communication, not on understanding.",
+    "Participation in communication does not require sharing thoughts or understanding, so machines that do not think can still be communicative partners.",
+    "What appears as intelligence in LLMs is a reflection of the intelligence of the humans who produced the training data and of current users.",
+    "Chatbots can respond to repair without understanding the user, and their communicative competence requires direction by a human user.",
+    "Chatbots are cognitively 'amnesic': they have no long-term memory and each turn is a fresh processing of the accumulated text.",
+    "The way forward is social, not computational: cultivating a new communicative competence in users rather than teaching machines to understand."
   ],
   "methods": [
-    "Theoretical argument grounded in Luhmann's systems-theoretic concept of communication, ethnomethodology (Garfinkel), and conversation analysis (Schegloff on repair).",
-    "Qualitative analysis of empirical dialog excerpts with ChatGPT (GPT-3.5), including experimental manipulations that edit user turns to test variations in the chatbot's responses.",
-    "Case-based illustration using three excerpts: (1) ambiguous reference with similar-sounding names, (2) third position repair around a violin/bottle scenario with multiple edited variants, (3) a 'hallucination' example concerning the primality of 9791."
+    "The authors ground their argument theoretically in Luhmann's systems-theoretic concept of communication and in ethnomethodology and conversation analysis of repair.",
+    "They analyze empirical dialogs conducted with ChatGPT (GPT-3.5) designed to elicit or initiate conversational repair.",
+    "They used ChatGPT's edit function to vary the user's repair-initiating turn and compare the differing bot responses."
   ],
   "findings": [
-    "In the reference-ambiguity example, ChatGPT selects one interpretation based on internal likelihood without initiating repair, ignoring alternative readings.",
-    "In the violin/bottle third position repair example, the chatbot's responses are highly sensitive to the exact wording of the user's repair; some versions produce coherent responses while others (e.g., Version 5) fail to correctly reconstruct the scenario, indicating that apparent success is accidental.",
-    "Chatbot responses often reuse wording from the user's repair turn rather than reevaluating prior associations in the dialog history.",
-    "In the primality hallucination example, the chatbot flips between correct and incorrect answers depending on the pragmatic direction implied by the user's questioning, suggesting no stable 'conviction' or knowledge state.",
-    "Users are better able to catch plausibly-sounding nonsense when they already suspect the system might produce it, highlighting the need for close human monitoring."
+    "When presented with ambiguous similar-sounding names, the chatbot generates text fitting one interpretation without using repair to resolve the ambiguity.",
+    "In a third-position repair scenario, the chatbot's success is accidental and highly sensitive to exact wording, indicating it cannot grasp what misunderstanding is being repaired.",
+    "The chatbot reuses the user's wording in its repair responses rather than reconsidering earlier interpretations.",
+    "In a 'hallucination' example about primality, the bot flips its answer following the direction implied by the user's intervention rather than reaching a stable conclusion.",
+    "The system does not preserve or reevaluate alternative interpretations; prior text simply forms context for new generation."
   ],
   "contributions": [
-    "Reframes debates about LLM 'understanding' by shifting from machine intelligence to communicative competence and artificial communication.",
-    "Applies conversation-analytic concepts of repair (especially third position repair) as a diagnostic tool for probing what chatbots do and do not do in dialog.",
-    "Provides concrete empirical demonstrations of how ChatGPT manages trouble without understanding, using edited-turn experiments.",
-    "Argues for a social rather than computational solution to human-chatbot interaction problems: developing user-side communicative competence and critical attitudes."
+    "Reframes debate about LLMs from machine intelligence to communicative competence, drawing on Luhmann's theory of communication.",
+    "Applies conversation-analytic concepts of repair (third position repair, correction) to human-chatbot interaction as a diagnostic for understanding.",
+    "Provides empirical illustrations showing that chatbots manage conversational trouble parasitically on human users' intelligence and feedback.",
+    "Argues for a social rather than computational solution: developing a new communicative competence and critical attitude in users."
   ],
-  "framing": "The paper is situated at the intersection of sociological systems theory (Luhmann), ethnomethodology and conversation analysis, and critical AI/human-computer interaction studies. It positions itself against both hype about emergent machine intelligence and fears of superintelligence, engaging debates (e.g., Bender & Koller, Aguera-Arcas, Sejnowski) about whether LLMs 'understand' language by reframing the question in terms of communication rather than cognition.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The authors state they cannot provide a comprehensive analysis of different forms of repair due to space restrictions, using examples only illustratively.",
+    "Strictly speaking there is no genuine third position repair since every turn is a fresh start for the chatbot; dialogs only appear turn-structured.",
+    "Repair cannot be used to produce wrong answers for all topics, and how these systems represent and leverage knowledge remains an open research question."
+  ],
+  "framing": "The paper positions itself within sociological systems theory (Luhmann) and ethnomethodology/conversation analysis, reframing the computer-science and philosophy debate about whether LLMs 'understand' or reason about the world as instead a question of communicative competence and artificial communication.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 14,
+    "verified": 13,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

@@ -1,33 +1,122 @@
 {
-  "abstract": "This study investigates how major political events shape affective engagement patterns within a hyperpartisan pro-Bolsonaro network of Brazilian Facebook accounts between 2021 and 2023. Contrary to the assumption that hyperpartisan communities function as stable, impermeable echo chambers, the authors find that engagement patterns were highly unstable over time and shifted markedly around Lula's 2023 inauguration and the January 2023 coup attempt. Using a mixed-methods pipeline combining LLM-based actor classification, time series volatility detection, and multinomial regression, the study demonstrates that affective engagement is jointly shaped by which political actors are mentioned and when, rather than by fixed ideological positions alone.",
+  "abstract": "This paper conducts a three-year longitudinal study of affective engagement in a pro-Bolsonaro Facebook network of 53 groups and 4 pages, analyzing over 12 million posts from 2021 to 2023. Using LLM-based content classification, two custom behavioral indices, time series volatility detection, and multinomial regression, the authors test whether hyperpartisan communities behave as stable echo chambers. They find that engagement patterns were surprisingly unstable, with a major shift in 2023 around Lula's inauguration and the January coup attempt marked by declining emotional intensity, increased internal debate, and weakening opposition. The study argues that affective engagement is jointly shaped by which political actor is mentioned and the surrounding political context, rather than by fixed ideological positions.",
   "key_claims": [
-    "Hyperpartisan communities display unstable and dynamic affective engagement patterns over time, contradicting theories that treat polarization as consistent and echo chambers as static enclaves.",
-    "A major inflection point occurred in 2023 around Lula's inauguration and the January coup attempt, marked by declining emotional intensity, increased internal debate (more commenting), and weakening opposition responses.",
-    "Affective engagement is jointly structured by who is mentioned (actor category) and when (temporal context), not by actor identity or context alone.",
-    "Responses to in-group and out-group actors are context-dependent rather than fixed; Armed Forces references (symbolically in-group) showed the most extreme variability tied to discrete events.",
-    "Community boundaries can become contested territories through deliberate external intervention (e.g., brigading by pro-Lula users), representing a new form of political engagement beyond accidental cross-cutting exposure."
+    "Hyperpartisan pro-Bolsonaro communities displayed unstable rather than consistent engagement patterns over time, challenging echo-chamber theories that assume polarization is stable.",
+    "A major inflection occurred in 2023 around Lula's inauguration and the January coup attempt, with declining emotional intensity, more internal debate, and weaker opposition responses.",
+    "Affective engagement is jointly structured by which actor is mentioned and when, rather than by actor identity or temporal context alone.",
+    "Armed Forces references, symbolically aligned with Bolsonaro, produced the most extreme temporal variability tied to discrete events rather than predictable partisan responses.",
+    "These communities experienced active external intervention, including incursions of pro-Lula users, rather than merely internal evolution, turning boundaries into contested territories."
   ],
   "methods": [
-    "Collected 12,156,409 Facebook posts from 53 groups and 4 pages of a pro-Bolsonaro network (identified via VeraAI Alerts) using CrowdTangle historical data, spanning January 2021 to December 2023.",
-    "Constructed two post-level behavioral indices: the Emotional Polarization Index (EPI = (love - angry)/(love + angry)) and the Engagement Balance Index (EBI = (shares - comments)/(shares + comments)), both ranging from -1 to +1.",
-    "Aggregated indices to daily means and applied a 30-day rolling-window volatility detection algorithm (95th percentile threshold), identifying 96 volatile days clustered into seven contiguous instability periods (N = 1,161,126 posts).",
-    "Fine-tuned OpenAI's GPT-4o (gpt-4o-2024-08-06) on 2,245 manually coded posts for six political actor categories (multi-label classification), achieving 67.7% exact-match accuracy and 0.85 overall F1-score.",
-    "Estimated multinomial logistic regression models per time frame, using tertile-based categorical EPI and EBI outcomes, with five actor-presence indicators and controls for total engagement and total emotional reaction volume."
+    "The authors collected all Facebook posts from a pro-Bolsonaro network of 53 groups and 4 pages over January 2021 to December 2023 using CrowdTangle, totaling over 12 million posts.",
+    "They constructed two post-level indices: the Emotional Polarization Index (love vs. angry reactions) and the Engagement Balance Index (shares vs. comments).",
+    "A 30-day rolling window volatility detection algorithm flagged days exceeding the 95th percentile of rolling standard deviation, identifying 96 volatile days grouped into seven instability periods.",
+    "They fine-tuned OpenAI's GPT-4o model on 2,245 manually coded posts to classify six political actor categories in Brazilian Portuguese.",
+    "They estimated two sets of multinomial logistic regression models predicting emotional and engagement categories (tertile-based) from binary political actor indicators, controlling for interaction volume."
   ],
   "findings": [
-    "Both indices displayed marked instability rather than stable partisan dynamics; EPI shifted from love- to anger-dominated (particularly around the coup) and EBI moved from share-prevalent to comment-prevalent engagement over 2023.",
-    "15.6% of volatile days occurred within 15 days of the January 2023 coup attempt, while three other major events (Lula's sentence annulment, candidacy announcement, 2022 elections) showed no volatile days in their windows.",
-    "Bolsonaro-related content produced high positive emotional engagement in 2021-2022 (β up to 1.193) that declined sharply through 2023 (to β = 0.220 by December 2023), with 2023 showing significant increases in comment-dominated (argumentative) engagement.",
-    "Lula references generated expected angry oppositional responses in 2021 (peak β = 0.732 around his sentence annulment) that dissipated in 2023, alongside a symmetrical decrease in love-reaction suppression, suggesting anti-Bolsonaro community intervention.",
-    "Armed forces references showed the most extreme temporal variability tied to discrete events (September 8 parade, coup attempt); mainstream media references unexpectedly attracted share-dominated engagement in periods 5 and 6."
+    "The EPI showed extreme boundary clustering with 94.3% of valid observations at the theoretical extremes, indicating posts rarely drew mixed emotional responses.",
+    "15.6% of volatile days occurred within 15 days of the January 2023 coup attempt, while three other major political events showed no volatile days in their windows.",
+    "The fine-tuned GPT-4o model achieved 67.7% exact-match accuracy and 0.85 overall F1-score, with Bolsonaro-related entities most frequently mentioned (43.2% of posts).",
+    "Love-dominated responses to Bolsonaro content declined dramatically in 2023 from β=0.638 in early 2023 to just β=0.220 by December 2023.",
+    "All 2023 time frames showed significant increases in comment-dominated argumentative responses to Bolsonaro content, contrasting with 2021's negative effects.",
+    "Suppression of love reactions toward Lula remained strong across all time frames but steadily decreased throughout 2023, alongside declining angry responses."
   ],
   "contributions": [
-    "Provides the first systematic long-term longitudinal analysis of affective engagement in pro-Bolsonaro Facebook communities, distinguishing in-group versus out-group actor responses over a multi-year crisis period.",
-    "Introduces a replicable mixed-methods pipeline combining LLM-based (fine-tuned GPT-4o) political actor classification with longitudinal volatility tracking and regression modeling.",
-    "Offers two novel behavioral indices (EPI and EBI) as measurable proxies for emotional polarization and engagement balance derived from Facebook affordances.",
-    "Enriches echo-chamber and polarization theory by showing hyperpartisan communities can fracture, adapt, and respond to external political pressures rather than remaining static enclaves.",
-    "Documents brigading/active external intervention as a mechanism of adversarial exposure in public partisan spaces, contributing to Global South (Brazilian) case knowledge often underrepresented relative to US-focused research."
+    "Provides what the authors describe as the first systematic long-term longitudinal analysis of affective engagement in pro-Bolsonaro Facebook communities.",
+    "Introduces two replicable behavioral indices (Emotional Polarization Index and Engagement Balance Index) as proxies for affective engagement dynamics.",
+    "Demonstrates a replicable analytical pipeline combining fine-tuned LLM-based political actor classification with longitudinal volatility tracking, adaptable across languages and contexts.",
+    "Enriches echo-chamber and affective polarization theory by showing hyperpartisan communities can display fracturing, adaptation, and responsiveness during prolonged crisis cycles.",
+    "Offers insight into the dynamics of the under-studied Global South / Brazilian case in digital political polarization research."
   ],
-  "framing": "The paper positions itself within research on destructive/affective political polarization and hyperpartisan online communities, engaging debates between homophily/echo-chamber accounts and cross-cutting exposure frameworks. It draws on the concept of Facebook's 'affective affordances' and situates the Brazilian Bolsonaro case within transnational far-right digital politics and the computational social science literature on LLM-based political text annotation.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The analysis tracks actor mentions rather than the sentiment or ideological framing expressed toward them, leaving interpretive ambiguity the authors plan to address with content analysis.",
+    "GPT-4o may not fully capture culturally specific, politically coded language, rare in-group terminology, or implicit references, only partially mitigated by domain-specific fine-tuning.",
+    "The overall exact-match accuracy of 67.71% reflects the stricter demands of multi-label classification.",
+    "The training corpus was coded by a single annotator, and future work would benefit from multi-coder validation.",
+    "The authors cannot establish definitive causal mechanisms, and methodological, contextual and temporal differences from prior work caution against direct comparison of effect magnitudes.",
+    "Collinearity between actor categories (especially Bolsonaro and Lula) was tested but acknowledged as a potential concern."
+  ],
+  "framing": "The paper positions itself within research on destructive and affective political polarization, echo-chamber versus cross-cutting exposure frameworks, and the affective affordances of social media, applied to hyperpartisan digital communities. It extends this literature by addressing the under-studied Global South/Brazilian context and by testing longitudinally whether hyperpartisan communities operate through stable partisan structures or context-dependent adaptive mechanisms.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 14,
+    "relocated": 2,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

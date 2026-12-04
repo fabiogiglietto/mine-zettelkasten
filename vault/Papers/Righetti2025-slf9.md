@@ -9,8 +9,8 @@ kind: team
 submitted_by: "Nicola Righetti"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1783507450330309
 topics: [coordinated-inauthentic-behavior, cross-national-election-studies]
-citation_count: 5
-open_access: false
+citation_count: 7
+open_access: true
 source_url: https://doi.org/10.1080/1369118x.2025.2470229
 podcast_url: 
 pdf_available: true
@@ -25,33 +25,39 @@ discovery_date: 2026-07-08T13:08:04.166491Z
 
 ## Summary
 
-This paper offers the first systematic, large-scale empirical account of how the transnational anti-gender organization CitizenGO uses social media to mainstream and globalize its agenda. Drawing on a decade (2013–2022) of activity across Facebook, Twitter, Instagram, and Telegram, the authors distinguish a *core network* of CitizenGO's own multilingual accounts from a broader *amplification network* of accounts that redistribute its content. They argue that CitizenGO is not a grassroots, member-driven organization but a centrally coordinated apparatus run from its Spanish headquarters, and that anti-gender narratives function as transnational "symbolic glue" binding right-wing, religious, and pro-life communities across language borders. The study emphasizes that the *structure* of online networks — including signs of coordination and astroturfing — is as important as content for understanding how radical ideas globalize.
+This paper presents the first systematic, decade-long (2013–2022) analysis of how CitizenGO — a key digital advocacy organization in the transnational anti-gender advocacy network, founded in 2013 as the international extension of Spain's HazteÓir — uses social media to mainstream and transnationalize anti-gender and pro-life ideas (PDF p. 2). Drawing on computational and digital methods across Facebook, Twitter, Instagram, and Telegram (with a focus on Facebook), the authors argue that CitizenGO, despite its grassroots self-presentation, operates a centrally coordinated "core network" of accounts, amplified by an ideologically homophilic "amplification network" of right-wing, pro-life, anti-gender, and religious accounts across many languages and regions (PDF p. 3). The central claim is that mainstream social media are essential infrastructure for globalizing the anti-gender agenda, with anti-gender content serving as a transnational "glue" (PDF p. 15).
 
 ## Key Contributions
 
-- First systematic, decade-long, multi-platform empirical analysis of CitizenGO's social media communication.
-- Introduces and operationalizes the paired concepts of *core network* and *amplification network* for studying digital advocacy mainstreaming.
-- Empirically demonstrates anti-gender content acting as transnational "symbolic glue" in social media diffusion.
-- Bridges literatures on the anti-gender movement, digital advocacy organizations, coordinated inauthentic behavior, and the mainstreaming of radical positions.
-- Provides a structural rather than purely content-based perspective on transnational anti-gender networks.
-- Methodological contribution combining structural topic modeling, co-sharing network analysis, and coordination detection on multilingual data.
+- First systematic, decade-long analysis of CitizenGO's social media communication across multiple platforms.
+- Provides rich, unprecedented empirical data on the multilingual social media network of a leading transnational anti-gender organization (PDF p. 20).
+- Introduces a structural/network perspective on the social media–anti-gender relationship, complementing prior content-focused work (PDF p. 20).
+- Develops the analytical concepts of "core network," "mainstreaming network," and "amplification network" for digital advocacy (PDF p. 5).
+- Empirically clarifies CitizenGO's nature as a digital advocacy organization and documents indications of centralized management and possible astroturfing (PDF p. 20).
 
 ## Methods
 
-The authors combined open-source intelligence (LinkedIn, job ads, Facebook transparency data, Wayback Machine) to reconstruct CitizenGO's organizational structure with social media data gathered via the Twitter API, CrowdTangle, and manual Telegram searches (also collecting comparison data for Avaaz and Change.org). They scraped 3,165 of 3,413 petition URLs to identify authorship and signatures, and ran structural topic modeling (R `stm`, 100-topic model) on 24,401 Google-translated Facebook posts. Gini coefficients measured how evenly topics distributed across national pages. A co-URL sharing network was built with CooRTweet, using Louvain community detection and native-speaker qualitative coding, plus a narrow 2.5-hour co-sharing window to detect closely coordinated accounts. Wilcoxon rank-sum tests compared skewed engagement metrics.
+The authors combined open-source intelligence (web searches, LinkedIn, job ads, Facebook transparency sections) to map CitizenGO's organizational structure, with large-scale social media data collection via the Twitter API, CrowdTangle, and manual Telegram search, benchmarking against Avaaz and Change.org (PDF p. 8). They analyzed 3,413 petition URLs — successfully collecting data on 3,165 (92.7%) — using a custom R script to distinguish CitizenGO-initiated from externally initiated petitions (PDF p. 8). For content, they translated 24,401 Facebook posts into English and fit a structural topic model (R package `stm`), selecting a 100-topic model, quantifying anti-gender topics, and validating anti-gender rhetoric on a 10% sample (99% confirmed) (PDF p. 9). Transnational spread was measured with the Gini coefficient (lower = more transnational). Amplification was studied via URL co-sharing networks, Louvain community detection, qualitative coding by five multilingual coauthors, and coordination analysis with CooRTweet using a 2.5-hour time window (PDF p. 9–10).
 
 ## Findings
 
-- The core network spans 18 Facebook, 8 Twitter, 6 Instagram, and 1 (inactive) Telegram accounts, with Facebook dominant in followers and engagement.
-- CitizenGO initiated 54.4% of petitions shared on its pages, and these gathered significantly more signatures than externally initiated ones.
-- Every national Facebook page has an administrator based at the Spanish headquarters, indicating central control.
-- Of 100 topics, 38 concerned abortion/pro-life issues (.40) and 19 addressed anti-gender issues (.19); "gender" ranked among the ten most frequent terms.
-- Anti-gender topics were more evenly distributed across national pages (Gini 0.77) than pro-life topics (Gini 0.88), supporting the "symbolic glue" argument.
-- The amplification network of 19,176 accounts has a highly active core of 212 accounts (25M+ cumulative followers): right-wing political (36.2%), less partisan political (15.3%), pro-life/anti-gender (28.6%), and religious (18.4%).
-- Linguistic clusters vary in centralization: Spanish-English most centralized (star-configured around CitizenGO/HazteÓir affiliates), Portuguese least centralized (Bolsonarist-aligned Facebook groups), and Hungarian (Fidesz-aligned, anti-EU, anti-LGBTQ+).
-- A tightly coordinated subnetwork of 148 accounts posts CitizenGO URLs within 2.5 hours across 11 languages, suggesting astroturfing.
-- CitizenGO's website homepage became visually near-identical to Change.org's by June 2022, imitating progressive advocacy for legitimacy.
+- CitizenGO runs 18 Facebook accounts, 8 on Twitter, 6 on Instagram, and one inactive Russian Telegram account; Facebook is central by followers and interactions (PDF p. 10).
+- CitizenGO itself initiated 54.4% of petitions shared on its Facebook pages, and these received significantly more signatures than externally initiated ones (median 18,544 vs. 12,696), marking petitions as a centrally managed mobilization tool (PDF p. 10).
+- Every national Facebook page has administrators both nationally and at the Spanish headquarters, enabling centralized control; by June 2022 CitizenGO's website appearance was nearly identical to Change.org, suggesting imitation for credibility (PDF p. 10–11).
+- Of 100 topics, 38 concerned abortion/pro-life (proportion .40) and 19 directly addressed anti-gender issues (proportion .19), with "gender" among the most frequent terms (PDF p. 13).
+- Anti-gender topics were distributed more evenly across countries than pro-life topics (Gini median 0.77 vs. 0.88), supporting their role as transnational "glue" (PDF p. 15).
+- A network of 212 high-frequency accounts (≈36.2% right-wing political, 15.3% less partisan political, 28.6% pro-life/anti-gender, 18.4% religious) with over 25 million cumulative followers amplified CitizenGO URLs (PDF p. 15).
+- The largest amplification clusters were Spanish-English (most centralized, star configuration, tied to HazteÓir/Arsuaga affiliates), Portuguese (Brazil/Bolsonarism, least centralized, group-based), and Hungarian (Orbán/Fidesz) (PDF p. 15–17).
+- A coordinated subnetwork of 148 accounts posting within 2.5 hours closely resembled the broader amplification network, indicating rapid, frequent interaction with CitizenGO content (PDF p. 17).
+
+## Limitations
+
+- Topic modeling captured only broad trends and explicit anti-gender terms, likely underestimating indirect references such as traditional family values (PDF p. 21).
+- The study relies on observable digital traces offering indirect, incomplete evidence of intentions; it does not prove CitizenGO controls the amplification network (PDF p. 21).
+- It remains unclear who operates the individual accounts that rapidly shared or coordinated petition links, limiting conclusions about astroturfing (PDF p. 21).
+- Misinformation was encountered qualitatively but not systematically measured (PDF p. 20).
+- The study did not measure effects such as impact on new subscribers or audience reach (PDF p. 20).
 
 ## Connections
 
-This paper's use of co-sharing and coordination detection connects directly to the CooRTweet and coordinated-link-sharing methodology developed in [[Giglietto2020-9d8acdd7]], [[Giglietto2022-0e951ac5]], and [[Giglietto2019-e9be81c1]], and to related coordinated-behavior work such as [[Righetti2025-sl2a]] and [[Kulichkina2025-sl09]]. Its focus on the transnational mainstreaming of anti-gender and far-right ideas resonates with [[Askanius2026-de]] on far-right digital cultures.
+This paper's use of co-sharing networks, Louvain communities, and CooRTweet-based coordination analysis to infer organizational involvement connects it directly to the coordinated-behavior methodological lineage, including the foundational framework developed in [[Giglietto2020-9d8acdd7]] and [[Giglietto2022-0e951ac5]], and to centralization-based distinctions between grassroots and organizationally enabled action in [[Kulichkina2026-zk]] and [[Kulichkina2025-sl09]]. Its author-overlap and shared toolkit also link it to [[Righetti2025-sl2a]]. Within studies of transnational far-right and extremist online mobilization, it relates to work such as [[Askanius2026-de]] on gendered far-right digital communication.

@@ -9,7 +9,7 @@ kind: team
 submitted_by: "GiadaM. / Uniurb"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1783508088702279
 topics: [platforms-audiences-and-online-communities]
-citation_count: 2853
+citation_count: 3042
 open_access: false
 source_url: https://doi.org/10.1177/1461444810365313
 podcast_url: 
@@ -25,29 +25,36 @@ discovery_date: 2026-07-08T13:08:04.166512Z
 
 ## Summary
 
-Marwick and boyd investigate how Twitter users manage the problem of "context collapse" — the flattening of otherwise distinct social audiences (friends, family, colleagues, strangers) into a single stream where none can be directly seen or known. Drawing on 226 responses from 181 Twitter users, they argue that users cope by conjuring an *imagined audience* that guides their linguistic, topical, and self-presentational choices. The paper develops the concept of the "networked audience" as a hybrid of the writer's imagined reader and the mass broadcast audience, and shows that authenticity on Twitter is not an intrinsic property but a strategically managed performance, frequently defined in opposition to the micro-celebrity and personal branding practices that users nevertheless adopt.
+This foundational paper examines how Twitter users imagine and manage their audiences in a networked environment where social media collapses multiple distinct audiences into a single context. Drawing on 226 responses from 181 Twitter users, Marwick and boyd argue that because users cannot know their actual readers, they write to an *imagined audience* constructed through their tweets, which may differ entirely from who actually reads them (PDF p. 2). They document the techniques users employ to navigate this "context collapse"—self-censorship, targeting different audiences, and balancing personal and professional content—and show that strategic audience management resembles practices of "micro-celebrity" and personal branding, forms of strategic self-commodification (PDF p. 1). The paper proposes the "networked audience" as a many-to-many communicative model combining features of the writer's audience and the broadcast audience.
 
 ## Key Contributions
 
-- Articulates **context collapse** as a defining condition of many-to-many social media communication.
-- Introduces the **networked audience** as a new audience model distinct from both writerly and broadcast conceptions.
-- Extends Goffman's dramaturgical framework and Meyrowitz's situationism into networked platforms.
-- Offers an empirically grounded typology of audience-management tactics: self-censorship, targeting, balancing personal/professional, and imagining an "ideal reader" or "nightmare reader."
-- Frames authenticity itself as a socially constructed, context-dependent performance intertwined with — and rhetorically opposed to — micro-celebrity and personal branding.
+- Introduces and develops the concept of the **networked audience** as a model combining the writer's audience and the broadcast audience within a many-to-many communicative environment (PDF p. 16).
+- Applies the concept of **context collapse** to explain tensions in self-presentation on Twitter (PDF p. 9).
+- Connects Twitter audience-management practices to the frameworks of **micro-celebrity** and **personal branding** as strategic self-commodification (PDF p. 1).
+- Extends Goffman's impression management and Meyrowitz's situationist media theory to contemporary social media interaction (PDF p. 10).
 
 ## Methods
 
-Qualitative, interpretive study conducted *on* Twitter: the authors posted open-ended questions from their own accounts and sent @reply queries to a purposive sample spanning the public timeline, the 249 most-followed accounts, and users with 1,000–15,000 followers. They analyzed 226 responses from 181 users received via DMs and @replies, identifying high-profile respondents by name and anonymizing others. Analysis drew on symbolic interactionism and Goffman's impression management rather than statistical generalization.
+The authors asked Twitter users directly how they imagine their audiences, posting questions to their own followers (many of whom retweeted them) and sending @reply questions to a sample drawn from the public timeline, the 300 most-followed accounts (249 total), and a subset of users with 1,000–15,000 followers (PDF p. 4). Questions asked who users imagine reading their tweets, who they tweet to, what makes someone "authentic," and which subjects are inappropriate for Twitter (PDF p. 5). The goal was to elicit diverse rather than representative perspectives; they collected 226 responses from 181 users via DMs or @replies (PDF p. 5).
 
 ## Findings
 
-- Respondents imagined their audience variably as friends, fans, themselves, an ideal reader, or a tweet-specific situational audience.
-- Highly-followed users described audiences pragmatically as communities or tribes and used tools like hashtags and Twittersheep to segment content.
-- Self-censorship clustered around sex, family conflict, workplace grievances, religion, and politics — often triggered by an imagined "nightmare reader" (parent, boss, partner).
-- Popular users mixed personal and professional tweets, treating disclosure as a strategic marker of humanness that shored up authenticity.
-- Micro-celebrity practices were widely adopted but also widely disparaged as inauthentic, producing a persistent tension.
-- Some users rejected the notion of an audience altogether, framing "tweeting for oneself" as itself a marker of authenticity — though still operating within networked visibility.
+- Users conceptualized their audience in diverse ways—friends, fans, an "ideal" reader similar to themselves, and sometimes themselves (PDF p. 5).
+- Some users treat "tweeting for an audience" as inauthentic, bristling at the "audience" label and opposing it to valued personal authenticity (PDF p. 6).
+- Users with large followings expressed pragmatic, strategic understandings of audience as a fan base or community to be managed, using silos, hashtags, and consistent messaging (PDF p. 7).
+- Micro-celebrity strategies are used not only by highly followed users but also by users with fewer followers seeking attention (PDF p. 9).
+- Users engaged in self-censorship, avoiding sex, relationships, bodily functions, and criticism of employers because anyone could read their tweets (PDF p. 12).
+- Context collapse makes the imagined audience often its most sensitive member—a "nightmare reader" such as parents, partners, or bosses—limiting personal disclosure (PDF p. 12).
+- Popular users strategically mix personal and professional content to appear authentic, in an ongoing loop of impression management driven by audience feedback (PDF p. 13).
+- Respondents positioned authenticity in direct opposition to strategic self-promotion and "marketing speak" (PDF p. 14).
+
+## Limitations
+
+- The authors cannot assess how many people saw their questions and did not obtain a representative sample of Twitter users: "we are unable to assess how many people saw our tweets" (PDF p. 5).
+- The study cannot quantify audience-management techniques or account for all potential perspectives (PDF p. 5).
+- Future empirical work is needed to examine the prevalence of these strategies and their relationship to follower counts, demographics, or content genres (PDF p. 5).
 
 ## Connections
 
-This paper is a foundational reference point for later work on audience imagination and self-presentation on platforms; [[Farci2017-2a88c00e]] extends context-collapse-style thinking to Facebook sociality among older users, while [[Volpe2026-um]] and [[Marwick2026-ss]] engage related questions about identity performance and platform-mediated publics. [[Cabbuag2024-me]] connects to the micro-celebrity and personal-branding threads developed here.
+This is a canonical statement of "context collapse" and the imagined audience, concepts that anchor much subsequent work on platform audiences and self-presentation. It connects closely to the authors' own later and related work [[Marwick2026-ss]], [[Boyd2026-op]], and [[Marwick2025-ov]], and to research on platform metrics, visibility, and algorithmic self-presentation such as [[Bucher2017-qh]], [[Cotter2019-js]], and [[Petre2019-zh]]. Its arguments about personal branding and audience awareness also resonate with platform-and-audience studies like [[Farci2017-2a88c00e]] and [[van-Dijck2018-up]].

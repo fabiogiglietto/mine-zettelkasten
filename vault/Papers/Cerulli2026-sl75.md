@@ -9,7 +9,7 @@ kind: team
 submitted_by: "GiadaM. / Uniurb"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1782984077356849
 topics: [llms-in-content-analysis, platforms-audiences-and-online-communities]
-citation_count: 1
+citation_count: 2
 open_access: true
 source_url: https://doi.org/10.1016/j.chb.2026.109085
 podcast_url: 
@@ -25,30 +25,42 @@ discovery_date: 2026-07-02T11:09:15.304480Z
 
 ## Summary
 
-This study investigates whether "dark" personality traits — Successful Psychopathy, Grandiose Entitlement, Sadistic Cruelty, and Entitlement Rage — plus trolling tendencies leave observable traces in real online behavior. Working at the intersection of personality psychology, cyberpsychology, and computational social science, the authors built a bespoke Web application that securely linked Amazon Mechanical Turk participants' validated questionnaire responses to their consented Reddit account activity. Their central finding is a striking dissociation: validated dark *traits* correlate with people's *self-reports* of producing uncivil content, but do **not** reliably predict computationally extracted linguistic or toxicity features. In contrast, self-reported *behavioral* engagement in (and victimization by) toxic exchanges aligns robustly with observable language patterns. The paper thus challenges a core assumption of computational personality inference — that surface linguistic signals proxy stable traits — while validating computational features for behavior-focused analysis.
+This paper tests a long-assumed but rarely directly verified link: whether validated dark personality traits manifest in people's observable online behavior. The authors built a Web application that securely connects psychological questionnaires (administered via Amazon Mechanical Turk) with participants' consented Reddit activity, yielding nearly 57K comments (2.2M tokens) from 114 users, represented through 219 linguistic and behavioral features (PDF p. 1). Their central argument is that dark traits reliably track *self-reported* uncivil engagement but do not robustly predict text-derived toxicity or linguistic markers, whereas self-reported experiences of producing or being targeted by toxicity *are* strongly reflected in language. The result exposes a gap between stable personality dispositions and surface-level linguistic signals, cautioning against treating computational text features as proxies for psychological constructs.
 
 ## Key Contributions
 
-- A methodological framework and Web application for ethically linking validated psychometric self-reports to user-level, consented Reddit activity data.
-- A dataset of ~57K comments (2.2M tokens) from 114 users paired with Dark Tetrad and trolling assessments.
-- Empirical evidence that surface-level computational features do **not** reliably proxy validated dark personality traits.
-- Demonstration that computational features *do* capture self-reported behavioral engagement in incivility, supporting behavior- (not trait-) focused moderation.
-- An argument for grounding computational personality inference in validated psychological instruments and richer, context-aware representations.
+- Introduces a platform-agnostic Web application for securely linking validated psychometric questionnaires with real-world, consented Reddit activity data (PDF p. 3).
+- Provides empirical evidence distinguishing *self-reported* from *observed* behavior in the dark-traits-to-toxicity relationship.
+- Bridges personality psychology and computational social science through an interdisciplinary analysis grounded in validated psychometric measures.
+- Delineates the current limits of text-based personality inference and hand-crafted linguistic proxies for dark traits (PDF p. 15).
+- Offers a large textual dataset exceeding comparable studies in available comment data despite a modest participant count (PDF p. 7).
 
 ## Methods
 
-Participants were recruited via MTurk (US-based Reddit users; account ≥30 days, ≥50 comments, ≥1500 tokens), yielding 114 valid respondents from 331 consenting users after attention-check filtering. A 66-item questionnaire combined the Dark Side of Humanity Scale (DSHS), the Cyberbully/Troll Deviancy Scale (CTDS), demographics, and five social-media-use items. From each user's Reddit history the authors extracted 219 features — basic linguistics, Perspective API toxicity scores, LIWC-22 categories, NRC-EIL and NRC-VAD lexicons, EmoAtlas contextual emotions, FrameAxis moral foundations, BERT-based irony, and hand-crafted Dark Triad text proxies. Hierarchical clustering on Spearman-correlation distances reduced redundancy to 154 features. Confirmatory (Bonferroni-corrected) and exploratory (Benjamini–Hochberg-corrected) Spearman analyses were run with bootstrap CIs and sensitivity checks.
+Participants were recruited via Amazon Mechanical Turk (US-based), with eligibility requiring a Reddit account at least 30 days old, 50+ comments, and 1500+ cumulative tokens (PDF p. 3). They completed a 66-item questionnaire combining the Dark Side of Humanity Scale (DSHS, four factors: Successful Psychopathy, Grandiose Entitlement, Sadistic Cruelty, Entitlement Rage), the Cyberbully/Troll Deviancy Scale (CTDS), and five single-item social media use measures (SM01–SM05) (PDF p. 4). From participants' comments the authors computed 219 features: Perspective API toxicity scores, LIWC-22 categories, NRC-EIL and NRC-VAD lexicons, EmoAtlas emotions, FrameAxis moral foundations, BERT-based irony scores, and re-implemented text-derived Dark Triad formulas (PDF p. 5). Feature selection used pairwise Spearman correlations converted to distances with hierarchical clustering (average linkage, threshold grouping features at |ρ| ≥ 0.8), retaining cluster medoids and reducing the set to 154 features (PDF p. 7). Confirmatory analyses used Bonferroni correction and exploratory analyses Benjamini–Hochberg, both with Spearman correlations, supplemented by sensitivity and bootstrap robustness checks (PDF p. 7).
 
 ## Findings
 
-- Trolling and Successful Psychopathy positively correlated with self-reported production of uncivil content (SM05), surviving Bonferroni correction.
-- No dark dimension significantly correlated with median toxicity, toxicity subtypes, LIWC categories, emotion/affect features, or moral framing after correction.
-- Self-reported victimization (SM04) and production (SM05) of toxic content correlated with median toxicity, identity attacks, severe toxicity, negative tone, moral language, certitude, and morally-framed features (e.g., authority.vice, fairness.vice).
-- Prior hand-crafted text-derived Dark Triad proxies did not converge with any DSHS dimension after correction.
-- Socio-demographics (gender, education, political affiliation) showed no significant differences in dark trait scores.
-- ~39.5% of participants exceeded the μ+σ threshold on at least one dimension; only 2.6% exceeded on all five.
-- Toxic exchanges showed a perpetrator–victim reciprocity pattern: those reporting producing toxic content also more often reported being targeted.
+- All dark trait dimensions showed significant positive correlations with self-reported production of uncivil comments (SM05), strongest for Trolling and Successful Psychopathy (PDF p. 10).
+- No dark personality dimension correlated significantly with text-derived median toxicity after Bonferroni correction (PDF p. 10).
+- Self-reported being targeted by (SM04) and producing (SM05) toxic content showed moderate significant correlations with median toxicity even after correction, suggesting a perpetrator–victim reciprocity (PDF p. 11).
+- Hand-crafted text-derived Dark Triad formulas showed no significant correlations with questionnaire-based dimensions after correction; only weak uncorrected associations involving Machiavellianism estimates emerged (PDF p. 11).
+- In exploratory analyses, no LIWC, emotion, affect, or moral foundation feature was significantly associated with any dark personality dimension after correction; surviving associations involved only self-reported behaviors (e.g., certitude, negative tone, moral language) (PDF p. 12).
+- Socio-demographic factors (gender, education, political affiliation) showed limited, non-robust associations, none significant after Bonferroni correction (PDF p. 9).
+- The final dataset comprised 2.2M tokens, 152,741 sentences, and 56,892 comments from 114 valid participants (PDF p. 7).
+
+## Limitations
+
+- Modest sample size (N=114) constrains statistical power and generalizability, limiting detection to moderate or larger effect sizes.
+- Recruitment via Amazon Mechanical Turk and restriction to Reddit may introduce sample biases and limit applicability to other populations or platforms.
+- Dark traits and trolling were measured via self-reports susceptible to self-presentation bias.
+- Automated toxicity and linguistic feature tools can be error-prone and introduce systematic biases.
+- Text-derived Dark Triad formulas and DSHS dimensions are not directly equivalent constructs, constraining interpretability of their comparison.
+- Social media use items (SM01–SM05) were single-item rather than validated multi-item scales, reducing content validity.
+- The feature set, though extensive, omitted aspects such as persuasion strategies, subreddit participation, and interaction dynamics.
+- The threshold used to classify participants on each dimension was heuristic rather than clinically normative.
+- Residual correlations among selected features may affect the assumptions of multiple-comparison correction procedures.
 
 ## Connections
 
-This paper sits within the computational study of online toxicity and moderation, sharing methodological terrain with LLM- and classifier-based approaches to detecting harmful content such as [[Triedman2025-uy]] and text-based ideology/trait inference exemplified by [[Le-Mens2025-qz]]. Its critique of inferring latent attributes from surface linguistic signals speaks to broader debates about the validity of computational content analysis represented in this register's toxicity and audience-behavior work; the emphasis on platform-level user activity connects loosely to community-behavior studies like [[Gagrcin2024-dl]].
+This paper sits at the intersection of computational text analysis and online community behavior, and its concern with the limits of inferring latent constructs from surface linguistic signals speaks to broader debates about what text-based methods can and cannot measure. Its discussion of the "post-API" era and the scarcity of openly accessible platform data for linking self-reports to behavior resonates with methodological critiques in platform research. None of the papers in the provided topic lists address dark personality traits or psychometric-behavioral linkage directly, so the connections here are methodological rather than substantive.

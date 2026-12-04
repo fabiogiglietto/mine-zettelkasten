@@ -1,32 +1,164 @@
 {
-  "abstract": "This edited volume brings together interdisciplinary scholarship on how people present themselves, connect, and form communities and cultures through social network sites (SNS). Opening with a keynote by network scientist Albert-László Barabási on the organizing principles of networks, the collection spans communication theory, sociability patterns, and the civic, professional, and cultural uses of SNS. It aims to develop new theory and research on online self-presentation, social connection, privacy, social capital, and political engagement in the digital age.",
+  "abstract": "This edited volume brings together scholars from communication, sociology, media studies, and computer science to examine self-presentation, identity, community, and culture on social network sites (SNSs). Its chapters move from theoretical framing—including network science and a 'networked publics' perspective—through empirical studies of sociability, social capital, usage typologies, and workplace use, to applied studies of civic engagement, political information, professional identity, photo-sharing, copyright, and artificial agents. The editor's concluding synthesis argues that SNSs give rise to a 'networked self' whose identity is performed to multiplied, collapsed audiences across convergent architectures, giving rise to new patterns of networked sociability that move beyond community.",
   "key_claims": [
-    "Social network sites reconfigure self-presentation, community, and cultural participation, warranting dedicated interdisciplinary theory and research.",
-    "Many networks—social, technological, and biological—share fundamental organizing laws, including scale-free structure, small-world distances, and hub emergence through growth and preferential attachment (Barabási keynote).",
-    "New communication technologies blur the traditional divide between mass, interpersonal, and peer communication, demanding synthetic 'masspersonal' or convergent approaches (Walther et al. chapter).",
-    "Peer-generated content on Web 2.0 platforms (ratings, comments, wall postings) exerts measurable social influence on perceptions of credibility, attractiveness, and public sentiment.",
-    "Self-presentation online is shaped by interpersonal motivations such as anticipated future conversation ('communicatory utility') and by group identification dynamics made salient by anonymous online settings."
+    "Many apparently social patterns in networks are governed by a small set of recurrent organizing principles—most networks are scale-free, hub-dominated structures rather than random ones.",
+    "Scale-free networks arise from growth plus preferential attachment: new nodes prefer to link to already highly connected nodes, so hubs emerge naturally.",
+    "Social network sites are best understood as 'networked publics'—both a space built through networked technology and an imagined collective—whose affordances configure participation.",
+    "New communication technologies collapse the boundaries between mass, interpersonal, and peer communication, demanding integrated rather than segregated theoretical approaches.",
+    "Problematic social networking is better understood as a media habit involving deficient self-regulation than as a distinct addiction; SNS use appears no more problematic than other media habits.",
+    "The self in SNSs is a 'networked self' that performs identity to multiplied and collapsed audiences across convergent architectures."
   ],
   "methods": [
-    "Edited collection of conceptual essays, literature reviews, and empirical studies from scholars across communication, sociology, information science, law, and computer science.",
-    "Network-science exposition using empirical network maps (World Wide Web, Internet routers, Hollywood actor collaborations, protein-interaction and metabolic networks, mobile-phone call records of ~10 million users) and mathematical models (Erdős–Rényi random networks, power-law/scale-free models, preferential attachment, fitness, Bose–Einstein condensation).",
-    "Review and research-agenda construction on mass/interpersonal/peer convergence, drawing on prior CMC studies and theories (SIDE model, two-step flow, functional perspective on information-seeking).",
-    "Discussion of experimental and survey evidence on online discussion, PSAs, recommender systems (eBay, RateMyProfessor.com), news comments, and Facebook profiles."
+    "The volume is an edited anthology combining theoretical essays and empirical studies by scholars from multiple disciplines, originating from a day-long conference hosted at the University of Illinois at Chicago.",
+    "Barabási's keynote draws on network science, mapping large empirical networks (the Web, the Internet, actor collaborations, protein interactions, mobile phone data) and mathematical models of random and scale-free networks.",
+    "boyd employs an ethnographic perspective developed over six years of studying social network sites, analyzing properties of bits, affordances, and dynamics.",
+    "LaRose, Kim, and Peng used an online survey of 635 students from two Midwestern universities, with factor analysis and structural equation modeling (AMOS) to test integrated models of problematic Internet use.",
+    "Walther et al. review and synthesize decades of mass and interpersonal communication literature, citing experimental and survey studies (e.g., on online chat, RateMyProfessor, Facebook wall postings).",
+    "Mavridis describes the design and deployment of 'Sarah the FaceBot,' a robotically embodied artificial agent that uses face recognition and publishes to Facebook."
   ],
   "findings": [
-    "Real-world networks follow power-law (scale-free) degree distributions dominated by a few hubs, unlike the Poisson distribution predicted by random-network models.",
-    "Scale-free networks are robust to random node failures but highly vulnerable to targeted attacks on hubs; small-world distances scale with the logarithm of network size.",
-    "Information spreads more slowly in empirically weighted networks because strong ties cluster within communities and weak ties are rarely used—yielding a 'weakness of weak and strong ties,' with new information arriving via intermediate ties.",
-    "Online peer comments and ratings influence attitudes, perceived credibility and attractiveness, and perceptions of public opinion, sometimes overriding profile owners' self-disclosures (e.g., Facebook wall postings).",
-    "Online (CMC) discussion of media messages can differ in effect from face-to-face discussion, with anonymous group settings intensifying conformity to normative positions.",
-    "Users often rely on search-engine rankings and peer recommendation systems rather than articulated credibility criteria when evaluating online information."
+    "Networks as diverse as the Web, Internet, Hollywood actor collaborations, email traffic, and cellular protein interactions all converge on the same scale-free power-law structure.",
+    "Scale-free networks are robust to random node failures but highly vulnerable to targeted attacks on hubs.",
+    "Information in weighted social networks spreads not primarily through weak or strong ties but through intermediate ties, a 'weakness of weak and strong ties.'",
+    "Online search users tend to 'satisfice,' relying on ranking of results rather than evaluating source credibility they themselves endorse.",
+    "Others' wall postings and friends' content on Facebook override profile owners' self-claims, affecting perceived credibility and attractiveness.",
+    "Four affordances of networked publics—persistence, replicability, scalability, searchability—restructure how publics operate.",
+    "Potentially problematic or addictive Internet cases constitute only about 1% to 5% of college student populations.",
+    "Reliance on SNSs was a more accurate predictor of political attitudes and behavior than YouTube, and more YouTube viewing was associated with lower likelihood of voting.",
+    "Virtual communities were relatively rare on MySpace, while personal and social connections, often between people in close proximity, were abundant."
   ],
   "contributions": [
-    "Establishes an interdisciplinary foundation and shared vocabulary for studying identity, community, and culture on social network sites.",
-    "Integrates network-science principles with social and communication theory as a framing lens for online sociality.",
-    "Advances a research agenda for 'technology convergence' bridging mass, interpersonal, and peer communication processes.",
-    "Synthesizes empirical evidence on peer influence, social capital, self-presentation, and civic engagement on SNS into a single reference volume."
+    "Assembles interdisciplinary theory and research on online social networks addressing self-presentation, norms, privacy, class/gender/race divides, taste cultures, workplace use, activism, and civic and political impact.",
+    "Advances the concept of 'networked publics' as an analytic framework, specifying properties of bits, affordances, and resulting dynamics.",
+    "Introduces and defends the notion of a 'networked self' performing identity across multiplied, collapsed, and converged audiences.",
+    "Integrates social-skill and socio-cognitive accounts of problematic Internet use into a single model and reframes SNS overuse as a media habit.",
+    "Brings network science (scale-free structure, preferential attachment, robustness, tie strength) to bear on understanding social media.",
+    "Opens the study of artificial agents as actors within social networks through the FaceBot example and a taxonomy of agent potentialities."
   ],
-  "framing": "The volume positions itself at the intersection of communication theory, network science, and social-psychological study of digital media, responding to long-standing calls to bridge the mass/interpersonal divide. It frames the 'networked self' as a subject whose identity and social connections are constituted through the affordances and structural laws of networked publics.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The LaRose et al. survey had a low completion rate for its random sample and relies on self-reported measures, which are lax compared to clinical assessment.",
+      "page": 76,
+      "quote": "self- reports of symptoms...are lax compared to the assessments of trained clinicians"
+    },
+    {
+      "text": "Some cited studies demonstrating effects of online chat did not test whether online discussion differs from face-to-face discussion.",
+      "page": 33,
+      "quote": "did not examine whether online discussions offer dynamics which differ from those potentially garnered from face- to-face discussions"
+    },
+    {
+      "text": "The typology data on SNS usage did not reflect causal patterns.",
+      "page": 323,
+      "quote": "While the data did not reflect causal patterns"
+    },
+    {
+      "text": "The work on artificial agents in social networks is described as being at a very early stage with much remaining to be done.",
+      "page": 306,
+      "quote": "this is just a very early stage regarding the questions and avenues listed above"
+    },
+    {
+      "text": "Some social networking usage data were collected before social networking services were well established.",
+      "page": 76,
+      "quote": "these data were collected before social networking serv- ices were established"
+    }
+  ],
+  "framing": "The volume positions itself at the intersection of communication theory (mass, interpersonal, and peer communication), media and cultural studies of publics and the public sphere (Habermas, Fraser, Meyrowitz, Goffman), and network science, using the metaphor of convergence to theorize self-presentation, community, and culture on social network sites. It engages conversations about identity as performance, networked publics, social capital, and the cultural logic of convergence.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 48,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      },
+      {
+        "page": 68,
+        "verified": true
+      },
+      {
+        "page": 326,
+        "verified": true
+      }
+    ],
+    "methods": [
+      null,
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 48,
+        "verified": true
+      },
+      {
+        "page": 77,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 310,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 32,
+        "verified": true
+      },
+      {
+        "page": 37,
+        "verified": true
+      },
+      {
+        "page": 320,
+        "verified": true
+      },
+      {
+        "page": 75,
+        "verified": true
+      },
+      {
+        "page": 323,
+        "verified": true
+      },
+      {
+        "page": 321,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 20,
+    "verified": 14,
+    "relocated": 6,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

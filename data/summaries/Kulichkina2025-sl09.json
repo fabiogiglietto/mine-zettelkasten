@@ -1,40 +1,132 @@
 {
-  "abstract": "This study examines the interplay between pro-Navalny protest mobilization and pro-government counter-mobilization on Russian Twitter during the 2021 protests. Using time series analysis (Granger causality, Impulse Response Functions) and co-retweet network analysis, the authors measure how each camp's activity related to offline events and characterize their coordination through synchronization, centralization, and modularity. Findings show pro-Navalny accounts were more active and organized in centralized networks, while pro-government accounts used preventive tactics and coordinated in more modular (clustered) networks. The paper extends Bennett and Segerberg's connective action framework to include connective counteraction in authoritarian contexts.",
+  "abstract": "This study examines online protest mobilization and suppression during Russia's 2021 pro-Navalny protests on Twitter. The authors combine time series analysis of pro-Navalny and pro-government tweeting activity with network analysis of co-retweeting networks to assess coordination patterns. They find pro-Navalny accounts were far more active and more centralized in their coordination, while pro-government accounts used preventive tactics and coordinated in more clustered (modular) networks. Both camps' activity declined after the February protests, likely due to external repression including Twitter throttling and arrests.",
   "key_claims": [
-    "Bennett and Segerberg's connective action framework can be productively extended to analyze pro-regime counteraction, not just protest mobilization.",
-    "Coordinated networks can be meaningfully characterized along three distinct dimensions—synchronization, centralization, and modularity—which map onto different types of connective/collective action.",
-    "In authoritarian contexts, digital repression can manifest as a coordinated countermovement that mimics grassroots mobilization while relying on organizational brokerage.",
-    "Pro-Navalny Twitter activity was substantially more voluminous and centralized around key figures (e.g., @teamnavalny), while pro-government activity was less voluminous but more modular, suggesting team-based astroturfing.",
-    "The directionality of Granger-causal influence between the two camps varied by protest event, indicating a dynamic, reactive interplay rather than a fixed leader-follower pattern.",
-    "External repression (arrests, Twitter throttling from March–May 2021) likely suppressed tweeting activity from both sides after February 2021."
+    "Social media's dual role in both empowering and constraining protest can be analyzed through Bennett and Segerberg's connective action framework, extended to counteraction in authoritarian contexts.",
+    "Coordination can serve both mobilizing (connective action) and repressive (counteraction) purposes, warranting a neutral definition of coordination.",
+    "Three distinct characteristics of coordinated networks—synchronization, centralization, and modularity—reveal different mobilization strategies and organizational logics.",
+    "The directionality of causality between protest and repression tweeting is inconsistent, reflecting the dynamic and reactionary nature of digital protest and repression.",
+    "Both pro-Navalny protest and pro-government repression on Twitter resemble organizationally enabled connective action but still adhere to conventional collective action logic due to highly organized coordination."
   ],
   "methods": [
-    "Case study of the 2021 Russian pro-Navalny protests, focusing on Russian-language Twitter.",
-    "Data collection via Twitter API v2 Academic Research track using protest-related hashtags identified through daily monitoring of Russian trending topics (Jan 1–Dec 18, 2021), yielding 729,246 pro-Navalny and 41,642 pro-government tweets.",
-    "Manual validation of hashtag assignment using random samples of 500 tweets per corpus, tested with Welch's t-tests.",
-    "Changepoint analysis to segment the time series into nine substantive protest phases.",
-    "Vector autoregression (VAR) models with 16-lag specification (4 hours), diagnostics (OLS-CUSUM, ARCH-LM, Jarque–Bera), and Granger causality tests using wild bootstrapping to address heteroscedasticity/non-normality.",
-    "Impulse Response Function (IRF) analysis to gauge direction and magnitude of causal effects.",
-    "Co-retweet network analysis across 15 time intervals (1 second to 1 hour) and co-retweet frequency thresholds (1 to 10), measuring synchronization (proportion coordinated), centralization (degree-based), and modularity (Louvain method).",
-    "Development of an R application for coordination detection, later released as the CooRTweet package."
+    "The authors collected Russian-language tweets with protest-related hashtags via Twitter API v2 for Academic Research, published between 1 January and 18 December 2021.",
+    "Hashtags were categorized as pro-Navalny or pro-government based on framing, yielding 729,246 pro-Navalny and 41,642 pro-government tweets.",
+    "To address RQ1, they used changepoint analysis to segment the time series into phases, then fit vector autoregression (VAR) models and applied Granger causality tests with wild bootstrapping.",
+    "Impulse Response Function analysis was used to determine the direction and strength of identified causal relationships.",
+    "To address RQ2, they developed an R application identifying coordinated accounts via co-retweeting patterns, measuring synchronization, centralization (degree-based), and modularity (Louvain method) across 15 time intervals and up to ten co-retweets."
   ],
   "findings": [
-    "Pro-Navalny accounts tweeted about 17.5 times more than pro-government accounts overall.",
-    "Pro-government accounts intensified activity preemptively before protest days, often during lulls in pro-Navalny activity.",
-    "Tweeting activity in both camps declined after the February protests and remained low around the April 21 protests, coinciding with mass arrests and Twitter throttling.",
-    "Granger tests: pro-Navalny tweets caused increased pro-government tweeting during the Jan 23 and April 21 protests; pro-government tweets caused pro-Navalny reactions during the Feb 14 courtyard protests.",
-    "IRF: a 1% increase in pro-Navalny tweets on Jan 23 produced ~0.88% increase in pro-government tweets after 1 hour; on April 21, effects were more sustained (10–20% increases at multiple lags).",
-    "Pro-Navalny co-retweet networks showed higher synchronization and centralization (star-shaped structures around figures like @teamnavalny), while pro-government networks were more modular, consistent with coordinated team-based astroturfing.",
-    "Approximately 50% of users in both camps co-retweeted at least once within 3 minutes, and ~25% co-retweeted twice or more within 30 minutes.",
-    "Compliance check two years later showed 81.3% of pro-Navalny and 77.4% of pro-government tweets still accessible, with pro-government losses driven mainly by account suspensions (14.5%)."
+    "Pro-Navalny accounts were 17.5 times more active in tweet volume than pro-government accounts across the protest movement.",
+    "The pro-government camp maintained high preemptive tweeting activity before protest days, including the 14 February courtyard protests, during periods of reduced pro-Navalny activity.",
+    "Pro-Navalny tweets Granger-caused pro-government tweets during the 21 April protests (and likely 23 January), while pro-government tweets preceded pro-Navalny counteraction during the 14 February protests.",
+    "IRF analysis showed a 1% increase in pro-Navalny tweets produced a 0.88% increase in pro-government tweets after one hour during the 23 January protests.",
+    "Pro-Navalny networks were more synchronized, coordinated faster, and more centralized (star-shaped), while pro-government networks were less centralized but more modular.",
+    "Pro-government coordinated networks were more effectively organized into distinct communities than pro-Navalny ones, suggesting multiple teams engaged in co-retweeting.",
+    "Tweeting activity in both camps declined after the February protests and remained low before the 21 April protests despite their nationwide scale."
   ],
   "contributions": [
-    "Extends Bennett and Segerberg's connective action framework to encompass 'connective counteraction' by pro-regime actors in authoritarian settings.",
-    "Introduces a three-dimensional operationalization of coordination (synchronization, centralization, modularity) for empirical analysis of social media networks.",
-    "Provides an integrated methodological approach combining time series (VAR, Granger, IRF) with co-retweet network analysis to study protest-repression dynamics.",
-    "Delivers an open-source R tool (later the CooRTweet package) for detecting coordinated behavior on social media.",
-    "Offers empirical evidence on the 2021 Russian pro-Navalny protests, documenting how digital protest and repression co-evolved on Twitter under an authoritarian regime."
+    "Extends Bennett and Segerberg's connective action framework to simultaneously analyze both protest connective action and counteractive (repressive) networks in an authoritarian context.",
+    "Introduces three distinct analytical dimensions of coordinated networks—synchronization, centralization, and modularity—as indicators of mobilization strategy and organizational logic.",
+    "Combines time series analysis (VAR, Granger causality, IRF) with co-retweeting network analysis within a single framework to study protest-repression dynamics.",
+    "Develops an R application (later the CooRTweet package) for identifying coordinated networks from digital traces, usable for platform auditing and studying disinformation beyond authoritarian contexts."
   ],
-  "framing": "The paper situates itself at the intersection of two strands of literature on social media and authoritarian politics—one emphasizing digital media's empowering role for protest, the other its use for digital repression—and proposes to bridge them through Bennett and Segerberg's connective action framework. It contributes to ongoing debates about coordinated inauthentic behavior, astroturfing, and the 'cat-and-mouse' dynamics between activists and regimes.",
-  "pdf_source": "drive"
+  "limitations": [
+    "The sampled data omits deleted tweets; approximately 18.7% of pro-Navalny and 22.56% of pro-government tweets were unavailable two years later due to deletions, suspensions, protected accounts, and self-censorship.",
+    "There was minor hashtag overlap (under 1%) between the pro-Navalny and pro-government datasets, and some potentially irrelevant or contradictory tweets were retained.",
+    "Twitter does not reflect the general population, so findings cannot be generalized beyond the platform."
+  ],
+  "framing": "The paper positions itself within the debate over social media's role in authoritarian protests, bridging literatures on social media's empowering capacity for mobilization and its suppressive uses in digital repression. It frames these as 'cat-and-mouse dynamics' between citizens and governments, using Bennett and Segerberg's connective action framework as its primary theoretical lens.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": false
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": false
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 15,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "key_claims",
+        "index": 3
+      },
+      {
+        "field": "findings",
+        "index": 6
+      }
+    ],
+    "ratio": 0.882
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

@@ -1,35 +1,130 @@
 {
-  "abstract": "Marwick and boyd examine how Twitter users navigate the challenge of 'context collapse'—the flattening of multiple distinct audiences into a single online space—by imagining who is reading their tweets and adjusting self-presentation accordingly. Drawing on 226 responses from 181 Twitter users, the authors identify strategies including targeting different audiences, self-censorship, balancing personal and professional content, and adopting practices of 'micro-celebrity' and personal branding. They propose a model of the 'networked audience' that synthesizes elements of the writer's imagined audience and the broadcast audience, in which many-to-many communication requires users to conjure an imagined audience through their tweets. The paper argues that authenticity itself becomes a strategically managed performance in this environment.",
+  "abstract": "This article investigates how Twitter users imagine and navigate their audiences in an environment where social media collapses multiple distinct audiences into a single context. Drawing on 226 responses from 181 Twitter users, the authors examine the techniques people employ to manage 'context collapse,' including self-censorship, targeting different audiences, and balancing personal and professional content to maintain authenticity. They argue that some audience-management strategies resemble practices of 'micro-celebrity' and personal branding, and propose a model of the 'networked audience' as a many-to-many communicative environment in which individuals address an imagined audience evoked through their tweets.",
   "key_claims": [
-    "Social media technologies collapse multiple distinct audiences into a single context, making face-to-face techniques for handling social multiplicity impossible online.",
-    "Twitter users cannot know their actual readership and therefore construct an 'imagined audience' that shapes their self-presentation, linguistic choices, and content decisions.",
-    "Users navigate context collapse through strategies of self-censorship, targeting tweets to particular subgroups, and balancing personal disclosure with professional or promotional content.",
-    "Practices of 'micro-celebrity' and personal branding—strategic self-commodification aimed at building and maintaining followers—are widespread but sit in tension with norms of authenticity.",
-    "Authenticity on Twitter is a socially constructed, context-dependent performance rather than an intrinsic quality, and it is often defined in opposition to overt self-promotion.",
-    "The 'networked audience' constitutes a new audience model combining features of the writer's imagined audience and the broadcast audience, distinguished by many-to-many communication and the presence of familiar faces alongside strangers."
+    "Social media technologies collapse multiple audiences into single contexts, making it hard to use the self-presentation techniques that work in face-to-face conversation.",
+    "Twitter users cannot know their actual audience, so they construct and write to an imagined audience that may differ entirely from actual readers.",
+    "Consciously tweeting for an audience is perceived by some users as inauthentic, in opposition to valued personal authenticity.",
+    "Strategic audience management on Twitter resembles 'micro-celebrity' and personal branding, forms of strategic self-commodification.",
+    "The networked audience combines features of the writer's audience and the broadcast audience in a many-to-many communicative model."
   ],
   "methods": [
-    "Qualitative study of Twitter users conducted by posting questions via the authors' own Twitter accounts and sending @reply queries.",
-    "Purposive sampling across three groups: users appearing in the public timeline, the 249 most-followed accounts (from a target of 300), and a subset of users with 1,000–15,000 followers.",
-    "Open-ended questions such as 'Who do you imagine reading your tweets?', 'Who do you tweet to?', 'What makes an individual seem authentic on Twitter?', and 'What subjects are inappropriate for Twitter?'",
-    "Analysis of 226 responses from 181 respondents received via direct messages and @replies; highly-followed users identified by name, others anonymized.",
-    "Interpretive analysis drawing on situationist theory, symbolic interactionism, and Goffman's dramaturgical framework rather than statistical or representative claims."
+    "The authors directly asked Twitter users how they imagine their audiences, posting questions to their own followers and sending @reply questions to a sample of users.",
+    "They targeted diverse user types: public-timeline users, the 300 most-followed accounts (249 total), and a subset of users with 1000–15,000 followers, seeking diverse rather than representative perspectives.",
+    "Questions asked about who users imagine reading their tweets, who they tweet to, what makes someone authentic, and what subjects are inappropriate for Twitter.",
+    "The study collected 226 responses from 181 Twitter users through direct messages or @replies."
   ],
   "findings": [
-    "Respondents conceptualized their audience variably: as friends, as fans, as themselves, as an 'ideal reader,' or as tweet-dependent situational audiences.",
-    "Users with large followings (e.g., Soraya Darabi, Brandon Mendelson, Guy Kawasaki) tended to describe audiences pragmatically in terms of communities, tribes, or news constituencies and used tools like Twittersheep and hashtags to segment content.",
-    "Users commonly self-censored around topics such as sex, dating, family conflict, TMI bodily matters, workplace complaints, religion, and politics, often imagining a 'nightmare reader' (parent, boss, partner).",
-    "Popular users balanced personal and professional tweets to appear authentic while maintaining broad appeal, treating personal disclosures as strategic markers of humanness.",
-    "Micro-celebrity practices—engaging followers, appealing to multiple audiences, cultivating a brand—were widely adopted but simultaneously criticized as inauthentic by many respondents.",
-    "Some users rejected the very concept of 'audience,' framing tweeting for oneself as a marker of authenticity, though they still had followers and functioned within networked visibility."
+    "Users conceptualized their audience in diverse ways, including friends, fans, an 'ideal' reader similar to themselves, and sometimes themselves.",
+    "Users with large followings tended to express pragmatic, strategic understandings of audience as a fan base or community to be managed.",
+    "Micro-celebrity strategies are used not only by highly followed users but also by some users with fewer followers seeking attention.",
+    "Users engaged in self-censorship, avoiding topics like sex, relationships, bodily functions, and criticism of employers because anyone could read their tweets.",
+    "Context collapse makes the imagined audience often the most sensitive member—a 'nightmare reader' such as parents, partners, or bosses—limiting personal disclosure.",
+    "Popular users balance personal authenticity with audience expectations, strategically mixing personal and professional content to seem authentic.",
+    "Respondents positioned authenticity in direct opposition to strategic self-promotion and 'marketing speak.'"
   ],
   "contributions": [
-    "Introduces and develops the concept of the 'networked audience' as distinct from both the writer's imagined audience and the traditional broadcast audience.",
-    "Extends Meyrowitz's situationism and Goffman's impression management into the domain of many-to-many social media, articulating 'context collapse' as a defining feature.",
-    "Provides empirical grounding for how authenticity operates as a managed, strategic performance in microblogging environments.",
-    "Connects the practices of Twitter users to broader theoretical literatures on micro-celebrity (Senft), personal branding (Hearn), and publicity culture (Dean).",
-    "Offers a typology of audience-management tactics (self-censorship, balance, targeting, ideal-reader imagining) that has become foundational for later social media research."
+    "Introduces and develops the concept of the 'networked audience' as a model combining the writer's audience and the broadcast audience within a many-to-many communicative environment.",
+    "Applies the concept of 'context collapse' to explain tensions in self-presentation on Twitter.",
+    "Connects audience-management practices on Twitter to the frameworks of micro-celebrity and personal branding as strategic self-commodification.",
+    "Extends Goffman's impression management and Meyrowitz's situationist media theory to contemporary social media interactions."
   ],
-  "framing": "The paper situates itself at the intersection of media studies, symbolic interactionism, and internet research, extending Goffman's theory of self-presentation and Meyrowitz's situationist account of electronic media to networked social platforms. It engages ongoing debates about audience theory—between broadcast, active-audience, and writerly conceptions—and contributes to emerging scholarship on social network sites, identity performance, and the commodification of the self online.",
-  "pdf_source": "drive"
+  "limitations": [
+    {
+      "text": "The authors cannot determine how many people saw their questions and did not obtain a representative sample of Twitter users.",
+      "page": 5,
+      "quote": "Given the issues mentioned above, we are unable to assess how many people saw our tweets."
+    },
+    {
+      "text": "The study cannot quantify audience management techniques or account for all possible perspectives.",
+      "page": 5,
+      "quote": "While we can neither quantify audience management techniques nor account for all potential perspectives"
+    },
+    {
+      "text": "The authors note that future empirical work is needed to examine the prevalence of these strategies and their relationship to follower counts, demographics, or content genres.",
+      "page": 5,
+      "quote": "Future empirical work might examine the prevalence of these strategies and their relationship to follower counts, demographics, or genres of content."
+    }
+  ],
+  "framing": "The paper positions itself within media and communication studies on self-presentation and audience, drawing on Goffman's dramaturgical theory of impression management, Meyrowitz's situationist account of electronic media, symbolic interactionism, and theories of the imagined and fictionalized audience (Ong, Ede and Lunsford). It engages debates about authenticity, publicity culture, and self-commodification in digitally networked environments.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }

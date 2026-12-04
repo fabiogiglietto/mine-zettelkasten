@@ -2910,7 +2910,7 @@
       "content_hash": "6f9a8a9664a1a68c541f5716f6fc6b64ed07359886a6b1b7354abf6d3af48228",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-10-01T15:18:20.655967+00:00",
+      "last_processed": "2026-12-04T08:48:07.562402+00:00",
       "kind": "team",
       "submitted_by": "Fabio Giglietto",
       "assign_fp": "450bac856baeb52482de892d1baf73e3e25b653d60573a76b7785e698b80c6c6"
@@ -2927,7 +2927,7 @@
       "content_hash": "58a2aff4d2508c431b1d92ded5c5d151fcdf865fb59dc8ef8dd47885b3d7f125",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-06-29T14:17:49.081164+00:00",
+      "last_processed": "2026-12-04T08:49:05.747261+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb",
       "assign_fp": "8443f615a3119b360a12a780ad2a41b901bdd03424be142c599757299ca9492a"
@@ -2944,7 +2944,7 @@
       "content_hash": "2f3f89a2844bf3d10e416af6f02afc25da257db02bd4f0a516e17302e893b051",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-10-01T15:18:01.260465+00:00",
+      "last_processed": "2026-12-04T08:50:14.230002+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb",
       "assign_fp": "2c503ed7417fb0bff03a1c0d4dd56d339dcc33b517e79046a918fffd1281b883"
@@ -2961,7 +2961,7 @@
       "content_hash": "8c408b1fc932b3dca6be0c3ebca282281b0c984cbe1fdc3e2bf5eb3ec3ebabed",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-06-29T16:41:12.830879+00:00",
+      "last_processed": "2026-12-04T08:50:45.327705+00:00",
       "kind": "team",
       "submitted_by": "Fabio Giglietto",
       "assign_fp": "0eeadd4588b42bd42ba1f8add6f0660a76994974c0706757f9f99dc4a069694e"
@@ -2994,7 +2994,7 @@
       "content_hash": "d35796894452dd135cb476263b6c839d3d01c0ee7ca0468f23463e23d5763eb3",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-10-01T15:17:39.915130+00:00",
+      "last_processed": "2026-12-04T08:51:44.454568+00:00",
       "kind": "team",
       "submitted_by": "Massimo Terenzi",
       "assign_fp": "9d1a263eb6a53f5b2cca3134a591f2a84e4b46efbcb8a73eedc21a504e021557"
@@ -3075,7 +3075,7 @@
       "content_hash": "1e5609cc6269f188e68344f2660882f075f3e4d6850724a163e43fdd8f97d99f",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-08T08:53:32.104999+00:00",
+      "last_processed": "2026-12-04T08:53:06.801285+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb",
       "assign_fp": "92ce000a4f840ce3652bd67848797256c9d7456e612455f46f6dd8d3e580cfe1"
@@ -3123,7 +3123,7 @@
       "content_hash": "3429defbf4dc88c251b5d20d377176a01961e08431b8768251c4e39c6a5cc284",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-07-03T12:18:03.670225+00:00",
+      "last_processed": "2026-12-04T08:53:49.832827+00:00",
       "kind": "team",
       "submitted_by": "Massimo Terenzi",
       "assign_fp": "070884370d1133189cd2a24deb836561df90ba4ee86a5c543a6843d1533b7445"
@@ -3203,7 +3203,7 @@
       "content_hash": "3f320b1dd94c4db75d1af30a18499dcdbf54e22d9320b3df2945b6d889596dbf",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-07-08T13:09:23.989826+00:00",
+      "last_processed": "2026-12-04T08:54:35.650605+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb",
       "assign_fp": "4270511baf98bbb6bd164503e479d6245bad777b7cc3a374bc2c1633f6c3fcee"
@@ -3220,7 +3220,7 @@
       "content_hash": "45e88536f4511e2e48ea5818ac5b4bdd833490fb81920d069641c7c86cb4fbea",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-07-08T13:09:55.172956+00:00",
+      "last_processed": "2026-12-04T08:55:25.700156+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb",
       "assign_fp": "e3d06c18a0a2ffd102df69c4f368f1e5c041c5ef07d48efa9b1cd0769b946e03"
@@ -3234,7 +3234,7 @@
       "content_hash": "f26065fd6e60dfdee943404714db3f8f54b8ae55e7240e857c23628697236c6c",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-01T15:26:04.012891+00:00",
+      "last_processed": "2026-12-04T08:56:17.663584+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti",
       "assign_fp": "68d9921afd7f6a4e022417e9db550016b48721cc3891baca436502a11b79480d"
@@ -3251,7 +3251,7 @@
       "content_hash": "b6ddc9a8cb58d8372adcdc79603cc1717d2aa3c78ef478aadda4258290ff1b63",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-07-08T13:12:14.108031+00:00",
+      "last_processed": "2026-12-04T08:57:11.659942+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti",
       "assign_fp": "4c1e468349248092f0c20adca7e7ac03f1d18b7498c1d367caa11d6ac6ab20cf"
@@ -3268,7 +3268,7 @@
       "content_hash": "f779c96bbdd4969b8b2e90a0709cd3e96f2d1e09d3b0e1179aa82da8ad14fbc7",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-10T09:06:38.076183+00:00",
+      "last_processed": "2026-12-04T08:58:18.140959+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti",
       "assign_fp": "81a4a5f891acfd9a6426f9b3448299096166a45d423769b4adcce4058ea2f005"
@@ -3285,7 +3285,7 @@
       "content_hash": "0dd5c53333f66cc3790889f73df02f5a2af6a18e55dd7671921cd6a9772e8129",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-10T09:06:57.248805+00:00",
+      "last_processed": "2026-12-04T08:59:30.662213+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti",
       "assign_fp": "57f24072a83e026483322a3bc5676702e67fd9a5cafea75dd54fc3f9b818cbf2"
@@ -3302,7 +3302,7 @@
       "content_hash": "1aa20477e31412b458c1cfc774bbd938b47a00b81fe053ea4c6c64e96499ea64",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-07-08T13:14:01.537795+00:00",
+      "last_processed": "2026-12-04T09:00:27.185629+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti",
       "assign_fp": "5ad43af3d0291075777964ba1228a6ba01778a8a2ea98f646562ca7bcdaea8bd"
@@ -3347,7 +3347,7 @@
       "content_hash": "d7debc3b242edb51c75b20f488359193de088b21a44faeb569cebd37a0993675",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-10T09:06:17.109890+00:00",
+      "last_processed": "2026-12-04T09:02:31.186948+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -3363,7 +3363,7 @@
       "content_hash": "5523af1665b6eb0da19ef9c7c5067dc940b2f6f703031bb99cdc4c89e2c07a53",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-02T16:28:28.257364+00:00",
+      "last_processed": "2026-12-04T09:03:16.426707+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -3379,7 +3379,7 @@
       "content_hash": "006b6cc02554e075d57ab868bf175af107a04bb36203b7c84c557918efab3c78",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-02T16:27:45.993778+00:00",
+      "last_processed": "2026-12-04T09:04:25.607931+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -3396,7 +3396,7 @@
       "content_hash": "6ba38c4aa8317acbbf2680df1135bddcca8ea6a68fb6236b36113fe5421f4344",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-02T16:27:03.441569+00:00",
+      "last_processed": "2026-12-04T09:05:26.959052+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti"
     },
@@ -3428,7 +3428,7 @@
       "content_hash": "9e0161260e2351eaf605bddc2e4d53aa2853e102ca3d8d29753326ac7f966aa8",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-09-10T09:06:00.882485+00:00",
+      "last_processed": "2026-12-04T09:06:27.294498+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -3445,7 +3445,7 @@
       "content_hash": "c41b364667afdd0b0a931b457d3a79762f89a7465f59c3040266e5e9272fb515",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-07-09T15:43:15.456917+00:00",
+      "last_processed": "2026-12-04T09:07:26.763942+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },

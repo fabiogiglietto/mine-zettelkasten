@@ -1,36 +1,125 @@
 {
-  "abstract": "This report analyzes organic and paid political communication on Facebook, Instagram, and Twitter during the six weeks leading up to the 2021 German federal election (August 16 – September 26, 2021). Drawing on advertising data, engagement metrics, and network analysis, it documents parties' Facebook ad spending and targeting, the organic engagement they achieved, and the activity of coordinated networks of pages and groups spreading political and anti-establishment content. The study also highlights persistent limitations in platform data access that constrain the detection of microtargeting, bots, and more concealed coordination strategies.",
+  "abstract": "This report analyzes organic and paid social media communication by German political parties, candidates, and other users in the six weeks before the September 2021 German federal election. Using data from Facebook, Instagram, and Twitter, it documents Facebook advertising investment and targeting, organic engagement, and coordinated networks of pages and groups spreading political and anti-establishment content. It finds that Die Grünen led advertising spending while the AfD dominated Facebook engagement, and that large coordinated anti-establishment networks amplified misinformation, though limited data access constrained firm conclusions about microtargeting and inauthentic activity.",
   "key_claims": [
-    "In contrast to the 2019 European election, Die Grünen led Facebook advertising spending in 2021 (rather than the CDU), but the FDP achieved the most ad impressions by running many cheaper ads.",
-    "The AfD once again reached exceptionally high organic engagement on Facebook despite spending comparatively little on advertising, while Die Grünen led engagement on Twitter and Instagram.",
-    "Evidence of microtargeting (ads shown exclusively to women or young people) exists but is modest in scale and inconclusive, largely because platform data is too coarse to detect fine-grained targeting.",
-    "Large coordinated networks of Facebook pages and groups used Coordinated Link Sharing Behavior to amplify anti-establishment, anti-lockdown, anti-COVID19, and far-right content, and were significantly more likely to spread misinformation.",
-    "Platform data-access limitations fundamentally restrict independent researchers' ability to detect microtargeting, bot activity, and sophisticated coordination strategies."
+    "Die Grünen, rather than the CDU as in 2019, led Facebook advertising investment in 2021, while the AfD again achieved exceptionally high Facebook engagement.",
+    "Large coordinated Facebook networks spread anti-establishment, anti-lockdown, and anti-COVID19 narratives alongside disinformation during the election period.",
+    "Evidence of microtargeting to women or young people existed but was marginal and not conclusively tailored content.",
+    "Coordinated behavior is significantly linked to the spread of misinformation domains flagged by fact-checkers."
   ],
   "methods": [
-    "Identified Facebook, Instagram, and Twitter accounts of the seven main parties (AfD, CDU, CSU, DIE LINKE, FDP, DIE GRÜNEN, SPD) and their direct/list candidates from official sources.",
-    "Compiled a list of 450 political keywords (updating GESIS election-monitoring lists) to collect posts via CrowdTangle and Twitter API v2 over six weeks (Aug 16 – Sep 26, 2021).",
-    "Collected advertisements via the Facebook Ad Library API, yielding a dataset of 4,561 party/candidate accounts, 281,830 accounts sharing political content, 668,032 Facebook posts, 129,317 Instagram posts, 20,703 Facebook ads, and 1,820,156 tweets.",
-    "Used the Gini coefficient to measure concentration/inequality in ad impressions across gender and age categories, then qualitatively coded 'extreme' (100%-targeted) ads for tailored content.",
-    "Applied the CooRnet R library (implementing the Actors-Behaviors-Content ABC framework) to detect Coordinated Link Sharing Behavior from ~1,850,000 URLs, flagging accounts sharing identical links within 20 seconds.",
-    "Incorporated a NewsGuard dataset of 18 domains tracked for spreading German election misinformation to map network-misinformation connections."
+    "The authors identified parties' and candidates' accounts and compiled 450 political keywords, collecting posts on Facebook, Instagram and Twitter from August 16 to September 26, 2021 via CrowdTangle and the Twitter API v2.",
+    "Advertisement data were collected through the Facebook Ad Library API, yielding 20,703 ads and over 475 million impressions from 622 funding entities.",
+    "Coordinated link sharing networks were detected using the CooRnet R library, which operationalizes the Actors-Behaviors-Content (ABC) framework to identify accounts repeatedly sharing the same content within very short time windows.",
+    "Microtargeting was explored using the Gini coefficient to measure concentration of ad impressions across gender and age categories, followed by manual coding of extreme-targeting ads.",
+    "A dataset of misinformation web domains tracked by NewsGuard during the German election informed the analysis of problematic content."
   ],
   "findings": [
-    "The seven main parties spent between roughly 2.45M and 4.19M EUR on Facebook ads (13,707 ads, over 413 million impressions from 233 funding entities connected to parties); spending correlated strongly with impressions (Pearson's r = 0.75) but with large variability.",
-    "FDP ran the most ads and achieved the most impressions despite lower overall spend and the lowest average spend per ad; most ads ran in Berlin and North Rhine-Westphalia.",
-    "Ad audiences skewed toward older men for the AfD and CDU, and toward women for Die Grünen; average Gini coefficients were 0.29 (gender) and 0.48 (age), with some ads targeted solely at women or 15-34 year-olds.",
-    "Only 66% of ads targeted at young people and 25% of ads targeted at women contained content clearly tailored to those groups.",
-    "On organic engagement, the AfD dominated Facebook (~6.4M interactions; its top three pages—Alice Weidel ~1.94M, official AfD ~1.67M, Martin Sichert ~500k—led engagement), while Die Grünen led Twitter engagement (~10.7M interactions) and Instagram interactions (~2.2M).",
-    "130 coordinated networks comprising 593 accounts (564 Facebook, 29 Instagram) were detected; most parties and some established publishers (e.g., Focus, Tag24) used coordinated link sharing.",
-    "The largest network was an anti-establishment one (130 entities, 3,765 coordinated shares, ~400,000 subscribers, over 3M interactions including 822,000 shares) that shared conspiracy, Reichsbürger, anti-vaccination, and far-right content, interconnected with AfD fan groups.",
-    "Coordinated entities were significantly more likely (+32%) to share misinformation domains; the anti-establishment network shared 14 of 18 NewsGuard-flagged domains, with Russia Today (de.rt.com) and epochtimes.de the most frequently shared."
+    "The FDP ran the most advertisements and reached the highest impressions despite spending less overall than Die Grünen and the CDU, and had the lowest average cost per ad.",
+    "The seven main parties spent between roughly 2.45 million and 4.19 million EUR on Facebook ads in the six-week period.",
+    "AfD ads reached more older males on average, while Die Grünen ads reached more females, consistent with 2019 findings.",
+    "Only 66% of ads targeted at young people and 25% of ads targeted at women actually contained content clearly tailored to those categories.",
+    "The AfD reached the highest Facebook engagement with about 6.4 million interactions, nearly five times the more active SPD and CDU accounts.",
+    "The researchers detected 130 coordinated networks comprising 593 accounts, mostly from Facebook.",
+    "The largest coordinated network was anti-establishment, with 130 entities, 3,765 coordinated shares, around 400,000 subscribers and over 3 million interactions.",
+    "The anti-establishment network shared 14 of the 18 misinformation domains flagged by NewsGuard, with Russia Today and epochtimes.de among the most shared."
   ],
   "contributions": [
-    "Provides an empirical, mixed-methods audit of paid and organic political communication across three platforms during the 2021 German federal election.",
-    "Extends and updates prior German microtargeting and AfD social-media research (Hegelich & Serrano) to the 2021 context, confirming continuities and noting shifts.",
-    "Applies and demonstrates the CooRnet/ABC-framework approach to detect Coordinated Link Sharing Behavior and its link to misinformation in a new national electoral context.",
-    "Documents concrete platform data-access limitations and argues for new forms of collaboration among researchers, regulators, and social media companies."
+    "Provides an empirical mapping of paid and organic political social media activity across three platforms ahead of the 2021 German federal election.",
+    "Documents the scale and content of coordinated link sharing networks and their association with misinformation in the German context.",
+    "Replicates and extends prior findings on AfD engagement and Die Grünen/AfD targeting patterns, and on coordinated behavior linked to misinformation from the Italian elections.",
+    "Highlights the inadequacy of currently available platform data (Facebook Ad Library) for studying microtargeting and inauthentic activity, arguing for improved researcher data access and collaboration."
   ],
-  "framing": "The study is positioned within research on political communication, computational social science, and disinformation studies, particularly literatures on microtargeting, coordinated inauthentic behavior, populist and far-right online campaigning, and the ABC (Actors-Behaviors-Content) framework. It frames social media electoral communication as a site of transparency and democratic concern shaped by platform affordances and constrained by limited data access.",
-  "pdf_source": "drive"
+  "limitations": [
+    "Lack of Facebook data on individual user activity prevented investigating bots used to cross-post content and inflate engagement.",
+    "Lack of data on Facebook comments prevented analysis of strategies designed to evade fact-checkers and platform moderation.",
+    "Lack of fine-grained advertising data limited microtargeting analysis to gender and age cases.",
+    "Facebook Ad Library data on spending and impressions are provided only as ranges, not exact values.",
+    "Impression demographics reflect both advertiser targeting and Facebook's optimization algorithm, so microtargeting strategies cannot be directly inferred."
+  ],
+  "framing": "The study situates itself within research on political communication, microtargeting, disinformation, and coordinated inauthentic behavior on social media during elections, drawing on the Actors-Behaviors-Content framework and prior work on populist and right-wing online campaigning. It frames these strategies as challenges to democratic transparency and trust, especially in the uncertain post-Merkel, COVID-19 pandemic electoral context.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
 }
