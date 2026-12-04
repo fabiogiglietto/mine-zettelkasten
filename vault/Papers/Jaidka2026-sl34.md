@@ -25,38 +25,38 @@ discovery_date: 2026-06-29T14:16:49.161905Z
 
 ## Summary
 
-This preregistered field experiment (September–December 2024) tests whether reducing the visibility of political elites in users' X feeds improves belief accuracy. The authors built a custom mobile X client, "Twilly," that let them manipulate consenting participants' live timelines while preserving their follow networks and ordinary scrolling experience (PDF p. 2). Participants were randomly assigned to a Control condition, **Elite Blocking** (hiding posts authored by political elites), or **Elite Scrubbing** (additionally removing posts that mention elites) — a design that separates elites-as-creators from the broader stream of elite-referential discourse (PDF p. 3). Both interventions reduced exposure to and resharing of low-credibility and highly partisan content, lowered misinformation susceptibility, and improved factual knowledge. The authors argue that elite visibility is a consequential, actionable content-moderation design lever, reframing misinformation as a problem of **exposure architecture** rather than individual belief or motivation (PDF p. 11).
+This preregistered field experiment (September–December 2024) tests whether reducing the visibility of political elites in users' X feeds improves belief accuracy. The authors built a custom mobile X client, "Twilly," that let them manipulate consenting participants' live timelines while preserving their follow networks and ordinary scrolling experience (p. 2). Participants were randomly assigned to a Control condition, **Elite Blocking** (hiding posts authored by political elites), or **Elite Scrubbing** (additionally removing posts that mention elites) — a design that separates elites-as-creators from the broader stream of elite-referential discourse (p. 3). Both interventions reduced exposure to and resharing of low-credibility and highly partisan content, lowered misinformation susceptibility, and improved factual knowledge. The authors argue that elite visibility is a consequential, actionable content-moderation design lever, reframing misinformation as a problem of **exposure architecture** rather than individual belief or motivation (p. 11).
 
 ## Key Contributions
 
-- Provides causal field-experimental evidence that reducing elite visibility, while holding follow networks fixed, lowers misinformation susceptibility and improves factual knowledge (PDF p. 2).
-- Distinguishes elite-as-creator exposure (blocking) from elite-referential discourse (scrubbing), isolating distinct exposure channels and showing that scrubbing adds leverage beyond blocking (PDF p. 4).
-- Reframes misinformation as a problem of exposure architecture and identifies elite visibility as an actionable design lever for platform moderation (PDF p. 11).
-- Demonstrates the feasibility of platform-independent field experiments that manipulate live feeds via a custom client without platform consent, amid restricted API access (PDF p. 11).
+- Provides causal field-experimental evidence that reducing elite visibility, while holding follow networks fixed, lowers misinformation susceptibility and improves factual knowledge (p. 2).
+- Distinguishes elite-as-creator exposure (blocking) from elite-referential discourse (scrubbing), isolating distinct exposure channels and showing that scrubbing adds leverage beyond blocking (p. 4).
+- Reframes misinformation as a problem of exposure architecture and identifies elite visibility as an actionable design lever for platform moderation (p. 11).
+- Demonstrates the feasibility of platform-independent field experiments that manipulate live feeds via a custom client without platform consent, amid restricted API access (p. 11).
 
 ## Methods
 
-A preregistered field experiment used the Twilly custom X client to mute elite accounts or elite-related keywords at the client level, invisible to the platform (PDF p. 3). Participants were recruited through CloudResearch in three phases over four weeks; eligibility required being a US citizen and an active X user, yielding a baseline sample of 1,214 (who installed the app) and an endline sample of 648 (PDF p. 11, PDF p. 13). Elites were defined as elected officials, content creators, and prominent public figures whose ideology was inferred from network affiliation and audience engagement, following prior classifications (PDF p. 13). Behavioral engagement was modeled with a linear regression predicting the mean proportion of political content consumed by engagement type — Viewed, Favorited, Retweeted, Clicked (PDF p. 14). Survey outcomes were estimated on pre–post difference scores using linear regression adjusting for demographic and cognitive covariates (PDF p. 15). Robustness was tested with instrumental-variable (2SLS) models using randomized assignment as an instrument for feed exposure to identify local average treatment effects among compliers (PDF p. 9).
+A preregistered field experiment used the Twilly custom X client to mute elite accounts or elite-related keywords at the client level, invisible to the platform (p. 3). Participants were recruited through CloudResearch in three phases over four weeks; eligibility required being a US citizen and an active X user, yielding a baseline sample of 1,214 (who installed the app) and an endline sample of 648 (p. 11, p. 13). Elites were defined as elected officials, content creators, and prominent public figures whose ideology was inferred from network affiliation and audience engagement, following prior classifications (p. 13). Behavioral engagement was modeled with a linear regression predicting the mean proportion of political content consumed by engagement type — Viewed, Favorited, Retweeted, Clicked (p. 14). Survey outcomes were estimated on pre–post difference scores using linear regression adjusting for demographic and cognitive covariates (p. 15). Robustness was tested with instrumental-variable (2SLS) models using randomized assignment as an instrument for feed exposure to identify local average treatment effects among compliers (p. 9).
 
 ## Findings
 
-- Both interventions substantially reduced overall feed volume (e.g., left-leaning daily tweets fell from 586 to 433 under Blocking and 350 under Scrubbing) while leaving the political-content share largely unchanged (PDF p. 6).
-- Treatment effects were concentrated in first-degree exposure (posts from followed accounts) rather than second-degree exposure via linked domains (PDF p. 6).
-- Elite Scrubbing produced larger reductions in low-credibility exposure from followed accounts than Elite Blocking (a 3.2 percentage-point difference), consistent with a role for elite-referential amplification (PDF p. 6).
-- Viewed low-credibility tweets fell by 5.92 pp under Elite Blocking and 5.75 pp under Elite Scrubbing (PDF p. 6).
-- Reductions were far larger for partisan content: viewed partisan tweets fell by about 13.68 and 14.02 pp, and retweeting of partisan content dropped by roughly 20 pp (PDF p. 7).
-- Both interventions increased factual knowledge: Elite Blocking raised international news knowledge by 0.479 SD and national news knowledge by 0.282 SD (PDF p. 8).
-- Misinformation susceptibility declined across formats, with the largest effects for multimodal misinformation (about −0.655 to −0.679 SD) (PDF p. 9).
-- Neither intervention significantly affected affective polarization, political attitudes, institutional trust, media trust, or news avoidance (PDF p. 9).
-- Participant awareness of the feed modifications was low across all conditions (PDF p. 14).
+- Both interventions substantially reduced overall feed volume (e.g., left-leaning daily tweets fell from 586 to 433 under Blocking and 350 under Scrubbing) while leaving the political-content share largely unchanged (p. 6).
+- Treatment effects were concentrated in first-degree exposure (posts from followed accounts) rather than second-degree exposure via linked domains (p. 6).
+- Elite Scrubbing produced larger reductions in low-credibility exposure from followed accounts than Elite Blocking (a 3.2 percentage-point difference), consistent with a role for elite-referential amplification (p. 6).
+- Viewed low-credibility tweets fell by 5.92 pp under Elite Blocking and 5.75 pp under Elite Scrubbing (p. 6).
+- Reductions were far larger for partisan content: viewed partisan tweets fell by about 13.68 and 14.02 pp, and retweeting of partisan content dropped by roughly 20 pp (p. 7).
+- Both interventions increased factual knowledge: Elite Blocking raised international news knowledge by 0.479 SD and national news knowledge by 0.282 SD (p. 8).
+- Misinformation susceptibility declined across formats, with the largest effects for multimodal misinformation (about −0.655 to −0.679 SD) (p. 9).
+- Neither intervention significantly affected affective polarization, political attitudes, institutional trust, media trust, or news avoidance (p. 9).
+- Participant awareness of the feed modifications was low across all conditions (p. 14).
 
 ## Limitations
 
-- The intervention targeted a specific set of elite accounts and keywords, not the full universe of politically salient actors and narratives (PDF p. 11).
-- Compliance was incomplete, so treatment effects are conservative estimates (PDF p. 11).
-- The study captures only short-run behavioral responses; longer-term user or platform adaptation remains uncertain (PDF p. 11).
-- Filtering operated at the client level, so the study cannot speak directly to how platform-side ranking or moderation policies would produce these effects (PDF p. 11).
-- The sample skewed younger and leaned Democratic, and the two elite-suppression arms were not recruited contemporaneously with the full control sample (PDF p. 11, PDF p. 13).
+- The intervention targeted a specific set of elite accounts and keywords, not the full universe of politically salient actors and narratives (p. 11).
+- Compliance was incomplete, so treatment effects are conservative estimates (p. 11).
+- The study captures only short-run behavioral responses; longer-term user or platform adaptation remains uncertain (p. 11).
+- Filtering operated at the client level, so the study cannot speak directly to how platform-side ranking or moderation policies would produce these effects (p. 11).
+- The sample skewed younger and leaned Democratic, and the two elite-suppression arms were not recruited contemporaneously with the full control sample (p. 11, p. 13).
 
 ## Connections
 

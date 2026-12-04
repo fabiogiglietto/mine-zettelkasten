@@ -25,29 +25,29 @@ discovery_date: 2026-06-29T16:39:38.251511Z
 
 ## Summary
 
-This *Nature* editorial argues that researchers who study polarization and social division have a responsibility not just to document these phenomena but to actively apply their skills to counter them. It observes that societies are becoming more divided, with rising conflict and threats of political violence linked to harmful behavioural shifts such as reduced intergroup contact and increasingly negative perceptions of others (PDF p. 1). The piece builds its case around recent findings that ideological polarization softens when policies are framed in personal or local ("proximate") terms rather than generic ideological ones, and it calls for more and better-tested interventions, with scientists working alongside policymakers and communities.
+This *Nature* editorial argues that researchers who study polarization and social division have a responsibility not just to document these phenomena but to actively apply their skills to counter them. It observes that societies are becoming more divided, with rising conflict and threats of political violence linked to harmful behavioural shifts such as reduced intergroup contact and increasingly negative perceptions of others (p. 1). The piece builds its case around recent findings that ideological polarization softens when policies are framed in personal or local ("proximate") terms rather than generic ideological ones, and it calls for more and better-tested interventions, with scientists working alongside policymakers and communities.
 
 ## Key Contributions
 
-- Synthesizes recent research showing that proximate or personal framing of policies can soften ideological polarization (PDF p. 1).
-- Advances the normative argument that scientists who study polarization should actively use their skills to unite communities and advise policymakers (PDF p. 1).
-- Highlights the need to evaluate interventions across different settings and to study how to engage people with divisive issues, especially when divisions are aggravated by political actors (PDF p. 1).
+- Synthesizes recent research showing that proximate or personal framing of policies can soften ideological polarization (p. 1).
+- Advances the normative argument that scientists who study polarization should actively use their skills to unite communities and advise policymakers (p. 1).
+- Highlights the need to evaluate interventions across different settings and to study how to engage people with divisive issues, especially when divisions are aggravated by political actors (p. 1).
 
 ## Methods
 
-As an editorial, the piece synthesizes existing work rather than presenting new data. It draws principally on a large-scale survey by Jack Lucas and colleagues of 4,000 Canadian respondents who identified as liberal or conservative, who were asked about local policies (e.g. car-free zones, security cameras) framed either generically or in personal, "proximate" terms (PDF p. 1). It also references sociologist Anna Zhelnina's 2022 case studies of Moscow residents who identify as pro- or anti-government (PDF p. 1).
+As an editorial, the piece synthesizes existing work rather than presenting new data. It draws principally on a large-scale survey by Jack Lucas and colleagues of 4,000 Canadian respondents who identified as liberal or conservative, who were asked about local policies (e.g. car-free zones, security cameras) framed either generically or in personal, "proximate" terms (p. 1). It also references sociologist Anna Zhelnina's 2022 case studies of Moscow residents who identify as pro- or anti-government (p. 1).
 
 ## Findings
 
-- When policies were framed generically, respondents answered largely in line with their ideological positions (PDF p. 1).
-- When the same policies were framed personally, responses became less predictable — some self-identified liberals did not oppose security cameras, and some conservatives supported facilities for immigrants (PDF p. 1).
-- In Moscow, residents facing the demolition of their Soviet-era buildings set aside political differences to campaign jointly against relocation, "toning down" their politics to succeed — illustrating the fluidity of political stances (PDF p. 1).
+- When policies were framed generically, respondents answered largely in line with their ideological positions (p. 1).
+- When the same policies were framed personally, responses became less predictable — some self-identified liberals did not oppose security cameras, and some conservatives supported facilities for immigrants (p. 1).
+- In Moscow, residents facing the demolition of their Soviet-era buildings set aside political differences to campaign jointly against relocation, "toning down" their politics to succeed — illustrating the fluidity of political stances (p. 1).
 
 ## Limitations
 
-- What people say they might do in a specific situation may differ from their actual behaviour (PDF p. 1).
-- Measures effective in one place and time need evaluation in other settings (PDF p. 1).
-- Studies on reducing polarization are in their infancy, and no single approach is sufficient on its own (PDF p. 1).
+- What people say they might do in a specific situation may differ from their actual behaviour (p. 1).
+- Measures effective in one place and time need evaluation in other settings (p. 1).
+- Studies on reducing polarization are in their infancy, and no single approach is sufficient on its own (p. 1).
 
 ## Connections
 
