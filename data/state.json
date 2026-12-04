@@ -1592,9 +1592,9 @@
         "cross-national-election-studies"
       ],
       "pdf_source": "abstract_only",
-      "content_hash": "c7a1c58652b9abd415b1f9f4491c609af9edf48104bd72bea16fed603c6a57c2",
+      "content_hash": "aa1662d582684f87fccc1b119d311c9a385d5edfd36025787f2c2bf932dad91a",
       "podcast_linked": false,
-      "last_processed": "2026-11-08T09:30:48.154324+00:00",
+      "last_processed": "2026-12-04T01:54:04.851845+00:00",
       "assign_fp": "abcc422009a0d70567413aba4292a74bc00de9295f4acdd3de406cc380b597c3"
     },
     "bibtex:Waight2025-al": {
@@ -3618,11 +3618,11 @@
       "doi": "",
       "title": "Toward an integrated and globally equitable understanding of political polarization",
       "pdf_source": "abstract_only",
-      "content_hash": "9881bfaa3b3fb9edca7e29091a07500cfef9c1481d58002c0773c115ab00d46e",
+      "content_hash": "bc4871b1482d4dece3cd9d02feaee25ee46cf3a2616e1240d111f1c236d5d088",
       "podcast_linked": false,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-07-24T11:18:56.423333+00:00"
+      "last_processed": "2026-12-04T01:54:15.957601+00:00"
     },
     "bibtex:Wack2026-bt": {
       "note_path": "Papers/Wack2026-bt.md",
@@ -5657,10 +5657,45 @@
       "social_pending": true,
       "last_processed": "2026-12-03T04:31:00.637071+00:00",
       "supersedes": "noauthor_undated-yy"
+    },
+    "bibtex:Osman2026-slc6": {
+      "note_path": "Papers/Osman2026-slc6.md",
+      "topics": [
+        "llms-in-content-analysis",
+        "ai-social-theory-trust"
+      ],
+      "assign_fp": "ee683b58c3bba60892e3e8d4afcbb044d37dba5ae39454416d279a08aa073587",
+      "doi": "",
+      "title": "Whose Side Are You On? A Framework and Benchmark for Assessing LLM Political Stances through Politicians Social Media Posts",
+      "pdf_source": "drive",
+      "content_hash": "57f7a6f24118d03f7443df0467eae33da04ca598d4e63cfa1b586efd7305e455",
+      "podcast_linked": false,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-04T01:53:36.737729+00:00",
+      "kind": "team",
+      "submitted_by": "GiadaM. / Uniurb"
+    },
+    "bibtex:Bastos2026-qs": {
+      "note_path": "Papers/Bastos2026-qs.md",
+      "topics": [
+        "platform-data-access-governance",
+        "meta-science-of-misinformation-research"
+      ],
+      "assign_fp": "8e796b72b17c4c615eab6d1e724aa4eca42a5ee301ebd02362cf11d60d1e95e0",
+      "doi": "10.4324/9781003359524-28",
+      "title": "So Long Twitter, and Thanks for All the Tweets",
+      "pdf_source": "drive",
+      "content_hash": "fe66ef71ceef9f217c6ec0e14cbd972f77999d0f935ec9fbd38efbc6a8914a9c",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-04T01:53:55.288767+00:00"
     }
   },
   "last_full_cluster": "2026-11-30T15:19:45.205118+00:00",
-  "papers_since_cluster": 3,
+  "papers_since_cluster": 5,
   "register_signals_hash": "c327b21775e64aa7f8bb3ec53bf5ea949f6bcdd5c3537b9c7ca2311e96eeb776",
   "emergent_fp": "7ddcb4b0ff7b7990a4b2ad30fddf237713cf30f4ca2cf712d46c9d75cd08f924",
   "structure_fps": {

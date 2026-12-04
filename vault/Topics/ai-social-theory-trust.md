@@ -26,6 +26,7 @@ Papers that apply or extend social theory and communication-trust frameworks to 
 - [[Mattis2026-gu]]
 - [[Ng2026-og]]
 - [[Nguyen2026-vm]]
+- [[Osman2026-slc6]]
 - [[Ptz2024-sl20]]
 - [[Rauchfleisch2026-fa]]
 - [[Sbaraini-Fontes2026-cw]]

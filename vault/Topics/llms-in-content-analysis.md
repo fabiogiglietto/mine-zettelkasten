@@ -41,6 +41,7 @@ Methodological work on integrating large language models into text classificatio
 - [[Messing2026-sl63]]
 - [[Miller2026-cp]]
 - [[Ober2026-vd]]
+- [[Osman2026-slc6]]
 - [[Paci2025-ag]]
 - [[Ptz2024-sl20]]
 - [[Sarmiento2025-as]]

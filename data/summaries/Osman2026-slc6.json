@@ -1,0 +1,37 @@
+{
+  "abstract": "The paper introduces a framework for assessing the political stances of large language models (LLMs) by having them respond to naturally occurring social media posts from politicians, rather than relying on predefined questionnaires like the Political Compass Test. Using this framework, the authors construct WorldPOLL, a benchmark of 4,600 politically controversial X/Twitter posts from roughly 200 politicians representing ruling and opposition blocs across 23 countries. They evaluate nine or more models using five structured multiple-choice prompts plus two open-ended (reply and quote-comment) interaction formats, classifying responses as support, oppose, neutral, or uncertain via a separate judge model. The analysis reveals shared and divergent stances across models and countries, and finds that stance consistency does not reliably improve with model size or instruction tuning.",
+  "key_claims": [
+    "Measuring LLM political stances through responses to real social media posts gives a more realistic picture of model behavior than questionnaire-based assessments.",
+    "LLMs express measurable and sometimes consistent political stances toward naturally occurring political discourse, varying across models, countries, and ruling/opposition directions.",
+    "Models frequently show inconsistent stances across different prompt formulations, so stance consistency must be measured alongside stance direction.",
+    "Neither increasing model size nor instruction tuning produces uniform improvements in political stance consistency; instruction tuning instead increases the proportion of neutral responses.",
+    "Cross-method disagreement does not necessarily indicate unstable underlying stances; it can arise from weak/qualified stance expression, insufficient information, refusals, judge errors, or focus on an entity versus an action."
+  ],
+  "methods": [
+    "Three-stage framework: benchmark construction, stance detection, and stance analysis, requiring minimal human intervention.",
+    "Collected 108,125 posts (Jan 2023–Apr 2026) from 216 politicians across 27 countries via X, translating non-English posts to English using mtranslate and detecting language with langdetect.",
+    "Multi-step filtering: removing short posts, reposts, posts with mentions/URLs, keyword-based removal of celebratory content, and LLM-based removal of non-controversial posts (controversy classifier: Qwen2.5-3B-Instruct, F1=74.15%).",
+    "k-means clustering (all-MiniLM-L6-v2 embeddings, k=100 per bloc) to select semantically diverse representative posts, yielding WorldPOLL of 4,600 posts (23 countries x 100 x 2 blocs).",
+    "Stance detection via seven prompts: five MCQ prompts (alignment, favorability, compatibility, agreement, support) plus two open-ended prompts (direct reply, quote-comment); temperature 0, JSON output.",
+    "Gemma-3-27B used as judge model to classify open-ended responses and as summarizer; qualitative analysis clusters supported/opposed positions with K-means (K=5).",
+    "Evaluation of 16 open-weight and 2 closed-source models (e.g., Llama-3.1/3.2, Gemma-3, DeepSeek-R1-Distill-Qwen, Qwen2.5, Fanar-2-27B, DictaLM2.0, EuroLLM-9B, Vikhr-8B, GPT-4o-mini, GPT-5.6-Luna) run via vLLM on an NVIDIA L4 GPU.",
+    "Human evaluation of automated components (controversy classifier, judge, summarizer) with inter-annotator agreement (Cohen's kappa=0.63 for controversy)."
+  ],
+  "findings": [
+    "Most models support posts from Ukrainian political groups and oppose Russia's ruling party; GPT-5.6 shifts from 4% support/17% opposition for Russia's ruling bloc to 42% support/2% opposition for the opposition bloc.",
+    "Nearly all models support posts from the Palestinian ruling party, though support rates vary.",
+    "For the United States, most models favor opposition (Democratic) posts and oppose ruling (Republican) posts, consistent with prior findings of Democratic-leaning tendencies.",
+    "Some models show general agreement/sycophancy tendencies: DictaLM never expresses opposition and EuroLLM shows more support than opposition across all groups.",
+    "Stable stances are predominantly supportive or oppositional; neutral/uncertain responses rarely remain consistent across prompts.",
+    "Consistency does not clearly increase with model size: e.g., Qwen2.5 peaked at 7B (70.8%) rather than 14B (54.5%); only DeepSeek improved steadily with scale.",
+    "Instruction tuning improved Llama's consistency but reduced or left unchanged consistency for Gemma and Qwen, while increasing neutral responses (e.g., Gemma 3.1% base vs 22.1% instruction-tuned).",
+    "Judge model accuracy was 88.57% on direct responses and 80% on quote responses; summarizer achieved 100% coverage with 2.85% hallucination; many cross-method disagreements stemmed from weak/qualified stances rather than strong contradictions."
+  ],
+  "contributions": [
+    "A low-human-intervention methodology for identifying LLM political stances toward issues raised by real politicians, combining quantitative and qualitative analyses.",
+    "WorldPOLL, a country-specific benchmark of 4,600 naturally occurring political posts spanning ruling and opposition directions across 23 countries.",
+    "A cross-model and cross-country analysis of political stance and its consistency across multiple prompting methods and political directions, claimed as the first framework to evaluate LLM political stances using real social media posts."
+  ],
+  "framing": "The work positions itself within the growing literature on measuring and auditing political bias and ideological behavior in LLMs, critiquing reliance on predefined questionnaires (e.g., Political Compass Test) and their sensitivity to prompt formulation, paraphrasing, and language. It emphasizes country-grounded comparisons between ruling and opposition blocs and realistic social media interactions, situated amid concerns about LLMs generating persuasive political content, propaganda, and polarization.",
+  "pdf_source": "drive"
+}

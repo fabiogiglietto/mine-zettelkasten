@@ -17,6 +17,7 @@ Research on the infrastructure and politics of studying platforms: API access un
 - [[Bak-Coleman2025-pm]]
 - [[Bak-Coleman2026-mk]]
 - [[Bastos2025-ya]]
+- [[Bastos2026-qs]]
 - [[Bechmann2026-dr]]
 - [[Bouchaud2026-lr]]
 - [[Bruns2019-nr]]

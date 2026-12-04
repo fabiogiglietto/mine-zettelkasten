@@ -1,0 +1,33 @@
+{
+  "abstract": "This chapter reviews the historical contribution of Twitter to social science and political communication research before its 2023 rebranding as X under Elon Musk's ownership. It documents the platform's unusually open data-access regime—including its suite of public APIs and curated moderation datasets—and the body of scholarship (so-called 'Twitter studies') that this openness enabled. The chapter concludes by assessing how transferable these research approaches are to the restricted 'post-API' environment and argues that regulatory frameworks like the EU's Digital Services Act may partially restore scholarly data access.",
+  "key_claims": [
+    "Twitter's generous, transparent data-access policy—more than its user base alone—made it disproportionately influential and over-represented in social media research.",
+    "A distinct subfield of 'Twitter studies' emerged, characterized by single-country, single-issue, hashtag-focused research designs set against an 'online public sphere' backdrop.",
+    "Elon Musk's 2022 acquisition and the February 2023 termination of free API access ended Twitter's open-data era and severely constrained reproducible, scalable social science research.",
+    "The notion of a 'Post-API Age' is misleading; APIs remain essential to the social web, so the situation is better described as a 'post-research-API access age.'",
+    "Web scraping and alternative methods cannot substitute for APIs because of differences in volume, data type, fidelity, timeliness, platform filtering, and available metadata.",
+    "Regulatory interventions such as Article 40 of the Digital Services Act may establish a right to API-like access and purpose-built research APIs."
+  ],
+  "methods": [
+    "Historical and conceptual review of literature in political communication and internet research spanning 2006–2023.",
+    "Detailed technical documentation and comparison of Twitter's data-access endpoints: REST API, Search API, Streaming API (spritzer/gardenhose/firehose tiers), Academic API (v2), and Compliance API.",
+    "Review of Twitter-curated research databases, especially the Twitter Moderation Research Consortium (TMRC) and the Elections Integrity initiative.",
+    "Comparative discussion of successor platforms' data architectures: Mastodon (ActivityPub federation) and Bluesky (AT Protocol, firehose, Jetstream)."
+  ],
+  "findings": [
+    "Twitter's APIs each had distinct constraints: REST API limited to a user's 3,200 most recent tweets, Search API limited to ~7 days with incomplete indexing, and Streaming API offering near-real-time data capped at sampling thresholds (1%, 10%, 100%).",
+    "Shared tweet IDs ('snowflake') allowed dataset 'rehydration,' but deleted, modified, or orphaned data could not be recovered, undermining reproducibility.",
+    "The Compliance API—briefly available during COVID-19—provided a comprehensive, rolling record of removed/blocked/edited content and revealed tweet deletion (decay) rates exceeding 15% of the public stream.",
+    "The TMRC's final release included 115,474 unique accounts, millions of tweets, and over a terabyte of removed media linked to 57 influence operations across many countries, including large PRC (over 200,000 accounts), Russian, Iranian, and Venezuelan campaigns following the IRA model.",
+    "Both API and TMRC access were terminated after Musk's acquisition, which research associates with increased engagement for contentious posts and growth of right-leaning actors.",
+    "Successor platforms differ sharply: Mastodon restricts data by its federated design, while Bluesky offers a radically open but unfiltered firehose requiring researchers to self-host terabytes of daily data."
+  ],
+  "contributions": [
+    "Provides a consolidated historical and technical account of Twitter's data-access infrastructure and its role in shaping a generation of social media scholarship.",
+    "Offers a detailed catalogue and comparison of Twitter's APIs and curated research databases (TMRC, Elections Integrity) as a reference resource.",
+    "Refines the 'post-API age' concept into the more precise 'post-research-API access age.'",
+    "Assesses the transferability of Twitter research methods to successor platforms and situates data access within emerging regulatory frameworks like the DSA."
+  ],
+  "framing": "The chapter is positioned within political communication and internet/social media research, particularly debates over digital trace data, networked publics, and the 'APIcalypse' or data lockdown of platforms. It engages scholarship on connective action, hashtag activism, disinformation, and content moderation, while connecting these to current questions of platform accountability and regulated researcher data access.",
+  "pdf_source": "drive"
+}
