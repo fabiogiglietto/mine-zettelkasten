@@ -9,7 +9,7 @@ topics: [survey-measurement-validity, computational-political-media-influence]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/20563051261475920
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Oser2026-tr.mp3
 pdf_available: true
 discovery_date: 2026-12-04T21:52:41.243765Z
 ---
@@ -22,43 +22,48 @@ discovery_date: 2026-12-04T21:52:41.243765Z
 
 ## Summary
 
-This paper argues that a seemingly technical choice — how to operationally define a "political influencer" — is in fact a substantive theoretical commitment that shapes what any empirical study of political influence can find (p. 12). The authors survey the literature, distill it into four central dimensions of digital influence (audience size, elite connections/status, network importance, and audience engagement), and derive six concrete operational definitions. They then apply all six to a single high-quality panel of 597,815 registered U.S. voters matched to Twitter accounts during the 2020 presidential campaign. The central finding is that different definitions largely identify disjoint populations of influencers with distinct behavioral and audience characteristics, and that these upstream definitional choices cascade downstream to the demographics and partisanship of followers (p. 1). The paper positions itself as an answer to Riedl et al.'s call for definitional investigation and warns against the illusion of cumulative knowledge when separate literatures form around incomparable definitions.
+This paper argues that the empirical study of political influencers on social media suffers from a hidden methodological fault line: researchers operationalize the concept of "political influencer" in fundamentally incompatible ways, and these upstream choices determine what any study can find (p. 1). The authors identify six prevalent operational definitions grouped into four conceptual dimensions — audience size, elite connections/status, network importance, and audience engagement — and apply all six to a single panel of 597,815 registered U.S. voters on Twitter during the 2020 presidential campaign. They show that different definitions identify largely disjoint populations of influencers with distinct behavioral and demographic profiles, and that these definitional choices cascade downstream to shape the demographics and partisanship of the audiences each type of influencer reaches. The central claim is that political influence is a multidimensional phenomenon, and that choosing a definition is a substantive theoretical commitment rather than a neutral analytic prelude (p. 12).
 
 ## Key Contributions
 
-- Empirically demonstrates, on a single dataset, that six prevalent operational definitions of "political influencer" identify largely disjoint populations with limited overlap.
-- Synthesizes a fragmented cross-disciplinary literature into four central dimensions of influence and six concrete operationalizations (Following Micro+, Following Top, Elite Followers, Elite Lists, Network Importance, Engagement) (p. 4).
-- Shows that upstream definitional choices systematically shape the downstream demographic and partisan composition of audiences (p. 1).
-- Argues for a transparent, multidimensional framework for conceptualizing political influence, and offers practical guidance to match definitions to the conceptual dimension most relevant to a given study (p. 11).
+- Demonstrates empirically, with a single high-quality dataset, that six prevalent operational definitions of political influencer identify largely disjoint populations with limited overlap.
+- Synthesizes a fragmented literature into four central dimensions of influence (audience size, elite connections, network importance, engagement) and six concrete operationalizations (p. 3).
+- Shows that upstream definitional choices systematically shape downstream audience demographics and partisanship.
+- Argues for a transparent, multidimensional framework for conceptualizing political influence to avoid the illusion of cumulative knowledge across incomparable definitions.
+- Offers practical guidance that researchers should match operational definitions to the conceptual dimension most relevant to their work.
 
 ## Methods
 
-- The authors searched Web of Science for "political influencer*" through 18 May 2026 (110 records), supplemented by Google Scholar and snowball sampling, to identify common operational definitions (p. 4).
-- They synthesized the literature into four dimensions and six operational definitions, applied uniformly to one dataset (p. 5).
-- The data are a pre-existing panel of registered U.S. voters matched to Twitter accounts by cross-referencing names and locations from voter records with profiles; the panel is validated as broadly representative of U.S. voters on Twitter and verified as human individuals rather than bots or organizations (p. 6).
-- The candidate pool comprised 1,127,162 accounts active August–November 2020, meeting three lenient criteria: at least 1,000 followers, at least one political tweet in the Decahose, and followed by at least one of 597,815 active panelists (p. 7).
-- Political content was scored with a classifier trained and validated for the 2020 election (precision 88.8%, recall 80%); sociodemographics came from voter records and the vendor TargetSmart (p. 7, p. 13).
-- Cross-definition comparison used Kruskal–Wallis tests on political sharing, social media presence, and audience composition (p. 8).
+- Surveyed the literature via Web of Science ("political influencer*" through May 2026, 110 records), Google Scholar, and snowball sampling to extract common operational definitions (p. 4).
+- Synthesized findings into four dimensions, operationalized as six definitions: Following Micro+, Following Top, Elite Followers, Elite Lists, Network Importance, and Engagement (p. 5).
+- Applied all six definitions to a pre-existing panel of registered U.S. voters matched to Twitter accounts by cross-referencing voter-record names and locations with profiles (p. 6).
+- The candidate pool contained 1,127,162 accounts active August–November 2020 under lenient criteria: at least 1,000 followers, at least one political tweet in the Decahose, and followed by at least one panelist (p. 7).
+- Political content was classified with a classifier trained and validated for the 2020 election; sociodemographics came from voter records and the vendor TargetSmart (p. 7).
+- Cross-definition comparisons used Kruskal–Wallis tests on political sharing, social media presence, and audience composition (p. 8).
 
 ## Findings
 
-- The number of accounts captured varies by several orders of magnitude; elite-based definitions and Following Top yield small, selective groups while others identify much larger populations (p. 8).
-- Small-scale definitions are 80%–100% contained within larger ones but constitute only 0.6%–4% of the larger definitions' membership (p. 8).
-- Overlap between definitions of the same scale is below 40% most of the time and never exceeds 65.2%, indicating substantively different populations (p. 8).
-- Elite-connectivity, network-importance, and Following Top definitions surface users more consistently engaged in political discourse, whereas Following Micro+ captures a population with diffuse political engagement (p. 8).
-- The engagement-based definition shows a slightly bimodal distribution, capturing both politically active and popular-but-less-political accounts (p. 8).
-- Engagement-identified influencers post very frequently; elite-based definitions skew toward lower posting activity (p. 9).
+- The number of accounts captured varies by several orders of magnitude; elite-based and Following Top definitions yield small, selective groups, while others identify much larger populations (p. 8).
+- Small-scale definitions are largely contained within larger ones (80%–100% overlap) but constitute only 0.6%–4% of the larger definitions' members (p. 8).
+- Overlap between definitions of the same scale is usually below 40% and never exceeds 65.2%, indicating substantively different populations (p. 8).
+- Elite connectivity, network importance, and Following Top definitions identify users more consistently engaged in political discourse; Following Micro+ captures a population with diffuse political engagement (p. 8).
+- The engagement-based definition shows a bimodal distribution of political sharing, capturing both politically active and popular-but-less-political accounts (p. 8).
+- Engagement-defined influencers post very frequently, whereas elite-based definitions skew toward lower posting activity (p. 9).
 - Smaller, selective definitions (Elite Followers, Elite Lists, Following Top) concentrate at the upper end of the followers, network importance, and engagement distributions (p. 9).
-- Audience composition varies by definition: the median Network Importance influencer's audience averages ~50 years old versus ~7 years younger for the median Engagement influencer, and Republicans are consistently underrepresented across all definitions (p. 10).
+- Audience composition varies by definition: the median Network Importance influencer's audience averages about 50 years old versus roughly 7 years younger for the median Engagement influencer, and Republicans are consistently underrepresented across definitions (p. 10).
 - Engagement and Micro+ definitions exhibit the highest audience diversity across demographic and partisanship measures (p. 11).
 
 ## Limitations
 
-- Data are specific to Twitter in 2020; subsequent platform policy, demographic, and algorithmic changes may alter influence dynamics, and findings may not generalize to other platforms or later periods (p. 11).
-- Computational constraints and incomplete network data precluded methods requiring a full network snapshot, such as PageRank and k-core decomposition (p. 11).
-- Dimensions central to influencer theory — personalized communication, monetization, authenticity, and autonomy — are not captured by the dataset (p. 12).
-- Reliance on platform-available behavioral traces likely privileges measurable dimensions over qualitative ones like authenticity and monetization, a bias the paper notes has shaped the field's definitions generally (p. 12).
+- Data are specific to Twitter in 2020; later platform policy, demographic, and algorithmic changes may alter influence dynamics, limiting generalization to other platforms or periods.
+- Computational constraints and data availability precluded methods requiring complete network data, such as PageRank and k-core decomposition.
+- Dimensions central to influencer theory — personalized communication, monetization, authenticity, and autonomy — are not captured by the dataset.
+- Reliance on platform-available behavioral traces privileges measurable dimensions over qualitative ones like authenticity and monetization.
 
 ## Connections
 
-This paper is fundamentally a survey-measurement-validity contribution applied to computational political media: it shows that construct definition, not just measurement error, drives divergent conclusions, a concern that resonates with work on identifying and characterizing influential political accounts such as [[Barbera2015-fw]] and [[Barbera2015-je]], both of which it draws on for elite-connectivity and network approaches. Its emphasis on who counts as a consequential political actor and how audiences are composed connects it to studies of political information exposure and intermediaries like [[Bail2018-fk]] (used here as the archetype of the Elite Followers definition) and to broader debates on online influence measurement in works such as [[Votta2025-xz]] and [[Balluff2026-bv]].
+This paper is fundamentally a measurement-validity argument applied to computational political-media research, sitting at the intersection of both register topics. Its demonstration that definitional choices determine downstream empirical conclusions speaks to work on exposure and influence measurement such as [[Gonzalez-Bailon2024-rq]] and [[Allen2024-av]], and to studies of partisan audiences and network structure on Twitter like [[Barbera2015-fw]] and [[Barbera2015-je]]. Its extension of two-step-flow and opinion-leadership theory to the decentralized digital era connects it to broader debates about who shapes political discourse online.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Oser2026-tr.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
