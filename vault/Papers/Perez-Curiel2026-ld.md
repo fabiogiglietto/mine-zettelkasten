@@ -9,7 +9,7 @@ topics: [cross-national-election-studies, information-disorder-disinformation]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1016/j.ssaho.2026.103611
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Perez-Curiel2026-ld.mp3
 pdf_available: true
 discovery_date: 2026-09-27T17:35:50.397412Z
 ---
@@ -22,36 +22,40 @@ discovery_date: 2026-09-27T17:35:50.397412Z
 
 ## Summary
 
-This paper examines how five of Europe's most-voted far-right populist parties — Alternative für Deutschland (AfD), Vox, Rassemblement National (RN), Prawo i Sprawiedliwość (PiS), and Fratelli d'Italia (FdI) — used AI-generated multimedia content on Instagram and X during the 2024 European Parliament election campaign. Drawing on a corpus of 1439 posts and a mixed quantitative–qualitative content analysis, the authors identify 41 AI-generated items and dissect their thematic, emotional, strategic, and engagement dimensions (p. 1). Their central argument, grounded in the literatures on far-right cyberpopulism and technopolitics (Mudde, Wodak, Sini), is that generative AI functions not as a disruptive rupture but as a *technological amplifier* of pre-existing populist narratives centered on migration, identity, and leadership, embedding established antagonisms within highly shareable multimodal formats (p. 18).
+This paper investigates how five of Europe's most-voted far-right populist parties — Alternative für Deutschland (AfD), Vox, Rassemblement National (RN), Prawo i Sprawiedliwość (PiS) and Fratelli d'Italia (FdI) — deployed AI-generated multimedia content on Instagram and X during the 2024 European Parliament election campaign. Working from a corpus of 1,439 posts, the authors argue that generative AI functioned less as a disruptive novelty than as a **technological amplifier** of established populist narratives centred on migration, identity and leadership (p. 18). Synthetic content, though a small share of output, embedded familiar antagonisms in highly shareable multimodal formats and achieved higher engagement than non-AI material. The study is framed within literatures on cyberpopulism and technopolitics, treating AI as an intensification rather than a rupture of existing populist communication logics.
 
 ## Key Contributions
 
-- Provides one of the first large-scale comparative empirical analyses of AI-generated multimedia content in European far-right electoral campaigning.
+- One of the first large-scale comparative empirical analyses of AI-generated multimedia content in European far-right electoral campaigning.
 - Broadens empirical knowledge of far-right digital communication across both X and visually driven Instagram environments.
-- Advances the conceptualization of generative AI as a *structural amplifier* that embeds populist antagonisms within multimodal, highly shareable formats (p. 18).
+- Advances the conceptualization of generative AI as a **structural amplifier** that embeds populist antagonisms in multimodal, shareable formats.
 - Offers a replicable multi-tool AI-detection and cross-validation methodology for identifying synthetic political content.
 
 ## Methods
 
-The study combines quantitative–qualitative content analysis with discourse analysis of political communication (p. 9). The corpus comprises 1439 posts published on X and Instagram by AfD, RN, FdI, Vox, and PiS between 23 May and 9 June 2024 (p. 9). X posts were tracked daily via the Advanced Search function, while Instagram posts were collected manually due to lower posting frequency (p. 11). AI-generated content was identified using five detection tools — Winston AI, AI or Not, Isgen AI, Bitmind, and Deepware — at a 95% confidence threshold, with disagreements resolved through triangulation (explicit party disclosure plus contextual multimodal analysis) (p. 11). Data were processed in IBM SPSS v29 using descriptive statistics, frequency distributions, and contingency tables, with an intercoder reliability of 0.98 (Scott's Pi); engagement was estimated by segmenting reposts, likes, and saved posts into ordered intervals and applying midpoint estimation (p. 13).
+The authors combine quantitative and qualitative content analysis with discourse analysis (p. 9). The corpus comprises 1,439 posts published on X and Instagram by AfD, RN, FdI, Vox and PiS during the 23 May–9 June 2024 campaign (p. 9). X posts were tracked daily via Advanced Search, while Instagram posts were collected manually given lower posting frequency (p. 11). AI-generated content was identified using five detection tools (Winston AI, AI or Not, Isgen AI, Bitmind, Deepware) at a 95% confidence threshold, with disagreements resolved through triangulation (p. 11). Data were analysed in IBM SPSS v29 using descriptive statistics, frequency distributions and contingency tables, with intercoder reliability of 0.98 (Scott's Pi) (p. 13). Engagement was measured by segmenting reposts, likes and saved posts into ordered intervals and applying midpoint estimation (p. 13).
 
 ## Findings
 
-- Of 1439 posts, X concentrated 64% of publications and Instagram 36% (p. 14).
-- Only 41 posts (2.8% of the corpus) contained AI-generated elements; AfD produced 23 of them (56.1%) while FdI used none (p. 14).
-- Roughly 85% of AI-generated materials were videos, with no textual output reaching the AI-classification threshold (p. 14).
-- Migration dominated AI-generated content (19.5%), followed by youth, EU governance, gender/sexual education, and party propaganda; AfD alone produced seven of eight migration posts (p. 16).
-- Negative emotional frames prevailed — fear (31.7%), rage (22.0%), and anger (14.6%) together made up more than two-thirds of emotional cues (p. 16).
-- AI-generated posts averaged roughly 5174 interactions per publication versus 3287.73 for non-AI content, with the largest differential in reposts (p. 16).
-- AI-generated content served five communicative functions: threat framing, leadership promotion, delegitimization, patriotism/identity, and mixed strategies (p. 16).
+- X concentrated 64% of the 1,439 posts, Instagram 36% (p. 14).
+- Only 41 posts (2.8% of the corpus) contained AI-generated elements; AfD accounted for 23 of them (56.1%) and FdI used none (p. 14).
+- Around 85% of AI-generated materials were videos; no textual output reached the AI-classification threshold (p. 14).
+- Migration dominated AI-generated content (19.5%), followed by youth, EU governance, gender/sexual education and party propaganda — AfD produced seven of eight migration posts (p. 16).
+- Negative emotional frames prevailed: fear (31.7%), rage (22.0%) and anger (14.6%) together accounted for more than two thirds of emotional cues (p. 16).
+- AI-generated posts averaged roughly 5,174 interactions per publication versus 3,287.73 for non-AI content, with the largest differential in reposts (p. 16).
+- AI-generated content served five communicative functions: threat framing, leadership promotion, delegitimization, patriotism/identity and mixed strategies (p. 16).
 
 ## Limitations
 
-- The focus on five parties, two platforms, and a single campaign period limits generalizability to other contexts, platforms, and time frames (p. 20).
-- AI-detection tools are not infallible and remain subject to false positives and negatives, especially for highly edited or hybrid materials (p. 20).
-- The analysis addresses content production and engagement but does not assess causal effects on political attitudes or voting behavior (p. 20).
-- The study is exploratory and uses only descriptive statistics with no inferential tests, so observed differences are descriptive patterns rather than validated associations (p. 13).
+- The focus on five parties, two platforms and one campaign period limits generalizability to other contexts, platforms and time frames (p. 20).
+- AI-detection tools remain subject to false positives and negatives, especially for highly edited or hybrid materials (p. 20).
+- The analysis addresses production and engagement but does not assess causal effects on political attitudes or voting behaviour (p. 20).
+- The study is exploratory, using only descriptive statistics with no inferential tests, so observed differences are descriptive patterns rather than validated associations (p. 13).
 
 ## Connections
 
-This work sits at the junction of generative-AI manipulation research and electoral social media studies, complementing analyses of AI-generated visual and multimedia content in political contexts such as [[Achmann-Denkler2026-lx]] and studies of populist far-right digital communication like [[Topinka2026-hb]]. Its European electoral focus resonates with broader work on the EU information environment, including [[Gattermann2025-yx]].
+This paper speaks directly to work on AI-generated and synthetic media in political communication, notably [[Achmann-Denkler2026-lx]] on generative content in campaigning. It also connects to the broader far-right digital-mobilization literature such as [[Rothut2026-or]] and [[Rothut2026-wt]], and to studies of European electoral communication and the 2024 EU elections including [[Gattermann2025-yx]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Perez-Curiel2026-ld.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
