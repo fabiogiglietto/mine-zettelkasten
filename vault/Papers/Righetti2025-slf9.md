@@ -8,7 +8,7 @@ bibtex_key: Righetti2025-slf9
 kind: team
 submitted_by: "Nicola Righetti"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1783507450330309
-topics: [coordinated-inauthentic-behavior, cross-national-election-studies]
+topics: [coordinated-inauthentic-behavior, comparative-cross-national-elections]
 citation_count: 7
 open_access: true
 source_url: https://doi.org/10.1080/1369118x.2025.2470229

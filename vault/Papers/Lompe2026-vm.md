@@ -5,7 +5,7 @@ authors: ["Maria Lompe"]
 year: 2026
 doi: 10.1007/s10606-026-09557-1
 bibtex_key: Lompe2026-vm
-topics: [coordinated-inauthentic-behavior, platforms-audiences-and-online-communities]
+topics: [platforms-audiences-and-online-communities, coordinated-inauthentic-behavior]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1007/s10606-026-09557-1

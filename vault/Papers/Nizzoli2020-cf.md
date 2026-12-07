@@ -5,7 +5,7 @@ authors: ["Nizzoli, L", "Tardelli, S", "Avvenuti, M", "Cresci, S", "Tesconi, M"]
 year: 2020
 doi: 
 bibtex_key: Nizzoli2020-cf
-topics: [coordinated-inauthentic-behavior, cross-national-election-studies]
+topics: [coordinated-inauthentic-behavior, comparative-cross-national-elections]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Coordinated%20Behavior%20on%20Social%20Media%20in%202019%20UK%20General%20Election

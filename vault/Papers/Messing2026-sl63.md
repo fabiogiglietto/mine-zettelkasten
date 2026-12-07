@@ -8,7 +8,7 @@ bibtex_key: Messing2026-sl63
 kind: team
 submitted_by: "Nicola Righetti"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1795083659339679
-topics: [llms-in-content-analysis, survey-measurement-validity]
+topics: [computational-text-methods-llms, survey-measurement-validity]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2604.11581v8
@@ -59,4 +59,4 @@ A linear mixed-effects model decomposes pipeline output into item, prompt varian
 
 ## Connections
 
-This paper speaks most directly to work validating LLM-based measurement and the reliability of LLM annotation; its concerns about prompt sensitivity, judge choice, and distorted downstream inference connect to the broader [[survey-measurement-validity]] and [[llms-in-content-analysis]] conversations about treating LLM outputs as noisy instruments rather than ground truth. None of the listed topic papers is cited here as a specific methodological antecedent, so the strongest ties are thematic rather than to any single named work.
+This paper speaks most directly to work validating LLM-based measurement and the reliability of LLM annotation; its concerns about prompt sensitivity, judge choice, and distorted downstream inference connect to the broader [[survey-measurement-validity]] and llms-in-content-analysis conversations about treating LLM outputs as noisy instruments rather than ground truth. None of the listed topic papers is cited here as a specific methodological antecedent, so the strongest ties are thematic rather than to any single named work.

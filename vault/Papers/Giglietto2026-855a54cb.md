@@ -6,7 +6,7 @@ year: 2026
 doi: 10.5204/mcj.3257
 bibtex_key: Giglietto2026-855a54cb
 kind: own
-topics: [platform-data-access-governance, research-service-ai-expertise]
+topics: [platform-governance-data-access, information-disorder-conceptual-frameworks]
 citation_count: 2
 open_access: true
 source_url: https://doi.org/10.5204/mcj.3257

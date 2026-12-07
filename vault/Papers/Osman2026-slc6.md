@@ -8,7 +8,7 @@ bibtex_key: Osman2026-slc6
 kind: team
 submitted_by: "GiadaM. / Uniurb"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796311573586859
-topics: [llms-in-content-analysis, ai-social-theory-trust]
+topics: [computational-text-methods-llms, ai-social-theory-trust]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2611.34098v1

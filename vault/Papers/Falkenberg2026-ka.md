@@ -5,11 +5,11 @@ authors: ["Max Falkenberg", "Matteo Cinelli", "Alessandro Galeazzi", "Christophe
 year: 2026
 doi: 10.1038/s41467-026-76110-5
 bibtex_key: Falkenberg2026-ka
-topics: [meta-science-of-misinformation-research, political-polarization-partisanship]
+topics: [political-polarization-partisanship, comparative-cross-national-elections]
 citation_count: 1
 open_access: false
 source_url: https://doi.org/10.1038/s41467-026-76110-5
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Falkenberg2026-ka.mp3
 pdf_available: true
 discovery_date: 2026-07-24T11:18:11.171984Z
 ---
@@ -22,40 +22,44 @@ discovery_date: 2026-07-24T11:18:11.171984Z
 
 ## Summary
 
-This narrative review argues that political polarization research is distorted by a heavy U.S.-centric bias, with nearly half of all country-specific studies referencing the United States — undermining a globally relevant understanding of the phenomenon (p. 1). The authors synthesize cross-national evidence across ideological and affective polarization, institutional and socio-economic drivers, and the roles of news media, social media, and AI, taking care to distinguish findings that generalize internationally from those that are U.S.-specific outliers. They contend that studying polarization in disciplinary silos obscures the societal feedback loops that drive it, and that any coherent account must integrate the changed information ecosystem of the internet, social media, and AI (p. 2). The central worry is practical as well as conceptual: grounding anti-polarization interventions on unrepresentative U.S. evidence risks deploying unsuitable remedies elsewhere.
+This review argues that scholarship on political polarization is overwhelmingly built on U.S. evidence and lacks global equity, with nearly half of all country-specific studies referencing the United States (p. 1). The authors contend that several prominent U.S. findings are international outliers, which distorts normative understandings of what polarization is and how it should be addressed (p. 1). Synthesizing cross-national evidence on ideological and affective polarization, institutional and socio-economic drivers, and the roles of news media, social media, and AI, they distinguish patterns that generalize across countries from those unique to specific contexts. They further diagnose systemic and cultural barriers—data-access restrictions and misaligned academic incentives—and call for interdisciplinary, globally representative research so that anti-polarization interventions are not grounded on unsuitable evidence.
 
 ## Key Contributions
 
-- Documents and quantifies the geographic imbalance in polarization research, showing the U.S. dominates country-specific studies (p. 1).
-- Synthesizes which polarization findings generalize across countries and which are U.S.-specific outliers.
-- Integrates traditionally siloed streams — social-science survey research and computational social media research — into one interdisciplinary narrative (p. 2).
+- Documents and quantifies the geographic imbalance in polarization research, showing the United States dominates country-specific studies.
+- Synthesizes which findings generalize across countries and which are U.S.-specific outliers.
+- Integrates traditionally siloed streams—social-science survey research and computational social media research—into a single interdisciplinary narrative (p. 2).
 - Identifies systemic and cultural barriers to global equity, including data-access restrictions and misaligned academic incentives.
 - Offers concrete recommendations, such as mandating that U.S.-only studies declare their scope and producing polarization "consensus statements."
 
 ## Methods
 
-The paper is a narrative review built on a bibliometric dataset of academic papers using polarization-related terms, assembled to document the geographic skew of the literature (p. 2). The synthesis draws on comparative survey datasets covering many countries, including estimates spanning 53 countries and expert-based indices such as V-Dem (p. 4), to compare ideological and affective polarization, institutional and socio-economic factors, and the news/social media/AI ecosystem across national contexts.
+The paper is a narrative review synthesizing cross-national evidence across ideological and affective polarization, institutional and socio-economic factors, news media, social media, and AI (p. 2). The authors compile a bibliometric dataset of academic papers using polarization-related terms to document the geographic skew of the literature (p. 2). The review also draws on comparative survey datasets spanning many countries, including estimates from 53 countries and expert-based indices such as V-Dem (p. 4).
 
 ## Findings
 
-- Among the mass public, ideological polarization has not increased globally, contrasting with its documented rise in the United States (p. 3).
-- The U.S. sits mid-pack internationally on affective polarization; Turkey, Hungary, and Kenya show high levels, while the Philippines, Netherlands, Belgium, and Japan show low levels (p. 4).
+- Among the mass public, ideological polarization has not increased globally, contrasting with the documented increase in the United States (p. 3).
+- The United States sits in the middle of international rankings of affective polarization; Turkey, Hungary, and Kenya rank high, while the Philippines, Netherlands, Belgium, and Japan rank low (p. 4).
 - High affective polarization correlates with democratic backsliding across 53 countries, whereas high ideological polarization does not (p. 4).
-- Affective polarization tends to be higher in majoritarian systems and where income inequality and unemployment are high (p. 5).
-- Social cleavages like ethnic or religious differences do not inherently predict damaging polarization; they become polarizing through elite agency and divisive rhetoric (p. 5).
-- News is only a small slice of online activity — about 3.4% of visited URLs and under 3% of U.S. Facebook feeds (p. 6).
-- A large Meta Facebook field experiment found that reducing exposure to like-minded content did not measurably affect affective polarization or ideological extremity (p. 7).
-- Deactivating Facebook reduced polarization in the U.S. but increased it in Bosnia-Herzegovina, indicating country-dependent effects (p. 7).
-- LLMs can be highly effective for political persuasion but also for correcting misconceptions and reducing conspiracy beliefs; whether AI drives or mitigates polarization depends on use and cultural context, not an intrinsic property of the technology (p. 7).
+- Affective polarization tends to be higher in majoritarian political systems and where income inequality and unemployment are high (p. 5).
+- Social cleavages such as ethnic or religious differences do not inherently predict damaging polarization; they become polarizing through elite agency and divisive rhetoric (p. 5).
+- News is only a small share of online activity—just 3.4% of visited URLs and under 3% of U.S. Facebook feeds (p. 6).
+- The large Meta Facebook field experiment found that reducing exposure to like-minded content did not measurably affect affective polarization or ideological extremity (p. 7).
+- Deactivating Facebook reduced polarization in the U.S. but increased it in Bosnia-Herzegovina, showing country-dependent effects (p. 7).
+- Whether AI drives or mitigates polarization depends on use and cultural context, not an intrinsic property of the technology: LLMs can be highly effective for political persuasion but can also correct misconceptions and reduce conspiracy beliefs (p. 7).
 
 ## Limitations
 
-- The review is narrow in scope, centered on cross-national patterns in ideological and affective polarization and excluding many adjacent topics.
+- The review is narrow in scope, centering on cross-national patterns in ideological and affective polarization and excluding many adjacent topics.
 - Quantitative estimates of affective polarization remain unavailable for many countries, especially authoritarian states.
-- Expert-based measures such as V-Dem are subjective, open to confirmation bias, and may lag survey-based trends.
+- Expert-based measures such as V-Dem are subjective, open to confirmation bias, and may lag behind survey-based trends.
 - Causal evidence on media and digital drivers is limited and often U.S.-based, with unclear generalizability.
-- Data-access restrictions imposed by social media companies constrain feasible research.
+- Data-access restrictions imposed by social media companies constrain the research that can be conducted.
 
 ## Connections
 
-This paper's call for broader, context-sensitive study of polarization connects to depolarization intervention work that tests which messages reduce partisan animosity, such as [[Voelkel2026-lc]], and to debates over whether platform architecture amplifies division, as in [[Bakshy2015-rn]] and the Facebook experiment literature [[Guess2023-ai]], [[Nyhan2023-gb]], [[Gonzalez-Bailon2023-uy]]. Its meta-scientific critique of fragmented, geographically narrow evidence bases parallels similar reflexive concerns raised in misinformation research by [[Budak2024-ef]].
+This review's critique of U.S.-centric, disciplinarily siloed evidence resonates with meta-scientific concerns about the misinformation research field raised in [[Budak2024-ef]] and [[Bak-Coleman2025-pm]]. Its treatment of social media's limited and context-dependent polarization effects connects directly to the Meta/2020 Election studies it discusses—[[Guess2023-ai]], [[Nyhan2023-gb]], and [[Gonzalez-Bailon2023-uy]]—and to earlier echo-chamber and exposure work in [[Bakshy2015-rn]], [[Barbera2015-fw]], and [[Flaxman2016-lm]]. The discussion of affective polarization and persuasion builds on [[Iyengar2019-jj]], [[Bail2018-fk]], and [[Voelkel2026-lc]], while the AI-persuasion arguments relate to [[Pennycook2021-jq]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Falkenberg2026-ka.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

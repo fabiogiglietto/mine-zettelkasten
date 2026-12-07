@@ -1,59 +1,53 @@
 ---
 type: topic
-slug: cross-national-election-studies
+slug: comparative-cross-national-elections
 emergent: false
 ---
 
-# Cross-National Election & Campaign Studies
+# Comparative Cross-National Election Studies
 
-Comparative, collaborative studies (often with AoIR/DMRC partners) of social media dynamics during elections beyond Italy—Germany, Brazil, Australia, Latin America—tracking coordinated behavior, advertising, and polarized debate.
+Collaborative cross-country research comparing coordinated behaviour, political advertising, and partisan dynamics across election campaigns in Germany, Brazil, Latin America, and Australia.
 
 ## Papers
 
-- [[Achmann-Denkler2026-lx]]
-- [[Aharoni2026-sl6f]]
 - [[Allcott2025-jb]]
-- [[Appel2026-qr]]
-- [[Bastos2025-ol]]
 - [[Beacken2026-zb]]
-- [[Bosch2024-hj]]
 - [[Bouchafra2026-ts]]
 - [[Bouchaud2026-np]]
 - [[Chauchard2026-mq]]
 - [[Darius2026-xl]]
-- [[Eady2023-xg]]
+- [[Falkenberg2026-ka]]
 - [[Fenis2027-sv]]
 - [[Gaisbauer2025-by]]
 - [[Gattermann2025-yx]]
 - [[Gaw2025-ru]]
 - [[Gerard2025-br]]
-- [[Giglietto2012-32b6b551]]
-- [[Groebner2026-pc]]
+- [[Hallin2004-kg]]
 - [[Heft2021-ky]]
 - [[Humprecht2020-gd]]
+- [[Humprecht2025-ml]]
 - [[Inacio-da-Silva2026-zf]]
 - [[Iris2026-pg]]
 - [[Jovanovic-Harrington2026-ze]]
+- [[Jurg2025-ur]]
 - [[Kakavand2026-kt]]
 - [[Kalsnes2025-zb]]
 - [[Kansaon2025-id]]
+- [[Katzenbach2026-sl2e]]
 - [[Keller2019-nk]]
 - [[Kim2026-br]]
 - [[Kim2026-wg]]
 - [[Klinger2023-qu]]
+- [[Kulichkina2025-sl09]]
 - [[Kulichkina2026-zk]]
-- [[Kuznetsova2025-nu]]
 - [[Larsson2026-ga]]
-- [[Luceri2025-tr]]
-- [[Lukito2026-il]]
+- [[Lin2025-xp]]
 - [[Lukito2026-nb]]
 - [[Marino2026-slef]]
-- [[Mota2026-sl59]]
 - [[Nascimento2026-se]]
 - [[Nizzoli2020-cf]]
 - [[Oprea2025-lf]]
 - [[Perez-Curiel2026-ld]]
-- [[Philipp2026-tl]]
 - [[Richter2026-bt]]
 - [[Righetti2025-slf9]]
 - [[Rodarte2026-dk]]
@@ -62,21 +56,19 @@ Comparative, collaborative studies (often with AoIR/DMRC partners) of social med
 - [[Rossini2026-jn]]
 - [[Rossini2026-mj]]
 - [[Schulte2026-df]]
-- [[Schulz2026-ts]]
 - [[Slack1783507532-sl10]]
+- [[Slack1787858551-sl4d]]
 - [[Tjaden2026-sl8e]]
 - [[Tornberg2025-ir]]
-- [[Van_Erkel2026-mk]]
 - [[Ventura2025-sw]]
 - [[Ventura2026-yc]]
 - [[Wang2025-zy]]
-- [[Wang2026-ub]]
 - [[Zhu2026-tn]]
 
 ## All papers (Dataview)
 
 ```dataview
 LIST FROM "Papers"
-WHERE contains(topics, "cross-national-election-studies")
+WHERE contains(topics, "comparative-cross-national-elections")
 SORT discovery_date DESC
 ```

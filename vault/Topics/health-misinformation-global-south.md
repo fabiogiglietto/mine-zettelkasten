@@ -4,16 +4,24 @@ slug: health-misinformation-global-south
 emergent: false
 ---
 
-# Health Misinformation in Global-South Contexts
+# Health Misinformation in the Global South
 
-Gates Foundation-funded and related research mapping coordinated networks circulating problematic health information in India and Nigeria, and broader COVID-19 fact-checking and health-information ecosystem studies.
+Mapping of coordinated networks and problematic health-information ecosystems in India and Nigeria, extending Giglietto's coordinated-behaviour methodology from electoral contexts into public-health communication.
 
 ## Papers
 
+- [[Allen2024-av]]
 - [[Bollenbacher2026-vz]]
+- [[Ducci2022-10cb5d70]]
+- [[Efstratiou2026-ij]]
 - [[Giglietto2022-0e951ac5]]
 - [[Lyons2026-ca]]
+- [[Marino2023-9137f448]]
+- [[Rossini2026-mj]]
+- [[Scalco2026-bd]]
+- [[Slack1783507719-slc1]]
 - [[Song2025-yh]]
+- [[Ventura2025-sw]]
 - [[Wack2026-bt]]
 
 ## All papers (Dataview)

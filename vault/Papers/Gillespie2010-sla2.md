@@ -8,7 +8,7 @@ bibtex_key: Gillespie2010-sla2
 kind: team
 submitted_by: "GiadaM. / Uniurb"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1783507893641149
-topics: [platform-data-access-governance, ai-industry-imaginaries-and-discourse]
+topics: [platform-governance-data-access, information-disorder-conceptual-frameworks]
 citation_count: 2059
 open_access: false
 source_url: https://doi.org/10.1177/1461444809342738

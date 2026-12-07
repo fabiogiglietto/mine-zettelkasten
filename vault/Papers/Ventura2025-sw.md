@@ -5,7 +5,7 @@ authors: ["Tiago Ventura", "Rajeshwari Majumdar", "Jonathan Nagler", "Joshua A. 
 year: 2025
 doi: 10.1086/737172
 bibtex_key: Ventura2025-sw
-topics: [information-disorder-disinformation, cross-national-election-studies]
+topics: [comparative-cross-national-elections, health-misinformation-global-south]
 citation_count: 4
 open_access: false
 source_url: https://doi.org/10.1086/737172

@@ -5,7 +5,7 @@ authors: ["Andrew Chadwick"]
 year: 2013
 doi: 10.1093/acprof:oso/9780199759477.001.0001
 bibtex_key: Chadwick2013-ns
-topics: [political-polarization-partisanship, platforms-audiences-and-online-communities]
+topics: [information-disorder-conceptual-frameworks, platforms-audiences-and-online-communities]
 citation_count: 3145
 open_access: false
 source_url: https://doi.org/10.1093/acprof:oso/9780199759477.001.0001

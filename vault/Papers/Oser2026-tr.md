@@ -5,7 +5,7 @@ authors: ["Jennifer Oser", "John Wagner", "Nir Grinberg"]
 year: 2026
 doi: 10.1177/20563051261475920
 bibtex_key: Oser2026-tr
-topics: [survey-measurement-validity, computational-political-media-influence]
+topics: [political-polarization-partisanship, computational-political-media-influence]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/20563051261475920
