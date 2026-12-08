@@ -127,9 +127,9 @@
         "comparative-cross-national-elections"
       ],
       "pdf_source": "drive",
-      "content_hash": "e986458b0204112456cd40c8917f0f772d7ecf22a4412657e44c8c6bd9fac0f7",
-      "podcast_linked": false,
-      "last_processed": "2026-08-07T09:39:21.461153+00:00",
+      "content_hash": "5c9487ebe3d24125b0f12d76be5d714f277767c3b6a9299cda0af9e25586d5c7",
+      "podcast_linked": true,
+      "last_processed": "2026-12-08T11:55:29.588084+00:00",
       "assign_fp": "c1c969961c9c9d21a7daaf58543d5e75895fe1b83035ea6aefd384b3df73e219"
     },
     "bibtex:Achmann-Denkler2026-lx": {
@@ -926,9 +926,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "70e683b6e742dbb03ff9324cfe2b2ca9606e28f6514975b548025cfbcf33c96e",
+      "content_hash": "fb1658f48358b8911b5af7935cf2fdf2f299408446d2f77801c016404528f069",
       "podcast_linked": true,
-      "last_processed": "2026-05-17T10:31:30.257819+00:00",
+      "last_processed": "2026-12-08T11:55:48.950450+00:00",
       "assign_fp": "b931c65317abe287fc53bd2a224c95bf76e3d0c0221348a16588127639a1842f"
     },
     "bibtex:Di-Domenico2026-zq": {
@@ -1153,9 +1153,9 @@
         "computational-text-methods-llms"
       ],
       "pdf_source": "drive",
-      "content_hash": "e7899a39d78be3012945b1e61ae31b5dff18ab1b17dedfd59b716b204c702dc7",
+      "content_hash": "611baf5581b25b092a3ee4cc6412701b725286b0a97d47dd91658d878fab48a1",
       "podcast_linked": false,
-      "last_processed": "2026-09-26T15:34:31.519705+00:00",
+      "last_processed": "2026-12-08T11:56:07.425917+00:00",
       "assign_fp": "168710e872a30a06daa1dff56edb1d9cdab37f748a4099757af9f6bc6558b474"
     },
     "bibtex:Lin2025-xp": {
@@ -1249,9 +1249,9 @@
         "health-misinformation-global-south"
       ],
       "pdf_source": "drive",
-      "content_hash": "8182f4999eef60f2eae190e48243a8a6fb51b661b3835f34a9b41813978a12be",
+      "content_hash": "457550f9da4ca370662c3e07f075cf2439cd6da8d87755b4f6f5b12e4a6f7ce5",
       "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.261001+00:00",
+      "last_processed": "2026-12-08T11:56:27.126631+00:00",
       "assign_fp": "f94bd7885bfda897246a5a6746a6c188ed9c73fe208ee92a7fd510d32bc7e6d6"
     },
     "bibtex:Allen2025-ot": {
@@ -1417,9 +1417,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "14db5152919a931d32d0a8073404d39bcba6b36ce4605e1d876523ea5a0af5b5",
+      "content_hash": "ead76a3051d5775c95e562d2fd160bcdd3745640bfbf912a679620f5e95bf89f",
       "podcast_linked": false,
-      "last_processed": "2026-11-08T09:30:38.189762+00:00",
+      "last_processed": "2026-12-08T11:56:44.656582+00:00",
       "assign_fp": "881682a989b070092a29200d29c5dc8c654aac169e347b7bd0db69bbdca8d16f"
     },
     "bibtex:Fan2025-ut": {
@@ -2096,9 +2096,9 @@
         "political-polarization-partisanship"
       ],
       "pdf_source": "drive",
-      "content_hash": "7de49a8e7a6c77878878db11824295b2530d5241d8905674614a6fecdff494ac",
+      "content_hash": "933b77d780a067f43b69787667d87782103ec6ad1bfd46379b9efa5246c5e467",
       "podcast_linked": true,
-      "last_processed": "2026-06-21T15:55:06.895480+00:00",
+      "last_processed": "2026-12-08T11:57:01.996216+00:00",
       "assign_fp": "dfa500d5e16a6355e349e0bcd5629131cb3800f7b65d7072daafef5cf55e788f"
     },
     "bibtex:Gonzalez-Bailon2024-rq": {
@@ -2676,10 +2676,10 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "97dd3877f03503d3f8805512052897dbc8c46d01d580f04bb1cbc3b3c924c940",
-      "podcast_linked": false,
+      "content_hash": "47e123f6e880faa4dbbb14a0acbbe6dec648017b59c21098df5e3321f1ea11a4",
+      "podcast_linked": true,
       "slack_posted": true,
-      "last_processed": "2026-06-01T09:28:11.867238+00:00",
+      "last_processed": "2026-12-08T11:55:11.584036+00:00",
       "assign_fp": "4876b2fffb510c68f497e41e1f89b4cfdf73ea7c327856a24162139c8daacf1e"
     },
     "bibtex:de-Vreese2026-zx": {
@@ -3182,11 +3182,11 @@
       "doi": "10.1177/20539517251410064",
       "title": "Generative AI, propaganda, and digital authoritarianism: Comparative insights from six democratically weakened countries",
       "pdf_source": "drive",
-      "content_hash": "00ea701ecef353af6a38f037873401fdb4700456c30f8926bd9b9a688f19e24a",
-      "podcast_linked": false,
+      "content_hash": "be623c851ae13018a6775302facd155117a5d35d790a997ee0f7ea3f1346ea9e",
+      "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-07-08T06:32:07.551930+00:00",
+      "last_processed": "2026-12-08T11:54:54.069426+00:00",
       "assign_fp": "3c6a1c0e0333f671768b78eeaf3014d074c236873b3bef18a6167282de982bf1"
     },
     "bibtex:Karlsson2026-hd": {
@@ -5388,10 +5388,10 @@
       "doi": "10.14763/2020.4.1535",
       "title": "Towards platform observability",
       "pdf_source": "drive",
-      "content_hash": "a759973e4ed380b6c60ddd08776ba7ed3ba0b9dca03dbdbd585c7490fdaabc2a",
+      "content_hash": "cbe5e2963ab765610f99601e0aeddd8a4e2ab8ce1d542161e38b5830dbabecb6",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-04T10:18:24.110719+00:00",
+      "last_processed": "2026-12-08T11:54:36.361734+00:00",
       "kind": "team",
       "submitted_by": "Nicola Righetti"
     },
@@ -5750,10 +5750,27 @@
       "slack_pending": false,
       "social_pending": true,
       "last_processed": "2026-12-05T13:57:22.934829+00:00"
+    },
+    "bibtex:Hillygus2026-rd": {
+      "note_path": "Papers/Hillygus2026-rd.md",
+      "topics": [
+        "survey-measurement-validity",
+        "computational-text-methods-llms"
+      ],
+      "assign_fp": "198981762b7b150de72f75ea502247c410f3d78d09a91e1f98c28d11a958e278",
+      "doi": "10.1038/s41586-026-11396-5",
+      "title": "Artificial intelligence and the future of public opinion research",
+      "pdf_source": "abstract_only",
+      "content_hash": "3031b6d5fc89299adc401d7fe2f5df3b5317ade61f2cc54da9c2045ba705da55",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-08T11:54:19.568222+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 0,
+  "papers_since_cluster": 1,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {

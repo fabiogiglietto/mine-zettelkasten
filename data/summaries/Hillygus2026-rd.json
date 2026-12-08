@@ -1,0 +1,23 @@
+{
+  "abstract": "This paper examines how generative artificial intelligence is transforming survey research, the primary method for measuring public opinion. The authors argue that while generative AI represents an unusually rapid technological shift affecting every stage of the survey process, concerns that it will render surveys obsolete—particularly through AI-generated synthetic respondents replacing humans—reflect both genuine risks and opportunities. They situate AI within the longer history of survey research adapting to technological change.",
+  "key_claims": [
+    "Generative AI is rapidly transforming survey research in ways that touch every stage of the survey process.",
+    "Generative AI constitutes an unusually rapid shift compared to past technological changes in survey research.",
+    "Fears that surveys face extinction—especially from AI-generated synthetic respondents replacing human respondents—reflect genuine risks but should be weighed against opportunities.",
+    "Survey research has a track record of adapting to technological change, and AI is a continuation of this pattern."
+  ],
+  "methods": [
+    "Conceptual and analytical review of the role of AI across the stages of the survey research process (based on the abstract; full methodology not available)."
+  ],
+  "findings": [
+    "Generative AI's capacity to produce human-like language has prompted concerns about the viability of traditional surveys.",
+    "The use of AI-generated synthetic respondents in place of human respondents is a central concern raised about the future of the field."
+  ],
+  "contributions": [
+    "Frames the impact of generative AI on public opinion research within the broader history of survey methodology adapting to technological change.",
+    "Articulates both the risks and the opportunities AI poses for survey research."
+  ],
+  "limitations": [],
+  "framing": "The paper positions itself within survey methodology and public opinion research, framing generative AI as the latest in a series of technological disruptions the field has historically absorbed.",
+  "pdf_source": "abstract_only"
+}

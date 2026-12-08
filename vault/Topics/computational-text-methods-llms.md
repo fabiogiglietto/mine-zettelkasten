@@ -34,6 +34,7 @@ Methodological work applying and validating large language models, embeddings, a
 - [[Gardam2025-er]]
 - [[Giglietto2024-cbeb3f70]]
 - [[Gomez-Zara2026-as]]
+- [[Hillygus2026-rd]]
 - [[Hinck2026-yj]]
 - [[Hu2026-sl26]]
 - [[Iannucci2025-eg]]

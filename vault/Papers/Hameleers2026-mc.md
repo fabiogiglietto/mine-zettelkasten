@@ -1,13 +1,13 @@
 ---
 title: "Beyond textual disinformation: Comparing the effects of textual disinformation to AI-generated and video-based visual disinformation across different issues"
 aliases: ["Beyond textual disinformation: Comparing the effects of textual disinformation to AI-generated and video-based visual disinformation across different issues"]
-authors: ["Michael Hameleers", "Toni van der Meer"]
+authors: ["Michael Hameleers", "Toni G.L.A. van der Meer"]
 year: 2026
 doi: 10.1177/14614448251409208
 bibtex_key: Hameleers2026-mc
 topics: [generative-ai-disinformation, information-disorder-conceptual-frameworks]
-citation_count: 0
-open_access: false
+citation_count: 5
+open_access: true
 source_url: https://doi.org/10.1177/14614448251409208
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Hameleers2026-mc.mp3
 pdf_available: true
@@ -16,40 +16,44 @@ discovery_date: 2026-01-27T05:48:02.219127Z
 
 # Beyond textual disinformation: Comparing the effects of textual disinformation to AI-generated and video-based visual disinformation across different issues
 
-> Hameleers, M., & van der Meer, T. (2026). Beyond textual disinformation: Comparing the effects of textual disinformation to AI-generated and video-based visual disinformation across different issues. *New Media & Society*. https://doi.org/10.1177/14614448251409208
+> Hameleers, M., & van der Meer, T. G. (2026). Beyond textual disinformation: Comparing the effects of textual disinformation to AI-generated and video-based visual disinformation across different issues. *New Media & Society*. https://doi.org/10.1177/14614448251409208
 >
 > [View paper](https://doi.org/10.1177/14614448251409208)
 
 ## Summary
 
-This pre-registered experiment (N=982, U.S.) tests whether visual disinformation is more persuasive than textual disinformation, comparing three modalities — text, AI-generated still images, and decontextualized real videos — across two issues (the MH370 disappearance and the Russian invasion of Ukraine). Contrary to widespread assumptions that "seeing is believing" and that generative AI poses unprecedented persuasive threats, Hameleers and van der Meer find that visual disinformation does **not** uniformly outperform text. Only for the salient, polarized Ukraine issue did decontextualized video prove more credible and engaging than text, and AI-generated imagery rarely outperformed either. Fact-checks reduced credibility roughly equally across all modalities.
+This pre-registered experiment (N=982, United States) directly compares the persuasive effects of textual disinformation against two forms of visual disinformation — AI-generated still images and decontextualized (real-but-miscaptioned) videos — across two issues: the disappearance of flight MH370 and the Russian invasion of Ukraine. Against a common assumption that visuals universally outperform text ("seeing is believing"), the authors find that visual disinformation holds no blanket advantage in credibility, emotional arousal, or engagement. Only for the more salient and polarized Ukraine war did decontextualized video prove more credible and engaging than text, suggesting that the power of visual deception is context-bound and depends on the availability of plausible authentic footage to recontextualize. Fact-checks reduced credibility roughly equally across all modalities.
 
 ## Key Contributions
 
-- One of the first direct experimental comparisons of textual, AI-image, and decontextualized-video disinformation within a single design.
-- Empirically tempers alarmist narratives about generative AI by showing that low-tech video decontextualization can be more persuasive than AI-generated stills.
-- Identifies issue salience, polarization, and availability of plausible authentic footage as boundary conditions for visual disinformation effects.
-- Shows fact-checks work across modalities, suggesting correction strategies need not be modality-specific (though explaining visual deception techniques remains useful).
-- Clarifies moderating roles of conspiracy mentality, media distrust, and self-perceived media literacy.
+- One of the first direct experimental comparisons of textual, AI-generated still-image, and decontextualized video disinformation within a single design.
+- Shows that the effects of visual disinformation are contingent on issue salience, polarization, and the availability of plausible authentic footage for recontextualization.
+- Pushes back against alarmist narratives about generative AI by showing that low-tech video decontextualization can be more persuasive than AI-generated imagery.
+- Offers practical guidance for fact-checkers: corrections work across modalities, so modality-specific tools may be unnecessary, though explaining the context and technique behind visual deception matters.
+- Clarifies the moderating roles of conspiracy mentality, media distrust, and self-perceived media literacy across modalities.
 
 ## Methods
 
-Pre-registered between-subjects online experiment with a 3 (modality: text / AI image / decontextualized video) × 2 (correction vs. none) + 3 control design, with topic (MH370 vs. Ukraine) varied within-subjects in randomized order. N=982 U.S. adults from a Kantar opt-in panel (Dec 5–11, 2023). Stimuli were mocked-up news articles: a false missile-strike claim for MH370 and a fabricated Putin–Zelenskyy peace deal for Ukraine. DVs were credibility, engagement intentions, and discrete emotions on 7-point scales; moderators included media distrust, conspiracy mentality (Bruder et al.), and self-perceived media literacy. Analyses used ANOVAs, OLS regressions with interactions, and Wald coefficient comparisons.
+- Pre-registered between-subjects online experiment (AsPredicted #6MX_9VL): a 3 (modality: text vs. AI-generated image vs. decontextualized video) × 2 (correction present vs. absent) + 3 control design, with topic (MH370 vs. Ukraine) varied within-subjects in randomized order.
+- Sample of N=982 U.S. adults recruited via a Kantar opt-in panel with soft quotas on age, gender, and education (89.4% completion); data collected December 5–11, 2023.
+- Stimuli mimicked online news articles. MH370 disinformation falsely claimed the plane was hit by a surface-to-air missile, paired with a decontextualized missile-strike video or an AI-generated debris image; Ukraine disinformation falsely claimed a Putin–Zelenskyy peace deal, paired with decontextualized pre-2022 negotiation footage or an AI-generated handshake image.
+- Dependent measures (all 7-point scales): perceived credibility (7 items), engagement intentions (6 items), and discrete emotional responses (8 items). Moderators measured before exposure: media distrust, conspiracy mentality (Bruder et al. 2013 short form), and self-perceived media literacy.
+- Analyses: ANOVAs with LSD post hoc tests, OLS regressions with two-way interactions, Wald coefficient comparison tests, and exploratory analyses of ideology and issue-specific partisan beliefs.
 
 ## Findings
 
-- For MH370, no modality differences in credibility, emotion, or engagement; all disinformation was rated less credible than authentic control content.
-- For Ukraine, decontextualized video was significantly more credible and engaging than textual disinformation; differences from AI imagery were smaller or marginal.
-- Emotional responses did not differ by modality for either issue.
-- Conspiracy mentality amplified credibility of MH370 disinformation across modalities but not for Ukraine.
-- Media distrust modestly boosted credibility of textual MH370 disinformation.
-- Self-perceived media literacy had little moderating effect, except slightly reducing engagement with textual MH370 disinformation.
-- Fact-checks reduced credibility for both issues, with no significant modality interaction.
-- Exploratory: right-leaning participants showed less emotional response and lower belief in some messages; issue-specific partisan beliefs increased credibility.
+- For MH370, no significant modality differences in credibility, emotions, or engagement; all disinformation was rated less credible than the authentic control.
+- For the Ukraine war, video-based disinformation was significantly more credible and engaging than textual disinformation; differences from AI-image disinformation were smaller or marginal.
+- Emotional responses did not differ significantly by modality for either issue (H2 unsupported).
+- Conspiracy mentality amplified the credibility of MH370 disinformation across modalities (supporting H5a for MH370 but not Ukraine).
+- Media distrust modestly increased credibility of textual, and to a lesser extent video, MH370 disinformation.
+- Self-perceived media literacy generally did not moderate effects, except that higher literacy reduced engagement with textual MH370 disinformation.
+- Fact-checking significantly reduced perceived credibility for both issues, with no significant interaction by modality (supporting H7).
+- Exploratory: right-leaning participants were less emotionally responsive to and less likely to believe or engage with some messages; stronger issue-specific partisan beliefs increased perceived credibility.
 
 ## Connections
 
-This study speaks directly to ongoing debates about generative-AI-driven disinformation and visual manipulation, complementing concerns raised in [[Spampatti2026-kx]] and the broader resilience framework developed by [[Humprecht2025-ml]]. Its finding that fact-checks work across modalities resonates with prebunking and correction work such as [[van-der-Linden2026-jt]] and [[DeVerna2025-dl]], while its tempering of AI-alarmism aligns with the prevalence-focused critiques in [[Budak2024-ef]] and Simon-style arguments echoed across [[Starbird2025-jj]] and [[Marwick2025-ov]]. The role of conspiracy mentality as a moderator connects to audience-susceptibility work like [[Frischlich2025-vn]].
+This paper's central empirical claim — that low-tech decontextualization of real footage can outweigh AI-generated imagery — tempers alarmist readings of generative AI's disinformation potential, complementing work that finds modest or bounded persuasive effects of AI-generated content such as [[Hackenburg2025-dj]], [[DeVerna2025-dl]], and [[Hackenburg2026-ud]]. Its focus on fact-checking efficacy connects it to broader corrections and resilience research including [[van-der-Linden2026-jt]] and [[Lewandowsky2026-ob]], while its treatment of conspiracy mentality and partisan belief as moderators of credibility links to the psychology-of-belief strand exemplified by [[Pennycook2021-jq]].
 
 ## Podcast
 

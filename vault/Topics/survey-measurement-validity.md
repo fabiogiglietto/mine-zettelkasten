@@ -18,6 +18,7 @@ Papers examining methodological challenges in survey-based measurement, includin
 - [[Fletcher2026-lv]]
 - [[Gilardi2026-hw]]
 - [[Gottfried2026-ww]]
+- [[Hillygus2026-rd]]
 - [[Hinck2026-yj]]
 - [[Hove2026-sl49]]
 - [[Iannelli2018-ebd918b7]]
