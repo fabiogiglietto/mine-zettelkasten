@@ -24,6 +24,7 @@ Empirical and reflective studies of how platform affordances, cultures, and audi
 - [[Cerulli2026-sl75]]
 - [[Chadwick2013-ns]]
 - [[Chancellor2026-sld9]]
+- [[Colombo2026-hw]]
 - [[Cotter2019-js]]
 - [[De2026-ld]]
 - [[Dehghan2026-sy]]

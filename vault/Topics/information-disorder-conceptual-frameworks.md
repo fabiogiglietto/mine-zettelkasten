@@ -72,6 +72,7 @@ Foundational conceptual and taxonomic work on misinformation, 'fake news,' and t
 - [[Hameleers2026-mc]]
 - [[Hartley2006-oi]]
 - [[Hartmann2025-px]]
+- [[Heft2026-xm]]
 - [[Hegarty2026-qr]]
 - [[Helmond2026-ll]]
 - [[Hollingshead2026-vx]]

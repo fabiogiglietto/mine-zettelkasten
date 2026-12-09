@@ -1,0 +1,140 @@
+{
+  "abstract": "This paper maps the ecosystem of the most engaged-with accounts on Facebook and Instagram in Italy using a bottom-up approach that selects actors by the engagement their content attracts rather than by predefined category. Drawing on an original dataset of over 170,000 public accounts covering January 2022 to June 2024, the authors manually classify the top 1,000 accounts per platform through a theoretically informed and empirically adaptive codebook. They find distinct platform dynamics—Instagram favouring individual influencers and lifestyle content, Facebook favouring collective pages and explicitly political actors—with explicitly political actors forming only a small share of each ecosystem. The study argues for situating political communication within a broader attention environment that includes actors whose primary identity is not political.",
+  "key_claims": [
+    "Little is known about the social media ecosystem in which traditional and emerging digital-native actors coexist and compete for attention, and this paper addresses that gap.",
+    "Political communication is no longer confined to actors whose primary identity is explicitly political; actors associated with other domains may also circulate politically relevant content.",
+    "Explicitly political actors occupy only a limited part of the broader attention environment reconstructed through engagement, which challenges defining the politically relevant environment a priori.",
+    "Engagement should be treated as an observable dimension that maps the attention environment where influence may potentially operate, not as a direct measure of influence.",
+    "Politically relevant characteristics can emerge among actors whose primary identity is not political, such as religion-focused pages."
+  ],
+  "methods": [
+    "The authors used CrowdTangle to collect the 10,000 daily posts with the highest reactions on Italian Facebook and Instagram over 30 months (January 2022 to June 2024), filtering for Italian-language content.",
+    "Collection yielded over 4 million posts per platform from 72,000 unique Facebook accounts and 100,726 unique Instagram accounts.",
+    "Accounts were ranked by cumulative reactions over the full period and the top 1,000 per platform retained, prioritising audience responses over follower counts and reducing the influence of isolated viral posts.",
+    "Selected accounts were manually classified along multiple dimensions using a theoretically informed and empirically adaptive codebook built on existing typologies while allowing inductively introduced categories.",
+    "The codebook included dimensions such as Type of Page, Source of Popularity, Descriptor, Source of Influence, Business Model, Audience Size, Main Scope and Main Topic, drawing on frameworks from Morteo, Goanta and Ranchordas, WOMMA and others."
+  ],
+  "findings": [
+    "Facebook is dominated by collective pages (about 78%), while Instagram has a notably higher share of single-user pages (41%), mostly influencers.",
+    "Digital-native actors form the majority on both platforms (69% on Facebook, 61% on Instagram).",
+    "The third most represented individual-user category differs by platform: politicians on Facebook (17%) versus sportspeople on Instagram (12.5%).",
+    "Explicitly political pages are a small share: 88 pages (about 9%) on Facebook versus only 29 (about 3%) on Instagram.",
+    "Influencers are far more prevalent on Instagram (139 pages, about 14%) than Facebook (49 pages), and Instagram influencers average three times more followers.",
+    "The inductively created 'Uplifting companion content' category was the most common collective page type on Facebook, accounting for 25% of collective pages.",
+    "News and information pages account for about 10% of accounts, with roughly half being traditional actors, but the composition of media types differs across platforms."
+  ],
+  "contributions": [
+    "Provides an ecosystem-level, bottom-up mapping of Italy's most engaged-with Facebook and Instagram actors that does not predefine actor categories.",
+    "Develops a novel multidimensional codebook combining established typologies with empirically emerging categories, including the new 'Uplifting companion content' category.",
+    "Demonstrates distinct platform-specific dynamics between Facebook and Instagram in terms of actor types, political presence, and influencer prominence.",
+    "Argues for situating explicitly political actors within a broader attention environment rather than defining political relevance a priori."
+  ],
+  "limitations": [
+    {
+      "text": "The analysis is restricted to the 1,000 highest-engagement accounts per platform, so additional politically relevant configurations may exist below this threshold.",
+      "page": 27,
+      "quote": "it is restricted to the 1,000 accounts with the highest accumulated engagement on each platform"
+    },
+    {
+      "text": "Classification operates at the account level without systematic post-level content analysis, so the prevalence or distribution of politically relevant content cannot be established.",
+      "page": 27,
+      "quote": "our classification operates primarily at the account level and does not include a systematic analysis of individual posts"
+    },
+    {
+      "text": "Findings do not demonstrate influence in the sense of effects on users' attitudes or behaviours.",
+      "page": 26,
+      "quote": "Our findings should not be interpreted as demonstrating influence in the sense of effects on users' attitudes or behaviours"
+    },
+    {
+      "text": "The design does not allow determining whether platform differences are produced by specific affordances or algorithmic mechanisms.",
+      "page": 18,
+      "quote": "not allow us to determine whether this difference is produced by specific platform affordances or algorithmic mechanisms"
+    }
+  ],
+  "framing": "The paper positions itself within research on media ecosystems, the hybrid media system, and political communication, drawing on concepts such as 'centrifugal diversification', 'hybrid political actors', the 'news-finds-me' perception, and typologies of digital-native actors like news aggregators and social media influencers. It critiques prior literature for examining these actors in separate strands and single case studies, proposing instead an ecosystem-level approach that distinguishes engagement from influence.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

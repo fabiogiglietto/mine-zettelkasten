@@ -45,6 +45,7 @@ Analysis of how social and traditional media interplay to amplify political pola
 - [[Guess2023-ur]]
 - [[Guo2026-fi]]
 - [[Heft2021-ky]]
+- [[Heft2026-xm]]
 - [[Holland_Levin2026-qx]]
 - [[Iyengar2019-jj]]
 - [[Karlsson2026-hd]]

@@ -1,0 +1,133 @@
+{
+  "abstract": "This paper examines when, in what topical contexts, and how conspiracy-related content concerning the 'Great Replacement/White Genocide' and 'New World Order' theories appears in U.S. far-right hyperpartisan media versus legacy media between 2011 and 2021. Combining computational topic modeling, large language model classifiers, and statistical trend analysis on roughly 22,500 articles, it tests whether the two media types converge in their reporting. The authors find that conspiracy-related reporting dominates in hyperpartisan media but increased in legacy media after 2015, that specific topics and strategic moments drive attention convergence, and that legacy media retain a neutral journalistic function while hyperpartisan outlets increasingly narrate conspiracy theories.",
+  "key_claims": [
+    "Conspiracy-related reporting is most prevalent and earliest in far-right hyperpartisan media but also increased in legacy media.",
+    "Particular topic contexts and strategic moments, rather than endorsement, drive attention convergence between the two media types.",
+    "Despite topical convergence, legacy media retain their journalistic function with neutral framing while hyperpartisan media fuel conspiracy narration.",
+    "Convergence is understood as increasing manifest similarities in media attention for topics and narratives, likely driven by prominent figures and major events.",
+    "Even detached legacy reporting can lend salience and legitimacy to conspiratorial narratives, normalizing them."
+  ],
+  "methods": [
+    "The study analyzes about 22,500 English-language articles on the NWO and Great Replacement theories from five far-right hyperpartisan and four legacy outlets between 2011 and 2021, split at Trump's 2015 campaign launch into periods T1 and T2.",
+    "Data collection used a theory-driven dictionary expanded computationally via word embeddings and local graph diffusion to 237 English and German terms.",
+    "A fine-tuned DistilBERT classifier, trained on 2,167 manually annotated documents, identified conspiracy-related articles.",
+    "A graph-based multiscale topic modeling framework with Markov stability analysis identified topics at three resolutions (k=68, k=21, k=9).",
+    "Odds ratios with Fisher's exact test and Benjamini–Yekutieli correction measured topic attention shifts between media types across T1 and T2.",
+    "A Mistral-Small-2503 LLM zero-shot classifier, validated against human coding of 237 articles, distinguished conspiracy narration from neutral/counter-narration."
+  ],
+  "findings": [
+    "Legacy media produced almost no conspiracy-related coverage before 2015, while hyperpartisan media already featured such content frequently.",
+    "Conspiracy-related coverage increased substantially in both media types after 2015, especially in Breitbart, InfoWars, The Washington Post, and The New York Times.",
+    "Conspiracy-related reporting clusters around prominent figures (George Soros, Trump, Alex Jones), election campaigns, partisan immigration contexts, and external crises like Covid-19.",
+    "Attention shifts occurred in both directions: four topics shifted toward legacy media and two (EU Politics/Immigration and George Soros) shifted toward hyperpartisan media.",
+    "Hyperpartisan media predominantly narrate conspiracy theories and became even more conspiratorial over time, while legacy media overwhelmingly use neutral reporting and do not change their style.",
+    "Legacy media cover conspiracy topics when prominent institutional political figures are involved and avoid citing far-right personnel like Alex Jones or Ron Paul.",
+    "Donald Trump is among the most frequently mentioned actors across all topics and media, serving as a bridge between hyperpartisan and legacy coverage."
+  ],
+  "contributions": [
+    "Demonstrates how journalistic institutions with divergent normative roles interact within a networked media ecology.",
+    "Shows that conspiracy theories travel from fringe to mainstream through co-orientation, elite cueing, and topical overlap rather than direct endorsement.",
+    "Highlights reporting style as a key differentiator in how conspiracy content is introduced, circulated, and legitimized across media types.",
+    "Provides detailed insight into the contextual conditions under which conspiracy-related content reaches broader audiences, underscoring differing media logics in its normalization."
+  ],
+  "limitations": [
+    "The study focuses only on the supply side of two specific conspiracy theories, not overall coverage or audience perspectives.",
+    "Findings represent U.S. media logics, and comparative studies are needed to generalize to other media systems.",
+    "The automated, dynamics-focused approach does not provide in-depth examination of each media type's reporting or the share of conspiracy content relative to total coverage."
+  ],
+  "framing": "The paper positions itself within scholarship on networked news ecologies, media convergence, digital journalism, and the diffusion of conspiracy theories and media polarization. It contrasts the distinct logics of far-right hyperpartisan news and institutionalized professional legacy journalism, examining how conspiracy-related content moves between fringe and mainstream mediated discourse.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": false
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 5
+      }
+    ],
+    "ratio": 0.944
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
