@@ -1,0 +1,137 @@
+{
+  "abstract": "This paper studies how registered U.S. voters on Twitter (now X) interacted with Twitter-identified covert state-sponsored information operation (InfoOps) accounts between 2017 and 2021. Using a panel of 664,744 registered voters linked to voter records, the authors measure who was targeted by, followed, and received content from InfoOps accounts. They find that 3.8% of voters directly followed a foreign influence account, that engagement was highly concentrated among a small fraction of (older) voters, and that content reached voters mainly through peers rather than political elites.",
+  "key_claims": [
+    "A small but meaningful share of U.S. voters followed foreign influence accounts, but engagement was extremely concentrated among a tiny fraction of the electorate.",
+    "Age is a consistent predictor of interacting with InfoOps, with those tagged, following, or receiving InfoOps content being significantly older.",
+    "Voters received InfoOps content primarily through peers rather than through politicians, media, or journalists, despite InfoOps targeting elite accounts.",
+    "InfoOps accounts that discussed U.S.-centric topics were more likely to be followed by voters.",
+    "Structural societal vulnerabilities to disinformation persist across campaigns and require community-oriented solutions to complement platform interventions."
+  ],
+  "methods": [
+    "The authors leveraged a large panel of 664,744 registered U.S. voters linked to Twitter profiles via public voter records matched by name and location, active during the 2020 election.",
+    "They integrated the voter panel with a dataset of 84,385 Twitter-identified state-sponsored InfoOps accounts including metadata, content, and country attributions.",
+    "They used following-network snapshots at three time points combined with a 10% random sample of Twitter content (Decahose) to estimate available InfoOps content from networks.",
+    "They fitted separate logistic regression models for being mentioned versus following InfoOps, using sociodemographic, profile, and activity covariates against an equal-sized random comparison group.",
+    "To compare followed versus non-followed InfoOps content, they used nearest-neighbor matching on follower count, friend count, and tweet number, then applied BERTopic for topic modeling.",
+    "Relay actor types were identified using Shamir, Oser, and Grinberg's (2024) validated lists of media organizations, journalists, and politicians."
+  ],
+  "findings": [
+    "3.8% of panelists directly followed an InfoOps account and 9.1% received InfoOps political content, but just 1% of voters received 73.2% of that content.",
+    "During the 2020 election weeks, platform interventions reduced active voters following InfoOps to just 0.02%.",
+    "InfoOps targeted high-profile, verified accounts with large audiences, but were actually followed by older, unverified users who follow many accounts.",
+    "Followers of InfoOps were significantly older (mean 48.9 vs 41.4 years) and more likely to be female (56.5% vs 49.6%).",
+    "Republicans followed InfoOps at a significantly lower rate, while the Independent-Democrat gap became non-significant after controls.",
+    "Vulnerability predictors (older age, higher friend counts, political content, tweet volume) were consistent across China, Iran, and Russia campaigns.",
+    "InfoOps mentioned other InfoOps (40.28%) and politicians (33.22%), but 95.9% of content reaching voters was relayed by peer panelists.",
+    "Followed InfoOps accounts prioritized domestic U.S. issues, elections, lifestyle and well-being, while non-followed accounts focused on foreign affairs."
+  ],
+  "contributions": [
+    "Provides a large, longitudinal analysis distinguishing registered U.S. voters from general users, revealing structural sociodemographic vulnerabilities obscured in bot- and non-citizen-polluted samples.",
+    "Combines two previously unlinked datasets—a large voter panel and Twitter's identified InfoOps accounts—to examine targeting, following, and content reception over four years.",
+    "Documents a disconnect between InfoOps elite-targeting strategy and the actual peer-driven pathways by which content reaches voters.",
+    "Demonstrates the effectiveness of proactive platform moderation while highlighting peer-to-peer transmission chains that top-down interventions miss.",
+    "Identifies age and following behavior as stronger drivers of InfoOps followership than gender or partisanship."
+  ],
+  "limitations": [
+    "Studying InfoOps is difficult due to limited data, challenges in account identification, and the covert nature of campaigns.",
+    "Researchers rarely have official platform confirmation of an account's state-sponsored origin or ground-truth that interacting users are registered U.S. citizens.",
+    "The measure of available network content should not be equated with actual exposure, since feed ranking, external content, and other channels affect what users see.",
+    "Detection methods lack platform-only information such as geolocation or IP addresses, reducing accuracy.",
+    "Account suspensions censor parts of the sample and foreign campaigns are rare, making meaningful voter samples costly to obtain.",
+    "The historical data reflects a specific era of platform governance that cannot perfectly map onto X's current environment."
+  ],
+  "framing": "The paper situates itself within the misinformation and foreign influence operations literature, engaging with prior survey-based studies of InfoOps exposure (Bail et al. 2020; Eady et al. 2023) and findings on older adults as vectors of low-quality information (Grinberg et al. 2019). It frames voter vulnerability as a structural societal problem requiring both platform-level takedowns and community-oriented, network-level interventions, especially amid platform governance changes on X and the rise of generative AI.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

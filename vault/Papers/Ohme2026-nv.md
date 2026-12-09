@@ -6,54 +6,58 @@ year: 2026
 doi: 10.1080/10584609.2026.2664157
 bibtex_key: Ohme2026-nv
 topics: [platform-governance-data-access]
-citation_count: 0
+citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1080/10584609.2026.2664157
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Ohme2026-nv.mp3
 pdf_available: true
 discovery_date: 2026-04-27T20:36:18.798818Z
 ---
 
 # Finally, access: How article 40 DSA changes platform research in practice
 
-> Ohme, J., & Seiling, L. (2026). Finally, access: How article 40 DSA changes platform research in practice. *Political Communication*, 1–9. https://doi.org/10.1080/10584609.2026.2664157
+> Ohme, J., & Seiling, L. (2026). Finally, access: How article 40 DSA changes platform research in practice. *Political Communication*, *43*, 672–680. https://doi.org/10.1080/10584609.2026.2664157
 >
 > [View paper](https://doi.org/10.1080/10584609.2026.2664157)
 
 ## Summary
 
-This paper is a practical, conceptual guide to how Article 40 of the EU's Digital Services Act (DSA) transforms access to platform data for independent researchers. The authors argue that, for the first time, platform research in Europe is grounded in public-interest regulation rather than corporate discretion: once services reach 45 million EU users and are designated as Very Large Online Platforms or Search Engines (VLOPSEs), they are legally obliged to provide data access to support research on "systemic risks" (p. 2). The paper walks researchers through the two access pathways created by Article 40 — the more inclusive 40(12) route for publicly accessible data and the more restrictive but transformative 40(4) route for non-public, vetted-researcher access via national Digital Services Coordinators — and situates them within the DSA's purpose limitations tied to systemic risk (Art. 34) and mitigation measures (Art. 35). It is explicitly a how-to and orientation piece, flagging early implementation challenges and offering concrete guidance to applicants.
+This paper explains how Article 40 of the EU's Digital Services Act (DSA) establishes, for the first time, a legally grounded right for independent researchers to access data from Very Large Online Platforms and Search Engines (VLOPSEs) in order to study systemic risks. The authors argue that the DSA marks a turning point, shifting platform research away from dependence on corporate discretion toward a regime of public-interest regulation (p. 9). They walk through the two distinct access pathways — Article 40(12) for publicly accessible data and Article 40(4) for non-public, vetted-researcher access via national Digital Services Coordinators — and the purpose limitations that tie permissible research to systemic risks and their mitigation (p. 3). Alongside this explanation, the paper flags practical implementation challenges and offers concrete guidance for prospective applicants.
 
 ## Key Contributions
 
-- Provides an accessible explanation of how DSA Article 40 changes platform research in practice, aimed at researchers rather than legal specialists.
-- Clarifies the eligibility criteria, scope, and application procedures distinguishing Article 40(12) from 40(4), including a simplified procedural comparison diagram (p. 5).
-- Maps the broad, largely unexplored research space opened by the DSA's non-exhaustive definition of systemic risk and mitigation measures (p. 6).
-- Identifies four key implementation challenges — uneven platform compliance, uncertain technical standards, a funding paradox, and replication constraints — and offers a practical preparation checklist (pp. 7–9).
+- Provides a practical, accessible account of how DSA Article 40 changes platform research in practice.
+- Clarifies the differences in eligibility and application procedures between Article 40(12) and Article 40(4).
+- Maps the broad scope of permissible research on systemic risks and mitigation measures under the DSA (p. 6).
+- Identifies key implementation challenges — compliance, technical standards, funding, replication — and offers preparation guidance for applicants.
 
 ## Methods
 
-The paper is a conceptual analysis rather than an empirical study; it explicitly collects or analyses no data (p. 10). It interprets the legal text of DSA Articles 34, 35, and 40 alongside existing scholarship and early implementation evidence (p. 6), and compares the two access procedures through a simplified procedural diagram (p. 5).
+This is a conceptual analysis rather than an empirical study (p. 10). The authors interpret the legal text of DSA Articles 34, 35, and 40 alongside existing scholarship and early implementation evidence (p. 6), and compare the two access procedures through a simplified procedural diagram (p. 5).
 
 ## Findings
 
-- Article 40(12) offers a predictable route to publicly accessible data (posts, accounts, search results) with intentionally inclusive eligibility, covering academic and non-academic researchers (NGOs, CSOs) free of commercial interest who can securely handle the data; non-EU researchers may also apply. The authors suggest it may become the "workhorse" of platform research (p. 3).
-- Article 40(4) gives vetted researchers access to non-public and sensitive data — exposure logs, content moderation records, recommendation-system metrics, internal risk assessments — with higher thresholds reflecting privacy and commercial sensitivity (p. 4).
-- Crucially, 40(4) applications are handled by national Digital Services Coordinators rather than by platforms, and the DSC enforces granted access against platforms; platforms cannot unilaterally reject requests without justification and must offer suitable alternatives (pp. 4–5). The authors frame this redistribution of power away from corporate discretion as central to democratic oversight.
-- Both pathways are purpose-limited to detecting, identifying, and understanding systemic risks in the Union (Art. 34), with 40(4) additionally requiring assessment of mitigation measures (Art. 35) (p. 5).
-- The one substantive constraint of the purpose limitation is geographic: research must relate to systemic risk inside the EU (p. 7).
-- Platform compliance remains uneven, prompting Commission cases against X, Meta, and TikTok, including a EUR 120 million fine on X in December 2025, partly for blocking access to public data (p. 7).
-- The DSA does not yet define uniform technical standards; access modalities (clean rooms, direct transfers, hybrids) vary by DSC, and early applicants will help shape emerging shared practices (p. 7).
-- A "funding paradox" or catch-22 arises because funders hesitate without guaranteed access while researchers hesitate to apply without secured funding; parallel and phased applications can help navigate it (p. 7).
-- Sensitive data under 40(4) cannot be redistributed, so replication must rely on meticulous documentation, variable descriptions, and shared analysis scripts rather than raw data sharing — a shift paralleled in medicine and official statistics (p. 8).
+- Article 40(12) eligibility is intentionally inclusive, covering academic and non-academic researchers free of commercial interest who can securely handle data (p. 3).
+- Article 40(4) applications are handled by national Digital Services Coordinators rather than the platforms themselves, redistributing power away from corporate discretion (p. 4).
+- Data access is purpose-limited to studying systemic risks in the Union, with 40(4) additionally requiring assessment of mitigation measures (p. 5).
+- The purpose limitation imposes a geographic constraint: research must relate to systemic risk inside the EU (p. 7).
+- The DSA's broad, non-exhaustive definition of systemic risk opens a wide and largely unexplored research space (p. 6).
+- Platform compliance remains uneven, prompting Commission cases against X, Meta, and TikTok, including a EUR 120 million fine on X (p. 7).
+- No uniform technical standards for data access are yet defined, leaving modalities uncertain and evolving (p. 7).
+- A funding paradox arises: funders hesitate without guaranteed access while researchers hesitate to apply without secured funding (p. 7).
+- Sensitive data accessed under 40(4) cannot be redistributed, so replication must rely on documentation rather than raw data sharing (p. 8).
 
 ## Limitations
 
-- The paper is conceptual and involves no collection or analysis of empirical data (p. 10).
-- Experience with non-public 40(4) access is still emerging, as the process only began in October 2025 and applications may take up to nine months (p. 7).
-- Technical standards for data access remain undefined and evolving (p. 7).
-- Replication under privacy constraints cannot rely on raw data sharing, requiring new transparency practices (p. 8).
+- The paper is conceptual and does not involve collection or analysis of empirical data.
+- Experience with non-public access under Article 40(4) is still emerging, as the process only started in October 2025.
+- Technical standards for data access remain undefined and evolving.
+- Replication under privacy constraints cannot rely on raw data sharing, requiring new transparency practices.
 
 ## Connections
 
-This paper sits at the center of an emerging literature on the post-API, regulation-mediated era of platform research, closely paralleling work that interrogates the practical and political contours of DSA-enabled access such as [[Rieder2025-ju]], [[Rieder2026-pp]], and [[Bouchaud2026-lr]]. It complements broader critiques of the data-access crisis and its consequences for accountability research, including [[Freelon2024-sc]], [[Murtfeldt2025-wu]], and [[Bak-Coleman2025-pm]], and connects to platform-specific governance and infrastructure analyses like [[Helmond2026-ll]] and [[Ventura2026-yc]].
+This paper sits at the centre of the platform-governance-data-access literature, offering a legal-institutional account of the access regime that empirical and critical work must now operate within. It connects closely to other DSA Article 40 scholarship and data-access debates such as [[Bruns2026-pn]], [[Katzenbach2026-sl2e]], [[Rieder2026-pp]], and [[Bechmann2026-dr]], and complements discussions of the end of corporate-discretion access raised in work like [[Freelon2018-ao]] and Davies2022- — the latter not in the provided set and so left unlinked here.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Ohme2026-nv.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

@@ -60,6 +60,7 @@ Papers using large-scale computational or quasi-experimental methods to study po
 - [[Karlsson2026-hd]]
 - [[Kim2026-wg]]
 - [[Knupfer2025-vt]]
+- [[Kokavka2026-eh]]
 - [[Lai2024-to]]
 - [[Le-Mens2025-qz]]
 - [[Lee2026-je]]

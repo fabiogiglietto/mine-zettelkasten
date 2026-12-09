@@ -150,9 +150,9 @@
         "platform-governance-data-access"
       ],
       "pdf_source": "drive",
-      "content_hash": "1505266fdeba919c55cd62de73dc5bde890c7d405117779dc1517a59a558876b",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.230155+00:00",
+      "content_hash": "84a31636b8cd2bf3968eca227e05ba9543864f80b623e4a0cdc3bae0fa301847",
+      "podcast_linked": true,
+      "last_processed": "2026-12-09T23:14:27.352007+00:00",
       "assign_fp": "f6bc3fc30daca5d322c88b2812d95f57d93f69d2eeb642caa78ec3f3d2edd391"
     },
     "bibtex:Gerbaudo2026-fo": {
@@ -5778,12 +5778,12 @@
       "doi": "10.1177/19401612261505959",
       "title": "Conspiracy convergence? Tracing characteristics and dynamics of conspiracy-related reporting in US far-right hyperpartisan and legacy media",
       "pdf_source": "drive",
-      "content_hash": "449d8a021251c173e707c72aa24c371d003f5646564398aca70ef8d242783d2d",
-      "podcast_linked": false,
+      "content_hash": "bc513359163da49b5b0428d41370c55f7e2e592b1de595f761e57ca04e7fe3fc",
+      "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
       "social_pending": true,
-      "last_processed": "2026-12-09T07:53:33.436383+00:00"
+      "last_processed": "2026-12-09T23:13:54.901165+00:00"
     },
     "bibtex:Colombo2026-hw": {
       "note_path": "Papers/Colombo2026-hw.md",
@@ -5795,16 +5795,33 @@
       "doi": "",
       "title": "Mapping Italy’s most engaged-with actors on social media. An ecosystem perspective and its relevance for political communication",
       "pdf_source": "drive",
-      "content_hash": "f21e9c2367812ad6424b9ce3a63129d3b715e05d6dd90bee70d7bbaf73e07344",
-      "podcast_linked": false,
+      "content_hash": "cec0022b49b5dba35c8071148994ff0cddd806840ba955db62f5fd10f847f91a",
+      "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
       "social_pending": true,
-      "last_processed": "2026-12-09T07:53:54.790817+00:00"
+      "last_processed": "2026-12-09T23:14:12.791943+00:00"
+    },
+    "bibtex:Kokavka2026-eh": {
+      "note_path": "Papers/Kokavka2026-eh.md",
+      "topics": [
+        "coordinated-inauthentic-behavior",
+        "computational-political-media-influence"
+      ],
+      "assign_fp": "24bd6b8045c4ec36ee28d50f68b2e8c0d51e90fe82f97fe24d9f8a1a1646785f",
+      "doi": "10.37016/mr-2020-217",
+      "title": "Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter",
+      "pdf_source": "drive",
+      "content_hash": "db6f73f424ad15384a559edc7420c6e2a3943c49d788963f5e2b926eeaecf939",
+      "podcast_linked": true,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-09T23:13:37.398755+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 3,
+  "papers_since_cluster": 4,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {
