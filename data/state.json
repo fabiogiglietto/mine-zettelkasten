@@ -305,9 +305,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "a5cced38e189d0951049c682a9815da7461158d69e59598abcbb8cca83959df7",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.236782+00:00",
+      "content_hash": "5efda32d32e48f99f29e4e71dac13c68188e4d2c1fc0eafe2f19d683a135212c",
+      "podcast_linked": true,
+      "last_processed": "2026-12-11T21:37:31.682811+00:00",
       "assign_fp": "1851fd955b16088c2662bee490214a88429089c4501529f99dbd6b3902dd9d30"
     },
     "bibtex:Nangle2026-yo": {
@@ -317,9 +317,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "23c9daed28740fd6b258660303f3beeb5fb85f6dc8a553c776bccfeff13ecdf1",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.237121+00:00",
+      "content_hash": "6cf3a2d663e8edb3e35b98063ba569dffbec6078a23c0a93ec6710797ac9cd11",
+      "podcast_linked": true,
+      "last_processed": "2026-12-11T21:37:51.413115+00:00",
       "assign_fp": "b141fef23783c2301fafe034b1b4518b23eab1c2a571a459623e9307b2e7cd0d"
     },
     "bibtex:Vincent_undated-re": {
@@ -5818,6 +5818,18 @@
       "slack_pending": false,
       "social_pending": true,
       "last_processed": "2026-12-09T23:13:37.398755+00:00"
+    },
+    "bibtex:Giglietto2012-f05d4d74": {
+      "note_path": "Papers/Giglietto2012-f05d4d74.md",
+      "topics": [],
+      "assign_fp": "3fe340afbbfbc467632c3680a153a676eff803bb5e43f64c4469a6e5da593de4",
+      "kind": "own",
+      "doi": "10.4256/mio.2012.003",
+      "title": "Ethics and Interdisciplinarity in Computational Social Science",
+      "pdf_source": "abstract_only",
+      "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "podcast_linked": false,
+      "last_processed": "2026-12-11T21:38:09.313453+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
