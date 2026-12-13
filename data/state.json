@@ -686,9 +686,9 @@
         "italian-electoral-communication"
       ],
       "pdf_source": "drive",
-      "content_hash": "f80e34e2c62560e9635a7dfdf73cb269d9738f5e6c85eb83f7c923b0bba868f2",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.245190+00:00",
+      "content_hash": "20fadd054d84d6e5b7bd2bf7f79db4775d92f2989304003fcdfac0e097fd03d0",
+      "podcast_linked": true,
+      "last_processed": "2026-12-13T19:39:37.552112+00:00",
       "assign_fp": "893b5ca9f0c4c6df3380fa0adc456deb89d45b57e200c9360f106b3321e75b72"
     },
     "bibtex:Choi2026-bz": {
@@ -698,9 +698,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "42a3f57912bd5bd54ad79acc2b61425adc44866ce047419acbd963b400268c74",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.245365+00:00",
+      "content_hash": "1ad630e5daf7be69dfdaa9614a0755caf80cce9d75e059d150d05ccb8defc645",
+      "podcast_linked": true,
+      "last_processed": "2026-12-13T19:39:56.791553+00:00",
       "assign_fp": "6189e850780621234429f2a6e96878b0c96575e36f0c6163a218871f1739b279"
     },
     "bibtex:Inacio-da-Silva2026-zf": {
