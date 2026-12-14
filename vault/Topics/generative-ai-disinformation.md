@@ -26,6 +26,7 @@ Emerging research on how generative AI is used to produce and coordinate decepti
 - [[Hameleers2026-mc]]
 - [[Hove2026-sl49]]
 - [[Kasianenko2026-tn]]
+- [[Kunst2026-ka]]
 - [[Li2026-zv]]
 - [[Luceri2025-tr]]
 - [[Orlando2025-ul]]

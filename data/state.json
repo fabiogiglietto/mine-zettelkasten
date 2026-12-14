@@ -830,9 +830,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "d5584362d55f4a2fc16089238765714c60f5b316f27bf57f6d7a7ba679c1eace",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.256682+00:00",
+      "content_hash": "626d5715f6bebaea3840214272cd7443a4645ea53ddaaf5d7884fcb3093c88a4",
+      "podcast_linked": true,
+      "last_processed": "2026-12-14T08:46:35.581513+00:00",
       "assign_fp": "bb7732458bb8ad20b97ea8f7228f2f212c82f1b1b718e8ab423d2f978bd0b137"
     },
     "bibtex:Elfes2026-jb": {
@@ -1153,9 +1153,9 @@
         "computational-text-methods-llms"
       ],
       "pdf_source": "drive",
-      "content_hash": "611baf5581b25b092a3ee4cc6412701b725286b0a97d47dd91658d878fab48a1",
-      "podcast_linked": false,
-      "last_processed": "2026-12-08T11:56:07.425917+00:00",
+      "content_hash": "84cb736aecef4f7279458a3a56d0acd1d0a56a1b2faa848c32cd2c388ab4a6d2",
+      "podcast_linked": true,
+      "last_processed": "2026-12-14T08:46:53.381712+00:00",
       "assign_fp": "168710e872a30a06daa1dff56edb1d9cdab37f748a4099757af9f6bc6558b474"
     },
     "bibtex:Lin2025-xp": {
@@ -3378,10 +3378,10 @@
       "doi": "",
       "title": "Social Network Sites as Networked Publics: Affordances, Dynamics, and Implications",
       "pdf_source": "drive",
-      "content_hash": "5523af1665b6eb0da19ef9c7c5067dc940b2f6f703031bb99cdc4c89e2c07a53",
+      "content_hash": "4fd293a85f49b25dc6a38175dd7e3800d1c9055aa4652652e6f3549820b95e56",
       "podcast_linked": false,
       "slack_posted": true,
-      "last_processed": "2026-12-04T09:03:16.426707+00:00",
+      "last_processed": "2026-12-14T08:46:19.577636+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
     },
@@ -5830,10 +5830,27 @@
       "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
       "podcast_linked": false,
       "last_processed": "2026-12-11T21:38:09.313453+00:00"
+    },
+    "bibtex:Kunst2026-ka": {
+      "note_path": "Papers/Kunst2026-ka.md",
+      "topics": [
+        "coordinated-inauthentic-behavior",
+        "generative-ai-disinformation"
+      ],
+      "assign_fp": "bdd1cefee4617c292c99fdd018170be8bf7203a43ab7d536448c8a00d48292c3",
+      "doi": "",
+      "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+      "pdf_source": "drive",
+      "content_hash": "260448aea53d68733aac46118f619ab3adb6f5a6cd42a1d347600e0f252d5699",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-14T08:46:03.417143+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 4,
+  "papers_since_cluster": 5,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {

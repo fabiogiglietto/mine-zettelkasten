@@ -47,6 +47,7 @@ Detection and analysis of coordinated link-sharing and inauthentic network activ
 - [[Kokavka2026-eh]]
 - [[Kulichkina2025-sl09]]
 - [[Kulichkina2026-zk]]
+- [[Kunst2026-ka]]
 - [[Kuznetsova2025-nu]]
 - [[Lompe2026-vm]]
 - [[Luceri2025-tr]]

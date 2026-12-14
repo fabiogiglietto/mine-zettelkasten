@@ -1,0 +1,176 @@
+{
+  "abstract": "This paper reports a three-round Delphi study in which 63 experts across eight fields forecast the threats, countermeasures, and democratic opportunities associated with 'AI swarms' — coordinated networks of AI agents that maintain persistent identities, adapt to human responses, and operate across platforms. Experts rated 105 consolidated statements on dual scales (likelihood/severity for threats, effectiveness/feasibility for countermeasures, benefit/feasibility for opportunities). The panel judged most threats likely within two years but found no countermeasure that was both effective and feasible, attributing the gap primarily to political and incentive obstacles rather than technical ones. The authors conclude that AI swarms are expected to erode the information environment rather than decide elections, making the key challenge one of governance.",
+  "key_claims": [
+    "Coordinated, adaptive, and persistent AI agent networks ('AI swarms') are now technically feasible because the required capabilities—cheap content generation, human-passing output, and decentralized coordination—have each been demonstrated.",
+    "Experts expect AI swarms primarily to degrade the information environment and erode trust rather than to produce decisive electoral outcomes within two years.",
+    "The low feasibility of the most effective countermeasures stems more from political and incentive obstacles than from technical limits, making the gap a governance problem.",
+    "Likelihood and severity of threats are unrelated across threats, so neither dimension can substitute for the other when prioritizing.",
+    "The study reconciles two opposing positions by showing experts doubt swarms will sway elections yet still expect them to flood the information environment and delegitimize outcomes."
+  ],
+  "methods": [
+    "A three-round Delphi study combining one generative round with two rating rounds, run on a purpose-built self-hosted web platform accessible only by personal invitation link.",
+    "208 experts across eight target fields were invited; 63 completed Round 1, 47 completed Round 2, and 44 completed Round 3.",
+    "In Round 1 panelists submitted 602 free-text proposals, which two coders outside the panel consolidated into statements through a content analysis with high inter-coder reliability.",
+    "Consolidation used a three-stage content analysis (open coding, model-assisted reconciliation of category systems, closed coding) yielding 41 threat, 39 countermeasure, and 25 opportunity statements.",
+    "Statements were rated on two five-point scales per domain, with consensus defined as an interquartile range of at most one scale point; items lacking consensus were re-rated in Round 3 with anonymized feedback.",
+    "Comments on countermeasures were separately coded by two coders to classify the obstacles to feasibility that panelists named."
+  ],
+  "findings": [
+    "Experts rated 29 of 41 threats (71%) as likely or very likely to materialize at scale within two years, with 23 (56%) rated high in severity.",
+    "Spreading false political narratives at scale was rated the most likely threat, while swaying vote choice was rated most severe but least likely.",
+    "No countermeasure was rated high on both effectiveness and feasibility, and mean ratings fell slightly below the scale midpoint on both dimensions.",
+    "The most effective countermeasures (platform liability, proof of personhood, banning AI agents) were rated low in feasibility, with behavioral detection of coordination the exception combining effectiveness with feasibility.",
+    "Of coded countermeasure comments naming an obstacle, 48% cited political and incentive obstacles (jurisdiction, incentives, law) versus only 9% citing technical limits.",
+    "Democratic opportunities were rated more feasible than beneficial, with informational services having a clear source of truth ranked highest.",
+    "After re-rating, the panel reached consensus on 201 of 210 items (96%), with convergence reflecting changed individual ratings rather than attrition and no evidence of polarization.",
+    "Ratings did not differ detectably between fields of expertise, though comparisons could only detect large differences."
+  ],
+  "contributions": [
+    {
+      "text": "Provides the first systematic, quantified expert elicitation specifically addressing AI swarms and democracy, where prior position papers pooled opinion without quantifying it or indicating disagreement.",
+      "page": 6,
+      "quote": "To our knowledge, no such elicitation has addressed AI swarms, as existing position papers pool expert opinion without quantifying it or indicating where experts disagree."
+    },
+    {
+      "text": "Offers actionable guidance sorting threats and countermeasures into 'act on now,' 'prepare for,' and 'research must settle' categories based on final ratings.",
+      "page": 24,
+      "quote": "Their ratings indicate what to act on now, what to prepare for, and what research must still settle"
+    },
+    {
+      "text": "Reframes the challenge of countering AI swarms as primarily a governance problem rather than an engineering one.",
+      "page": 31,
+      "quote": "Narrowing this gap between feasibility and effectiveness is a problem of governance more than of engineering"
+    },
+    {
+      "text": "Proposes concrete resolution criteria for the six threats rated most likely so forecasts can be checked against later evidence.",
+      "page": 31,
+      "quote": "We therefore propose resolution criteria for the six threats rated most likely"
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The panel was a self-selected 30% of invited experts, potentially over-representing those who consider the topic important, with higher participation among computational social scientists and psychologists.",
+      "page": 30,
+      "quote": "the panel is a self -selected 30% of the invited experts, and 44 of the 63 panelists completed all rounds."
+    },
+    {
+      "text": "Panelists were recruited partly from the research team's network, including six co-authors of the paper that defined the AI swarm concept, which could inflate concern.",
+      "page": 30,
+      "quote": "panelists were recruited partly from the research team's network, which includes authors of the paper that defined the concept"
+    },
+    {
+      "text": "The panel was predominantly academic (49 of 63) and based in Europe or North America (55 of 63), so feasibility ratings reflect those regulatory environments.",
+      "page": 30,
+      "quote": "the panel was predominantly academic (49 of 63) and based in Europe or North America (55 of 63)"
+    },
+    {
+      "text": "Some panelists questioned whether AI swarms are distinct from AI-enabled manipulation in general, so results are best read as forecasts about coordinated AI agents at scale and do not test the swarm concept.",
+      "page": 31,
+      "quote": "the results are therefore best read as forecasts about coordinated AI agents at scale and do not test the swarm concept"
+    },
+    {
+      "text": "Ratings are ordinal judgments on verbal scales rather than calibrated probabilities, 'at scale' was left undefined, and expert forecasts of this kind have an uncertain record.",
+      "page": 31,
+      "quote": "ratings are ordinal judgments on verbal scales and not calibrated probabilities, and expert forecasts of this kind have an uncertain record."
+    },
+    {
+      "text": "Between-round convergence may partly reflect conformity, as the requirement to justify ratings far from the median and the movement of changes toward the median could incentivize convergence.",
+      "page": 29,
+      "quote": "The convergence between rounds should be interpreted cautiously, because it may partly reflect conformity."
+    }
+  ],
+  "framing": "The paper positions itself within debates on computational propaganda and the epistemic foundations of democracy, bridging opposing camps that either warn AI swarms endanger democracy or dismiss such warnings as overblown. It draws on collective-intelligence research and the methodology of structured expert elicitation (the Delphi method), arguing that urgent decisions must be made despite the absence of direct empirical evidence on mature AI swarms.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 32,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
