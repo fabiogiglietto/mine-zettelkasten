@@ -1,0 +1,115 @@
+{
+  "abstract": "The paper proposes a theoretical framework for understanding how communication contributes to democratic erosion in liberal democracies. It contrasts the operating principles of liberal democratic public spheres (grounded in tolerance, civility, inclusion, and reasoned deliberation) with those of emerging 'illiberal public spheres' driven by right-wing movements, parties, and leaders that violate these norms. The authors argue that unlike inclusion-seeking 'counter publics,' illiberal engagement produces 'transgressive publics' that aim to exclude others while promoting ethnic and religious nationalism, and that communication erosion typically leads institutional erosion in eroding democracies.",
+  "key_claims": [
+    "Right-wing communication practices that violate norms of inclusion, responsiveness, and reasoned conflict resolution underlie rising intolerance and divisive nationalism in democracies.",
+    "Illiberal engagement creates 'transgressive publics' that seek to exclude others, in contrast to 'counter publics' that seek inclusion in liberal democratic systems.",
+    "Styles of communication indicate the quality of democratic life, and communication systems can either erode or legitimize other political institutions.",
+    "The degradation of communication practices tends to lead declines in other institutional areas such as rule of law, judicial integrity, and clean elections.",
+    "The rise of illiberal spheres marks a 'third structural transformation' of democratic communication driven by economic disruptions, declining trust, and changing media technologies.",
+    "The radical right has been more successful than the fragmented left at consolidating discontent into party-movement formations and alternative communication systems."
+  ],
+  "methods": [
+    "The authors build a comparative theoretical framework contrasting the operating principles of liberal and illiberal public spheres across dimensions such as participation, media roles, information sources, and debate logics.",
+    "They adapt and reinterpret Habermas's public sphere theory, treating his account of existing commercialized liberal democratic spheres as a reference framework rather than a normative ideal.",
+    "The analysis draws on Varieties of Democracy (V-Dem) project data and indicators to chart trends in democratization, autocratization, and institutional erosion.",
+    "They use qualitative national case comparisons (Germany, US, Hungary, Poland) to illustrate variation in degrees of democratic erosion."
+  ],
+  "findings": [
+    "V-Dem data show democratizing nations peaked at 72 in 2001 and fell to 15 by 2021, with consolidated democracies declining from 42 in 2012 to 34 in 2021.",
+    "Declining institutional trust (US government trust fell from over 75% in 1964 to 20% in 2022) may motivate disaffected citizens to seek alternative information sources.",
+    "Right-wing communication displays 'asymmetrical polarization,' with leaders and publics engaging far more extremist content aided by platform algorithms.",
+    "Illiberal media spheres vary in form, from overt government control in Poland to oligarchical ownership in Hungary to dense right-wing network outlets in the US.",
+    "Digital platforms enable multidirectional flows linking central leadership to the extreme periphery, breaking traditional gatekeeping and spreading hate and disinformation faster than conventional news."
+  ],
+  "contributions": [
+    "Introduces the concept of 'illiberal public spheres' and a comparative framework (Table 1) distinguishing liberal and illiberal communication logics.",
+    "Offers a corrective to scholarship that focuses on why egalitarian democratic ideals are remote, shifting attention to systematic disruption of mainstream communication and institutional authority.",
+    "Distinguishes 'transgressive publics' (seeking exclusion) from 'counter publics' (seeking inclusion).",
+    "Integrates actors, institutions, and digital platforms into analysis, specifying sources of disruptive communication beyond journalists, users, and platforms.",
+    "Proposes a research agenda for comparative, empirical study of illiberal spheres across a continuum from high-functioning democracies to authoritarian regimes."
+  ],
+  "limitations": [
+    "V-Dem measures used are broad expert ratings about discourse tone, reasoned debate, and freedom of expression rather than fine-grained indicators.",
+    "Scholars currently use different standards for defining radical-right media sites and estimating public engagement.",
+    "Social media companies severely limit access to data, inhibiting fine-grained studies of popular engagement.",
+    "Detecting sources and validity of information is expected to become increasingly difficult as AI becomes more integrated into political communication."
+  ],
+  "framing": "The paper positions itself within democratic theory, empirical democracy/erosion studies, and political communication, engaging the literature on democratic backsliding and autocratization and reworking Habermasian public sphere theory. It responds to scholarship lamenting the distance from egalitarian democratic ideals by refocusing on the communicative mechanisms of liberal democratic erosion.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 15,
+    "verified": 14,
+    "relocated": 1,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

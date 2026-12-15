@@ -17,6 +17,7 @@ Analysis of how social and traditional media interplay to amplify political pola
 - [[Barbera2015-fw]]
 - [[Barbera2015-je]]
 - [[Benkler2018-lw]]
+- [[Bennett2024-sl78]]
 - [[Bennett2025-xs]]
 - [[Brady2026-ln]]
 - [[Cabbuag2024-me]]

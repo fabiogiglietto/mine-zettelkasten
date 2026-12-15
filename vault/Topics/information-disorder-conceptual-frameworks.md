@@ -23,6 +23,7 @@ Foundational conceptual and taxonomic work on misinformation, 'fake news,' and t
 - [[Bechmann2026-dr]]
 - [[Benkler2018-lw]]
 - [[Bennett2018-ys]]
+- [[Bennett2024-sl78]]
 - [[Bennett2025-xs]]
 - [[Bergeron-Boutin2026-yh]]
 - [[Berlinski2023-rj]]

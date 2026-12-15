@@ -5847,10 +5847,28 @@
       "slack_pending": false,
       "social_pending": true,
       "last_processed": "2026-12-14T08:46:03.417143+00:00"
+    },
+    "bibtex:Bennett2024-sl78": {
+      "note_path": "Papers/Bennett2024-sl78.md",
+      "topics": [
+        "political-polarization-partisanship",
+        "information-disorder-conceptual-frameworks"
+      ],
+      "assign_fp": "2da2d75c466e669a09d242f57d2f541c78f9c5b2f2024a036094694b432c74c6",
+      "doi": "10.1177/02673231231217378",
+      "title": "Communication and democratic erosion: The rise of illiberal public spheres",
+      "pdf_source": "drive",
+      "content_hash": "9f8a919ca73c9b059fab6ee3dfe83454ccce99fa40b1932307cde7600f269fe2",
+      "podcast_linked": false,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-15T10:16:03.779379+00:00",
+      "kind": "team",
+      "submitted_by": "GiadaM. / Uniurb"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 5,
+  "papers_since_cluster": 6,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {
