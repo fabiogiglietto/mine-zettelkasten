@@ -5841,12 +5841,12 @@
       "doi": "",
       "title": "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
       "pdf_source": "drive",
-      "content_hash": "260448aea53d68733aac46118f619ab3adb6f5a6cd42a1d347600e0f252d5699",
-      "podcast_linked": false,
+      "content_hash": "7bae7a361e77ed8f28cac3e1ec8ddf47deaf0c9aeafb25130d69d22e6f317fe9",
+      "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
       "social_pending": true,
-      "last_processed": "2026-12-14T08:46:03.417143+00:00"
+      "last_processed": "2026-12-16T15:44:31.404192+00:00"
     },
     "bibtex:Bennett2024-sl78": {
       "note_path": "Papers/Bennett2024-sl78.md",
