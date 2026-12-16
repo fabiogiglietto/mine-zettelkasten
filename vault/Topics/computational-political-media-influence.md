@@ -55,6 +55,7 @@ Papers using large-scale computational or quasi-experimental methods to study po
 - [[Hackenburg2025-dj]]
 - [[Hackenburg2026-ud]]
 - [[Hu2026-sl26]]
+- [[Huszr2022-sl94]]
 - [[Inacio-da-Silva2026-zf]]
 - [[Jaidka2026-sl34]]
 - [[Karlsson2026-hd]]

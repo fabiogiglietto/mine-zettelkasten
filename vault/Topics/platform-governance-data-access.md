@@ -48,6 +48,7 @@ Study of how platform policies, API restrictions, and regulatory frameworks such
 - [[Heiss2026-qv]]
 - [[Holt2026-zq]]
 - [[Hurcombe2025-cs]]
+- [[Huszr2022-sl94]]
 - [[Iannelli2018-ebd918b7]]
 - [[Jurg2025-ur]]
 - [[Karo2026-dn]]

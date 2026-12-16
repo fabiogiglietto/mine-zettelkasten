@@ -5865,10 +5865,28 @@
       "last_processed": "2026-12-15T10:16:03.779379+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
+    },
+    "bibtex:Huszr2022-sl94": {
+      "note_path": "Papers/Huszr2022-sl94.md",
+      "topics": [
+        "computational-political-media-influence",
+        "platform-governance-data-access"
+      ],
+      "assign_fp": "048463154769bf0e2d703a82daaff4acd719083e791998cb168bb8408f0321ef",
+      "doi": "10.1073/pnas.2025334119",
+      "title": "Algorithmic amplification of politics on Twitter",
+      "pdf_source": "drive",
+      "content_hash": "eb8315f5d90453484dbb1e2ef8b5422fc51098ba22f121c6e328adf72f7df404",
+      "podcast_linked": false,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-16T02:35:08.136226+00:00",
+      "kind": "team",
+      "submitted_by": "GiadaM. / Uniurb"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 6,
+  "papers_since_cluster": 7,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {

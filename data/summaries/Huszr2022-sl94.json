@@ -1,0 +1,131 @@
+{
+  "abstract": "This paper audits how Twitter's home timeline personalization algorithms amplify political content, drawing on a long-running randomized experiment that kept a control group of Twitter users on a reverse-chronological feed. Analyzing tweets from elected legislators in seven countries and 6.2 million news articles shared in the United States, the authors measure an 'amplification ratio' comparing reach in the algorithmic treatment group versus the chronological control group. They find that mainstream right-wing parties and right-leaning US news sources receive higher algorithmic amplification than their left-leaning counterparts, while finding no evidence that algorithms amplify far-left or far-right extremes over moderates.",
+  "key_claims": [
+    "In six of seven countries studied, the mainstream political right receives higher algorithmic amplification than the mainstream political left.",
+    "Algorithmic amplification in the US media landscape favors right-leaning news sources.",
+    "Contrary to common public belief, algorithms do not amplify far-left or far-right political groups more than moderate ones.",
+    "At the level of individual politicians, there is no statistically significant association between a politician's party affiliation and their amplification."
+  ],
+  "methods": [
+    "The study uses a randomized experiment maintained since June 2016 that assigned a control group of about 1% of global users to a reverse-chronological feed free of personalization, compared with a treatment group experiencing the personalized timeline.",
+    "The authors define an amplification ratio comparing the reach of a set of tweets in the treatment group versus the control group, normalized so 0% means equal proportional reach.",
+    "They identified 3,634 Twitter accounts of currently serving legislators across seven countries from public data sources including Wikidata and government websites.",
+    "They used two independently curated media bias-rating datasets, AllSides and Ad Fontes Media, which classify US news sources on a five-point Left-to-Right scale.",
+    "Amplification is measured by counting 'linger impression' events, registered when at least 50% of a tweet is visible for at least 500 ms.",
+    "A leave-one-out procedure was used to identify significant positive and negative outlier news sources within each media bias category."
+  ],
+  "findings": [
+    "Pairwise comparison of the largest mainstream left and right parties showed a statistically significant advantage favoring the right in all countries except Germany.",
+    "The amplification effect was strongest in Canada (Liberals 43% vs Conservatives 167%) and the UK (Labor 112% vs Conservatives 176%).",
+    "Amplification varies substantially within each party, with some politicians amplified up to 400% and others below 0%.",
+    "Far-left and far-right parties were generally amplified less than moderate or centrist parties in the same country.",
+    "Using AllSides ratings, more partisan sources were amplified more than Center sources and the partisan Right marginally more than the partisan Left.",
+    "Ad Fontes ratings showed a notably low 10.5% amplification for the partisan Left, with smaller differences among remaining categories.",
+    "BuzzFeed News, LA Times, and Breitbart were negative outliers, while Fox News and New York Post were positive outliers within their bias categories.",
+    "No consistent cross-country pattern emerged for whether personalization favors governing coalition or opposition."
+  ],
+  "contributions": [
+    "Provides large-scale quantitative evidence from a randomized experiment on algorithmic amplification of political content on Twitter.",
+    "Delivers what the authors describe as the most comprehensive audit of an algorithmic recommender system and its effects on political content, spanning seven countries and 6.2 million news articles.",
+    "Introduces an amplification-ratio measure contrasting ranked and chronological timelines based on linger impressions.",
+    "Distinguishes between group-level and individual-level amplification to show these can lead to seemingly different conclusions."
+  ],
+  "limitations": [
+    "Interaction/peer effects in the social network mean the experiment violates the Stable Unit Treatment Value Assumption, so it cannot provide unbiased estimates of causal quantities like average treatment effect.",
+    "Peer effects likely cause reported statistics to underestimate the true causal effects of personalization.",
+    "The treatment (ranking experience) changed over time and these changes depend on the experiment itself.",
+    "Findings depend critically on the choice of media bias dataset, and the two rating schemes (AllSides and Ad Fontes) disagree, especially on left-leaning publications.",
+    "Analysis covers only the home timeline, not other forms of algorithmic content curation on the platform.",
+    "Turkey was excluded due to limited availability of legislators' accounts."
+  ],
+  "framing": "The paper positions itself within the scholarly and public debate over whether social media personalization algorithms exhibit political bias, connecting to research on filter bubbles, echo chambers, polarization, and algorithmic auditing. It frames itself as the largest systematic study contrasting ranked timelines with chronological ones on Twitter, responding to calls from policymakers and researchers for greater transparency about how algorithms shape exposure to political content.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 18,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
