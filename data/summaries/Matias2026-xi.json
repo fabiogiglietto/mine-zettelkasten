@@ -1,0 +1,97 @@
+{
+  "abstract": "This Comment argues that as research partnerships between academia and technology companies expand from social-media platforms to AI firms, scientists urgently need agreed ground rules to protect scientific independence. The authors document how technology companies have historically controlled and limited independent research, and propose a six-step decision framework for researchers to evaluate corporate partnerships and data-access initiatives. They contend that while well-structured partnerships can produce useful science, structural problems in gathering evidence ultimately require structural solutions such as public funding and legally mandated data-access regimes.",
+  "key_claims": [
+    "Much of the most consequential evidence about technology's risks has come from the companies themselves rather than from independent science, partly because companies limit external research.",
+    "Independent technology researchers face a growing dilemma over how to serve as scientific experts while working within boundaries set by companies that control crucial resources.",
+    "Even companies that pursue research partnerships to address these concerns have a poor record of delivering on their promises.",
+    "Structural problems in how scientific evidence is gathered require structural solutions such as public funding or legally mandated data-access regimes.",
+    "Society needs a new deal for scientific enquiry into technology's effects, requiring coordinated effort across governments, civil society and industry."
+  ],
+  "methods": [
+    "The authors draw on nearly two decades of experience in computational social science to propose a six-step framework of questions to evaluate corporate partnerships.",
+    "They cite a 2026 survey by the Coalition for Independent Technology Research covering 57 investigators, laboratories and organizations from more than a dozen countries.",
+    "They analyzed 187 studies involving technology platforms published in leading journals between 2004 and 2025."
+  ],
+  "findings": [
+    "In the 2026 survey, 83% of respondents reported facing one or more barriers to accessing data.",
+    "Three-quarters of findings in the 187 analyzed studies could not be replicated, largely due to reliance on exclusive company data or restricted methods.",
+    "Court documents revealed Meta internally discussed a 'whisper strategy' to turn academics against a critic of social-media platforms.",
+    "Studies of Wikipedia remain re-analysable and replicable 25 years after its founding, exemplifying post-publication openness."
+  ],
+  "contributions": [
+    "Provides a six-step decision framework of questions (company's past behaviour, internal resources and safeguards, scope for new discoveries, diversity of permitted methods, control of dissemination, and post-publication conditions) for evaluating technology-industry partnerships.",
+    "Documents the systematic barriers and failures of academia-industry research partnerships with social-media and AI companies.",
+    "Frames the need for a 'new deal' between science and technology companies as AI firms begin forging academic data-access initiatives.",
+    "Offers decision rules particularly useful for researchers studying high-stakes, fast-moving topics."
+  ],
+  "limitations": [
+    "The authors state that the six decision rules alone cannot resolve the structural dilemma facing independent science when technology firms hold an increasing share of research resources and wealth.",
+    "The authors declare competing interests."
+  ],
+  "framing": "The piece positions itself within computational social science and science-policy debates about scientific independence, invoking Mertonian norms of communal knowledge production and organized scepticism. It situates technology companies alongside other industries (such as tobacco) that have historically exercised control over independent scientific enquiry, and ties the argument to emerging regulatory regimes like the EU Digital Services Act and GDPR.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 12,
+    "verified": 12,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

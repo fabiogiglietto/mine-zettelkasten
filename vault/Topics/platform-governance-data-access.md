@@ -56,6 +56,7 @@ Study of how platform policies, API restrictions, and regulatory frameworks such
 - [[Kuznetsova2026-hw]]
 - [[Lewandowsky2026-ob]]
 - [[Lukito2026-nb]]
+- [[Matias2026-xi]]
 - [[McNally2025-dn]]
 - [[Miller2026-cp]]
 - [[Moran2025-qn]]

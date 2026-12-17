@@ -1357,9 +1357,9 @@
         "political-polarization-partisanship"
       ],
       "pdf_source": "drive",
-      "content_hash": "4ccdef2afdca646b5c08dcf208df34272296f3c00f9c44dd639c05c268b3062f",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.261993+00:00",
+      "content_hash": "502fe7cd224abcfb4baa5ad75906f9037978492f3a1075f2760ddc39340af6d3",
+      "podcast_linked": true,
+      "last_processed": "2026-12-17T09:27:14.638664+00:00",
       "assign_fp": "e35802cf4e25a0b499b9f166f44a25e80930d2586d80a7cc484ef7a90753cdc8"
     },
     "bibtex:Donovan2025-ws": {
@@ -5761,12 +5761,12 @@
       "doi": "10.1038/s41586-026-11396-5",
       "title": "Artificial intelligence and the future of public opinion research",
       "pdf_source": "abstract_only",
-      "content_hash": "3031b6d5fc89299adc401d7fe2f5df3b5317ade61f2cc54da9c2045ba705da55",
-      "podcast_linked": false,
+      "content_hash": "fa996431136b776b2dcfd976a20e53fc582fc24056790c1cedfdb2c044717822",
+      "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
       "social_pending": true,
-      "last_processed": "2026-12-08T11:54:19.568222+00:00"
+      "last_processed": "2026-12-17T09:26:56.610902+00:00"
     },
     "bibtex:Heft2026-xm": {
       "note_path": "Papers/Heft2026-xm.md",
@@ -5883,10 +5883,27 @@
       "last_processed": "2026-12-16T02:35:08.136226+00:00",
       "kind": "team",
       "submitted_by": "GiadaM. / Uniurb"
+    },
+    "bibtex:Matias2026-xi": {
+      "note_path": "Papers/Matias2026-xi.md",
+      "topics": [
+        "platform-governance-data-access",
+        "meta-science-of-misinformation-research"
+      ],
+      "assign_fp": "ec829d15ea1e94945e5fd24e2ece4e0fa18d7595661c84ee643651b2d7f57519",
+      "doi": "10.1038/d41586-026-04047-2",
+      "title": "Why science needs a new deal with technology companies",
+      "pdf_source": "drive",
+      "content_hash": "c3748731eb501d9cef5c7e2168f1b3effd581c2a6c97152e021dcbe01e5c3755",
+      "podcast_linked": true,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-17T09:26:47.197570+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 7,
+  "papers_since_cluster": 8,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {
