@@ -5900,10 +5900,52 @@
       "slack_pending": false,
       "social_pending": true,
       "last_processed": "2026-12-17T09:26:47.197570+00:00"
+    },
+    "bibtex:Slack1791219292-sl4b": {
+      "note_path": "Papers/Slack1791219292-sl4b.md",
+      "topics": [
+        "platform-governance-data-access"
+      ],
+      "assign_fp": "f1c343b82914e7e3ffaef6b14c83f5d621c4afa32ce37d9efa0e37a859b42981",
+      "doi": "10.14763/2024.2.1782",
+      "title": "Platform lobbying: Policy influence strategies and the EU's Digital Services Act",
+      "pdf_source": "drive",
+      "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "podcast_linked": false,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-18T04:39:07.264913+00:00",
+      "kind": "team",
+      "submitted_by": "GiadaM. / Uniurb"
+    },
+    "bibtex:Slack1796232497-sl32": {
+      "note_path": "Papers/Slack1796232497-sl32.md",
+      "topics": [
+        "political-polarization-partisanship",
+        "computational-text-methods-llms"
+      ],
+      "assign_fp": "a482f62af0f14c2f9b005c88d49f328ef50ef68924fa881a9d2bcc81c566e13c",
+      "doi": "",
+      "title": "Mapping And Measuring Topological Polarization An Embedding Based Approach For Social Networks",
+      "pdf_source": "drive",
+      "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "podcast_linked": false,
+      "slack_posted": true,
+      "social_pending": true,
+      "last_processed": "2026-12-18T04:39:34.120274+00:00",
+      "kind": "team",
+      "submitted_by": "Nicola Righetti"
+    },
+    "bibtex:Marino2026-14665e93": {
+      "note_path": "Papers/Marino2026-14665e93.md",
+      "topics": [],
+      "superseded_by": "bibtex:Marino2026-slef",
+      "slack_posted": true,
+      "last_processed": "2026-12-18T04:39:36.200288+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 8,
+  "papers_since_cluster": 10,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {
@@ -5944,6 +5986,20 @@
       "reason": "Identical authors, title, year, and arXiv URL (same ID/version), with abstracts describing the same methodology and critique.",
       "source": "claude",
       "model": "claude-sonnet-5"
+    },
+    "bibtex:Slack1793698742-slae|bibtex:noauthor_undated-hb": {
+      "same_work": false,
+      "confidence": "low",
+      "reason": "Both records lack metadata except a PDF URL for A and an abstract for B about Castells' book, with no overlapping identifying details to confirm they are the same work.",
+      "source": "claude",
+      "model": "claude-sonnet-5"
+    },
+    "bibtex:Marino2026-14665e93|bibtex:Marino2026-slef": {
+      "same_work": true,
+      "confidence": "high",
+      "reason": "same DOI deposit (10.1080/1369118x.2026.2696929)",
+      "source": "doi",
+      "model": ""
     }
   }
 }

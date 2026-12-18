@@ -1,0 +1,143 @@
+{
+  "abstract": "The paper introduces 'embedding-based pole-distance scaling,' an unsupervised framework for measuring topological polarization—structural separation among nodes based on interaction patterns—in social networks. Nodes are embedded in a continuous vector space, structural poles are induced automatically, and each node receives a continuous score based on its distance to those poles, with an entropy-based metric summarizing network-wide alignment clarity. The method requires no node labels, ideological anchors, or manual classification, and is validated on empirical and simulated networks to show it recovers known structural divisions and distinguishes polarized from non-polarized topologies.",
+  "key_claims": [
+    "The framework measures topological polarization—structural separation among nodes—without requiring ideological labels, anchor accounts, or manual coding.",
+    "A continuous, node-level, vector-based measure provides a more nuanced and analytically flexible view of polarization than hard clustering methods that force nodes into distinct groups.",
+    "The approach generalizes to multi-polar configurations rather than assuming a single binary or unidimensional split.",
+    "A node-level entropy-based metric provides a global summary of polarization that reflects uncertainty in structural alignment and detects diffuse or asymmetric patterns.",
+    "Interpretation of topological separation as polarization depends on the semantics of the ties; the method suits affinity/endorsement networks and should be read as structural separation otherwise."
+  ],
+  "methods": [
+    "The general framework consists of five steps: embed the graph, induce k structural poles, score each node relative to the poles, convert distances to membership profiles, and summarize with an entropy-based network score.",
+    "The evaluated implementation uses DeepWalk random-walk embeddings, KMeans centroid pole induction, and cosine-distance node scoring.",
+    "Structural poles are induced by clustering node embeddings with KMeans, with centroids used as poles in distance scoring.",
+    "For k greater than 2, a margin-calibrated probability map converts node-to-pole distances into soft memberships to avoid near-uniform softmax probabilities; for k=2 a signed one-dimensional score is derived.",
+    "The network-level polarization score is defined as one minus the mean normalized Shannon entropy of node membership profiles, so higher values indicate clearer alignment.",
+    "Validation withheld labels during estimation and used them only afterward to benchmark recovery, with baselines being Louvain, exact-k spectral clustering, and a spectral Gaussian-mixture model.",
+    "Robustness was assessed with embedding-dimension stability (adjusted Rand index across dimensions and seeds), wrong-k sensitivity, ablations of distance metric and pole rule, and null/weak synthetic controls."
+  ],
+  "findings": [
+    "On Zachary's karate club, pole-distance scaling achieved AUPRC of 1.000 and balanced accuracy of 0.972 across 20 seeds; on the political blogosphere it reached AUPRC 0.978, balanced accuracy 0.956, and ARI 0.834.",
+    "On the European Parliament retweet network with eight group labels, the method matched Louvain on ARI (0.808 vs 0.795) while additionally yielding continuous membership rankings with macro AUPRC 0.884.",
+    "In the political-books network, node-level entropy distinguished the nominally neutral category (mean normalized entropy 0.626) from conservative (0.479) and liberal (0.437) books.",
+    "In synthetic stress tests the global polarization score tracked structural separation, rising from 0.147 in the null Erdos–Renyi condition to 0.701 in the strong SBM, while the weak SBM remained near chance for all methods.",
+    "Multi-pole validation recovered known groups well, with mean ARI 0.957 for three-block SBMs and 0.937 for four-block SBMs.",
+    "KMeans centroids outperformed an extreme-node pole rule in ablations (e.g., ARI 0.834 vs 0.123 on polblogs), though both worked on the strong binary SBM.",
+    "The uncalibrated softmax leaves multi-pole entropy near maximum even with strong recovery, while the conservative margin calibration raises true certainty without inflating null or weak controls."
+  ],
+  "contributions": [
+    "A fully unsupervised graph-embedding framework (embedding-based pole-distance scaling) for measuring topological polarization without ideological labels or anchors.",
+    "A continuous node-level polarization score based on distances to automatically induced structural poles, applicable to both binary and multi-polar configurations.",
+    "An entropy-based network-level metric summarizing alignment clarity, able to expose ambiguous or intermediate nodes rather than forcing hard assignments.",
+    "An accompanying Python package and validation across empirical, synthetic, and multi-group networks so researchers can reproduce analyses and apply the method to other data.",
+    "An explicit separation between a general framework and one concrete implementation (DeepWalk, KMeans, cosine distance), framed as swappable defaults."
+  ],
+  "limitations": [
+    "DeepWalk embedding geometry derives from random-walk co-occurrence and does not yield inherently interpretable global axes, so poles should not be assumed to carry ideological or semantic meaning.",
+    "In networks with multiple overlapping dimensions, induced poles may reflect separation along dimensions unrelated to ideology.",
+    "Embedding-dimension stability is only a diagnostic and cannot establish the substantive reality or meaning of recovered groups.",
+    "The implementation is designed for unsigned affinity or interaction networks; signed networks require dedicated methods or future extensions.",
+    "Selecting the number of poles k remains a substantive decision, and external category counts need not map one-to-one onto topologically distinct poles; P(G) is certainty conditional on k, not an automatic pole-count criterion.",
+    "The entropy summary is only comparable across networks of similar density, since sparse graphs mechanically raise node-level uncertainty and may overestimate it.",
+    "Interpretation as polarization is contingent on tie semantics; for antagonistic or exogenously constrained networks distance reflects structural separation, not ideological opposition."
+  ],
+  "framing": "The paper situates itself in the methodological literature on measuring political polarization in social networks, positioning topological separation as an interactional, relational conception of polarization in the tradition of Yarchi et al. (2021) and network-based measures emphasizing homophily, modularity, and random walks. It positions pole-distance scaling as a complement to community detection and as an unsupervised alternative to supervised approaches that require ideological anchors (Barberá 2015) or manual coding.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 9,
+        "verified": false
+      }
+    ],
+    "findings": [
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 18,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "methods",
+        "index": 6
+      }
+    ],
+    "ratio": 0.947
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

@@ -15,6 +15,7 @@ source_url: https://doi.org/10.1080/1369118x.2026.2696929
 podcast_url: 
 pdf_available: true
 discovery_date: 2026-07-09T12:08:33.180985Z
+supersedes: Marino2026-14665e93
 ---
 
 # Measuring partisan community dynamics: a longitudinal analysis of affective engagement in pro-Bolsonaro Facebook networks

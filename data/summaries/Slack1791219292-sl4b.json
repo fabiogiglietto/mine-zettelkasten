@@ -1,0 +1,143 @@
+{
+  "abstract": "This paper examines how platform companies seek to lobby and influence policymakers during contested regulatory episodes, using the EU's Digital Services Act (DSA) negotiations from 2019-2022 as a case study. The authors argue that research on platform power has over-emphasised novel, consumer-facing mobilisation tactics while neglecting classic corporate lobbying strategies and the role of specific institutional contexts. Drawing on business power and interest-group literature, they develop a five-part typology of policy influence strategies and apply it to the DSA using freedom of information requests, the EU Transparency Register, and watchdog reporting. They find that platforms relied chiefly on classic access lobbying and coalition building rather than the user-facing mobilisation some scholars expected.",
+  "key_claims": [
+    "Platform firms, despite their novel characteristics, wield classic forms of corporate influence long studied in political science and should be understood as corporations within the global economic and political system.",
+    "Policy influence and lobbying are an important and understudied component of the political power of platform companies.",
+    "Platform policy influence can be organised into five ideal-typical strategies: access lobbying, coalition building, stakeholder mobilisation, public relations, and funding.",
+    "The success of corporate lobbying is mediated by firm characteristics and by the specific institutional context, so platform firms should not be treated as a uniformly all-powerful monolith.",
+    "Contrary to recent scholarship emphasising consumer mobilisation, platform firms did not deploy user-facing tactics during the DSA but relied on classic access lobbying and coalition building."
+  ],
+  "methods": [
+    "The authors synthesise interdisciplinary literature on business power, corporate lobbying, and tech-industry lobbying to build a five-part typology of policy influence strategies.",
+    "They conduct an exploratory case study of platform influence during the EU DSA negotiations covering the period from the DSA's 2019 announcement to its 2022 entry into force.",
+    "They draw on transparency watchdog NGO research (Corporate Europe Observatory, LobbyFacts) and media coverage from outlets such as Politico and Euractiv.",
+    "They use the EU Transparency Register and internal documents (emails, meeting minutes, memos) obtained through Freedom of Information Requests from the Commission and member states."
+  ],
+  "findings": [
+    "Google and Meta/Facebook had the highest numbers of declared official lobbying meetings in the EU, with meetings occurring at multiple institutional levels.",
+    "A leaked Google strategy document revealed detailed plans for direct policymaker influence across EU institutions, including pressure on Commissioner Breton and leveraging the US government.",
+    "Firm size and status shaped access: large firms secured high-level Commissioner meetings while smaller lobby groups like the EHHA were rebuffed and offered lower-ranking officials.",
+    "Platform firms funded front groups such as Allied for Startups and SME Connect to advance an 'SMEs against the DSA' agenda without disclosing their financing.",
+    "Some medium-sized tech coalitions, like the Spotify-launched Coalition of App Fairness, lobbied for stronger rules against larger gatekeepers rather than to weaken the DSA.",
+    "Firms spread economic-harm arguments through traditional print media; Amazon spent over 8 million Euro on a German print campaign in 2021, more than double its Brussels lobbying spend.",
+    "Industry funded research such as a Google-financed ECIPE study predicting large GDP and consumer welfare losses from the DSA."
+  ],
+  "contributions": [
+    {
+      "text": "It develops an institutionally situated, five-part typology of platform policy influence strategies bridging platform studies and political science literature on business power."
+    },
+    {
+      "text": "It provides an empirical case study of platform lobbying during the DSA using FOI requests, the Transparency Register, and watchdog data."
+    },
+    {
+      "text": "It challenges the prevailing emphasis on consumer mobilisation by showing that classic access lobbying and coalition building dominated the DSA episode."
+    },
+    {
+      "text": "It generates forward-looking hypotheses about how the EU's multilevel institutional context conditions platform influence strategies."
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The long, distributed, and opaque nature of EU negotiations makes it difficult to confidently assess the actual influence of specific stakeholder groups on the regulatory outcome.",
+      "page": 10,
+      "quote": "This long and distributed process of negotiation makes it difficult to make confident assessments of the political influence"
+    },
+    {
+      "text": "The study does not empirically measure the effects of advertising or PR campaigns on actor preferences or causally isolate platform influence on the DSA's final text.",
+      "page": 18,
+      "quote": "we have not attempted to empirically assess the potential effects of various targeted digital advertising or print PR campaigns"
+    },
+    {
+      "text": "Watchdog NGO reporting carries a selection bias toward controversial moments where corporations appear successful rather than where lobbying fails.",
+      "page": 7,
+      "quote": "their reports and publications focus on controversial moments where corporations seem to have gotten their interests across"
+    },
+    {
+      "text": "Observability is limited because much lobbying happens behind closed doors, transparency registers have weak enforcement, and FOI documents can be heavily redacted.",
+      "page": 17,
+      "quote": "much activity happens outside the public domain, with lobbying happening “inside” policymaker offices in closed-door meetings"
+    }
+  ],
+  "framing": "The paper positions itself within the interdisciplinary literature on platform power, deliberately bridging it with political science and public policy scholarship on business power, corporate lobbying, and interest-group politics. It argues against treating platform influence as purely novel, instead situating it within classic theories of 'voice', inside/outside lobbying, and the mediating role of institutional context, engaging especially with Culpepper and Thelen's account of consumer-facing platform power.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      },
+      {
+        "page": 10,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 15,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 17,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 16,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

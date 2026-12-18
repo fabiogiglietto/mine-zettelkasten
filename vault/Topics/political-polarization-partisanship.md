@@ -75,6 +75,7 @@ Analysis of how social and traditional media interplay to amplify political pola
 - [[Sarmiento2025-as]]
 - [[Schemer2026-mh]]
 - [[Schulz2026-ts]]
+- [[Slack1796232497-sl32]]
 - [[Starbird2025-jj]]
 - [[Tai2026-qk]]
 - [[Tornberg2025-ir]]

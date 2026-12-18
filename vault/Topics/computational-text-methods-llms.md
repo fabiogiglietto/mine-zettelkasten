@@ -68,6 +68,7 @@ Methodological work applying and validating large language models, embeddings, a
 - [[Rodriguez_Farres2025-sg]]
 - [[Sarmiento2025-as]]
 - [[Slack1782736288-sl09]]
+- [[Slack1796232497-sl32]]
 - [[Szabo2026-rd]]
 - [[Tan2024-vl]]
 - [[Triedman2025-uy]]

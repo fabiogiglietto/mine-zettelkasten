@@ -79,6 +79,7 @@ Study of how platform policies, API restrictions, and regulatory frameworks such
 - [[Schulte2026-df]]
 - [[Simeone2025-vo]]
 - [[Slack1787858551-sl4d]]
+- [[Slack1791219292-sl4b]]
 - [[Tonneau2025-bv]]
 - [[Unknown2025-ed60bc90]]
 - [[Vincent_undated-re]]
