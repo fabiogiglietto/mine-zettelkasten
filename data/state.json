@@ -5941,7 +5941,9 @@
       "topics": [],
       "superseded_by": "bibtex:Marino2026-slef",
       "slack_posted": true,
-      "last_processed": "2026-12-18T04:39:36.200288+00:00"
+      "last_processed": "2026-12-18T04:39:36.200288+00:00",
+      "podcast_linked": true,
+      "content_hash": "6366542548a6695d2e09b4bcf6f7ede62ba864b13744ea7da61dc4f0664d789d"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
