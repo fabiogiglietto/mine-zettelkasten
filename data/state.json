@@ -43,9 +43,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "dada899fdb4f213e34aeeef6ce18d178f6fbcc838ab90d3e59992d5b5537212f",
+      "content_hash": "da23c267c7cd051e06d6952483b8ba6eb925e2e8bd5884fd86072cd1ba748ade",
       "podcast_linked": true,
-      "last_processed": "2026-05-17T10:31:30.225963+00:00",
+      "last_processed": "2026-12-18T11:04:32.050338+00:00",
       "assign_fp": "997a1ab23291a1aa1549b72ad4b7dbe197df72b84aebdc7145425b4250f89f7a"
     },
     "bibtex:Mahl2026-hc": {
@@ -1548,9 +1548,9 @@
         "survey-measurement-validity"
       ],
       "pdf_source": "drive",
-      "content_hash": "3dc6f534c0059e35bb058991fd1f179e99a564a8a7316c995f298a9b16d4edb9",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.264005+00:00",
+      "content_hash": "3c76da3038c3eccbd2f911811706b4afc9e96d9cd182a68eee5268fe4f755bb3",
+      "podcast_linked": true,
+      "last_processed": "2026-12-18T11:04:49.348561+00:00",
       "assign_fp": "99c29638e16302eb89884e62523dc7fac3e77b45c607be9f36d0dc1aaaa42d92"
     },
     "bibtex:Rieder2025-ju": {
@@ -1658,9 +1658,9 @@
         "generative-ai-disinformation"
       ],
       "pdf_source": "drive",
-      "content_hash": "4265ef31fbe9281205c9323fabaaabaee2a8cb115f8914fcf946eb807c74eb1a",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.264955+00:00",
+      "content_hash": "7e4fa88886fe0ba63469ce0badf42927c2378bcc28f82ec4f6829e11d8d1682b",
+      "podcast_linked": true,
+      "last_processed": "2026-12-18T11:05:25.782584+00:00",
       "assign_fp": "fc60f30790de0fe2bbafeaed4c712a1e17dae1647a56f1f9bb9d2a27c2448215"
     },
     "bibtex:Gerard2025-br": {
@@ -1730,9 +1730,9 @@
         "comparative-cross-national-elections"
       ],
       "pdf_source": "abstract_only",
-      "content_hash": "9cea2f8ef879958d25d0ba6b17470292749f606e836b43f899f0cb6c660f93da",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.265832+00:00",
+      "content_hash": "3dce8f017ad78ee495966a73f2c32630bdde178fdd107b9c83d7622c7efaaf1e",
+      "podcast_linked": true,
+      "last_processed": "2026-12-18T11:05:02.800224+00:00",
       "assign_fp": "7394167d7db962436425f1a983b9e17141f24238fe557b4d887235aa8ec6f5c7"
     },
     "bibtex:Gattermann2025-yx": {
@@ -3940,11 +3940,11 @@
       "doi": "",
       "title": "\"Sticking their heads out above the parapets\": Lived Experiences of Legal Risks in Research",
       "pdf_source": "drive",
-      "content_hash": "60e7da3a3ee3959b4f7a53f2511e87fac1f027178b3b8484368995cbff28c587",
+      "content_hash": "58bc33c3a46cb591d20805061dcf1b5acb9fa7a2c7873ab9131261b62002268d",
       "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-09-16T12:50:10.732348+00:00"
+      "last_processed": "2026-12-18T11:04:19.332500+00:00"
     },
     "bibtex:Slack1783507719-slc1": {
       "note_path": "Papers/Slack1783507719-slc1.md",
@@ -5944,10 +5944,27 @@
       "last_processed": "2026-12-18T04:39:36.200288+00:00",
       "podcast_linked": true,
       "content_hash": "6366542548a6695d2e09b4bcf6f7ede62ba864b13744ea7da61dc4f0664d789d"
+    },
+    "bibtex:Bak-Coleman2026-mq": {
+      "note_path": "Papers/Bak-Coleman2026-mq.md",
+      "topics": [
+        "meta-science-of-misinformation-research",
+        "computational-political-media-influence"
+      ],
+      "assign_fp": "4c93e06d68512c305f107a6ad6c16554d06850dc2039fbccadb92e0658cc4e49",
+      "doi": "10.1038/s41467-026-79963-y",
+      "title": "Moving towards informative and actionable social media research by combining observational and experimental approaches",
+      "pdf_source": "drive",
+      "content_hash": "42565be2f28cf4fdb788203ed0b22f3615719a1f7da57a203acce7780e13e3a1",
+      "podcast_linked": true,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-18T11:03:50.109741+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 10,
+  "papers_since_cluster": 11,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {

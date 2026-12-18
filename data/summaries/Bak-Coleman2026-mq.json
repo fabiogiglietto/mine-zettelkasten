@@ -1,0 +1,131 @@
+{
+  "abstract": "This perspective argues that research on social media's societal effects produces conflicting results because social media constitute complex socio-technical systems characterized by coupled networks, feedback loops, and emergent collective phenomena. The authors contend that randomized controlled trials (RCTs), often treated as a gold standard, cannot by themselves reliably infer collective-scale effects because of properties such as emergence, hysteresis, feedback loops, and spillover (SUTVA violations). They propose that progress requires epistemic pluralism—triangulating observational, experimental, and theoretical/model-based approaches—and shifting focus from debating net linear effects toward mechanistic explanations and testing actionable, targeted interventions, including group-level (graph cluster) randomization.",
+  "key_claims": [
+    "Conflicting findings about social media's effects stem from the complexity of socio-technical systems in which collective outcomes cannot be inferred from individual-level effects.",
+    "The belief that RCTs are necessary and sufficient to establish causality about social media's societal impacts is a misunderstanding.",
+    "No method inherently produces causal insight; causality depends on the validity of assumptions, which holds for both experiments and observational studies.",
+    "Many outcomes of concern (polarization, misinformation spread, democratic backsliding) are fundamentally collective phenomena that cannot be captured by randomizing individuals.",
+    "Progress requires embracing epistemic pluralism and triangulating observational, experimental, and theoretical approaches rather than privileging RCTs.",
+    "Research should move from net linear effects toward testing actionable, targeted interventions on specific platform features and creator incentives."
+  ],
+  "methods": [
+    "This is a conceptual perspective article that critically reviews and reinterprets existing observational studies, quasi-experiments, and RCTs on social media effects.",
+    "The authors invoke complex-systems theory, identifying four properties—nonlinearity/emergence, hysteresis, feedback loops, and spillover (SUTVA violations)—that complicate causal inference, illustrated with worked examples in boxes.",
+    "They draw analogies to climate science, conservation biology, and public health, which use epistemically pluralistic approaches combining theory, observation, and experiment.",
+    "They propose a triangulation framework and mechanistic/agent-based and contagion models, plus causal discovery methods such as Convergent Cross Mapping (CCM), to bridge micro and macro scales."
+  ],
+  "findings": [
+    "In a Facebook voting experiment, the social contagion effect through friends (280,000 votes) was over five times larger than the direct individual effect (60,000 votes), showing societal estimands can far exceed individual ones.",
+    "Meta collaboration experiments found that altering feed exposure changed what users saw but produced generally smaller, less consistent downstream effects on attitudes such as polarization.",
+    "The Meta chronological-feed experiment violates SUTVA because a user's feed is still populated with algorithmically recommended content reshared by others.",
+    "A browser-add-on experiment on X that re-ranked content directly produced stronger affective polarization effects, which the authors attribute to fewer SUTVA violations from acting at the content level.",
+    "A field experiment on X detected effects only for participants who had not previously used the algorithm, illustrating hysteresis and asymmetric reversibility.",
+    "Modeling of the 2020 US election predicted community notes would minimally reduce misinformation exposure because dissemination occurs before labeling, a prediction later confirmed observationally.",
+    "Observational research found a 23% increase in incivility among US politicians, attributed partly to learning from positive feedback for uncivil tweets."
+  ],
+  "contributions": [
+    "Clarifies why observational and experimental studies of social media frequently conflict, attributing discrepancies to complex-systems properties rather than methodological superiority of one approach.",
+    "Challenges the framing of RCTs as a 'gold standard' and the symmetric dismissal of observational studies as merely correlational.",
+    "Systematically maps four complex-systems properties (emergence/nonlinearity, hysteresis, feedback loops, spillover/SUTVA) onto limitations of social media RCTs, with concrete reappraisals of high-profile studies.",
+    "Proposes a triangulation framework combining observation, experiment, and mechanistic theory, drawing on climate science, ecology, and public health.",
+    "Advocates a shift toward actionable, group-level and creator-focused interventions and graph cluster randomization, and highlights regulatory levers such as the EU Digital Services Act data access mechanism."
+  ],
+  "limitations": [
+    "The authors note that scaling RCTs to collective/group-level designs is technically difficult, expensive, and hard to coordinate.",
+    "They acknowledge a bias-variance tradeoff and reduced statistical power when the unit of analysis becomes a group.",
+    "They note existing research is heavily biased toward studies from and about the US, limiting cross-cultural generalizability.",
+    "They state that comparing experimental and observational results requires standardization of outcome measures, which is currently lacking.",
+    "They acknowledge that quantities of interest are likely time-varying, hysteretic, and heterogeneous, so no single estimate of effect is likely achievable."
+  ],
+  "framing": "The paper situates itself within computational social science and the econometrics-derived 'credibility revolution' on causal inference, reframing social media as a complex adaptive socio-technical system. It argues against method-based hierarchies of evidence and for an epistemically pluralistic, mechanism-oriented triangulation paradigm modeled on climate science, ecology, and public health.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 6,
+        "verified": true
+      },
+      {
+        "page": 7,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": false
+      },
+      {
+        "page": 5,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 16,
+    "relocated": 0,
+    "unverified": [
+      {
+        "field": "findings",
+        "index": 3
+      }
+    ],
+    "ratio": 0.941
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

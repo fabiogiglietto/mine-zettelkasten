@@ -20,6 +20,7 @@ Papers using large-scale computational or quasi-experimental methods to study po
 - [[Arminio2025-tw]]
 - [[Arora2025-tx]]
 - [[Bail2018-fk]]
+- [[Bak-Coleman2026-mq]]
 - [[Bakshy2015-rn]]
 - [[Balluff2026-bv]]
 - [[Barbera2015-fw]]

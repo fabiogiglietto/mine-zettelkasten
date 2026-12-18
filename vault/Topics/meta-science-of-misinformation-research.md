@@ -15,6 +15,7 @@ Papers that step back from primary empirical study to critically assess the misi
 - [[Allen2021-ai]]
 - [[Bak-Coleman2025-pm]]
 - [[Bak-Coleman2026-mk]]
+- [[Bak-Coleman2026-mq]]
 - [[Balluff2026-if]]
 - [[Bennett2018-ys]]
 - [[Bravo2026-ue]]

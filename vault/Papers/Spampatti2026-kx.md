@@ -1,14 +1,14 @@
 ---
 title: "Six insights from climate psychology for the study of misinformation"
 aliases: ["Six insights from climate psychology for the study of misinformation"]
-authors: ["Tobia Spampatti", "Bojana Većkalov", "Sandra Jeanette Geiger", "Sander van der Linden", "Stephan Lewandowsky", "Matthew Hornsey"]
+authors: ["Spampatti, Tobia", "Većkalov, Bojana", "Geiger, Sandra J", "Linden, Sander van der", "Lewandowsky, Stephan", "Hornsey, Matthew"]
 year: 2026
-doi: 10.31234/osf.io/swdrq_v1
+doi: 
 bibtex_key: Spampatti2026-kx
 topics: [meta-science-of-misinformation-research, information-disorder-conceptual-frameworks]
 citation_count: 0
 open_access: false
-source_url: https://doi.org/10.31234/osf.io/swdrq_v1
+source_url: https://scholar.google.com/scholar?q=Six%20insights%20from%20climate%20psychology%20for%20the%20study%20of%20misinformation
 podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Spampatti2026-kx.mp3
 pdf_available: true
 discovery_date: 2026-05-15T05:52:01.125378Z
@@ -16,40 +16,40 @@ discovery_date: 2026-05-15T05:52:01.125378Z
 
 # Six insights from climate psychology for the study of misinformation
 
-> Spampatti, T., Većkalov, B., Geiger, S. J., van der Linden, S., Lewandowsky, S., & Hornsey, M. (2026). Six insights from climate psychology for the study of misinformation. https://doi.org/10.31234/osf.io/swdrq_v1
+> Spampatti, T., Većkalov, B., Geiger, S. J., Linden, S. v. d., Lewandowsky, S., & Hornsey, M. (2026). Six insights from climate psychology for the study of misinformation.
 >
-> [View paper](https://doi.org/10.31234/osf.io/swdrq_v1)
+> [View paper](https://scholar.google.com/scholar?q=Six%20insights%20from%20climate%20psychology%20for%20the%20study%20of%20misinformation)
 
 ## Summary
 
-This Comment argues that misinformation research, as a relatively young field, can accelerate its maturity by borrowing hard-won lessons from climate psychology. The two domains are framed as interconnected global crises — both involving collective-action dilemmas, both targeted by organised opposition from vested interests, and both requiring researchers to navigate politicised terrain. Drawing on this parallel, Spampatti and colleagues distill six insights spanning intervention design, behavioural measurement, contextual generalisability, systems thinking, company collaborations, and collective organisation among researchers, each accompanied by actionable recommendations.
+This Comment article argues that misinformation research, as a comparatively young field, can accelerate its maturity by borrowing from the more established discipline of climate psychology. The authors frame climate change and misinformation as distinct but interconnected global crises that share the same structural tensions — individual versus collective interests, short- versus long-term incentives, and local versus global coordination — and that both face organised opposition from vested interests. Because climate psychology has already weathered decades of coordinated denial, it offers transferable lessons across six domains: intervention design, behavioural measurement, contextual generalisability, systems thinking, company collaborations, and collective organisation among researchers. Each insight is paired with actionable recommendations distilled in a summary box.
 
 ## Key Contributions
 
-- Builds an explicit bridge between climate psychology and misinformation research, treating the former as a more mature analogue.
-- Offers six structured insights with concrete recommendations (summarised in Box 1) for future misinformation work.
-- Highlights underexplored frontiers: offline misinformation, non-Western and non-Anglophone contexts, state-driven disinformation, and system-level interventions such as middleware.
-- Frames researcher resilience and formal collaboration networks as core methodological infrastructure for politically contested topics.
-- Advocates concrete methodological upgrades: intervention tournaments, ManyLabs-style replications, and measurement of consequential real-world behaviour.
+- Builds a cross-disciplinary bridge between climate psychology and misinformation research.
+- Distils six concrete insights, each with actionable recommendations collected in Box 1.
+- Highlights underexplored areas: offline misinformation, non-Western contexts, state-driven disinformation, and system-level interventions such as middleware.
+- Frames researcher organisation and resilience-building as integral to studying topics targeted by vested interests.
+- Advocates methodological practices including intervention tournaments, ManyLabs-style collaborations, and measurement of real-world behaviours.
 
 ## Methods
 
-A perspective/Comment article synthesising literatures across climate psychology and misinformation research, drawing comparative parallels between the two fields' trajectories and distilling six transferable insights with accompanying recommendations.
+The paper is a Comment/perspective piece that synthesises literature across climate psychology and misinformation research. It uses comparative analysis to draw parallels between the trajectories of the two fields, then distils six insights with accompanying recommendations.
 
 ## Findings
 
-- Fewer than 1% of misinformation studies measure real-world, high-impact behavioural outcomes — the field overrelies on cognitive proxies.
-- Political ideology strongly predicts climate attitudes in the US but is a weaker predictor in non-native-English-speaking countries, exposing the limits of US-centric generalisations.
-- Misinformation corrections work unevenly across outcomes (e.g., belief vs sharing) and domains (e.g., conservation vs climate change).
-- Fossil-fuel-funded academic reports skew favourably toward hazardous energy sources, illustrating how company collaborations can distort findings.
-- Misinformation research is heavily concentrated on US partisanship and online social media, with offline and cross-national contexts comparatively neglected.
-- Coordinated efforts like ManyLabs and the IPCC show that organised collaboration improves both evidence quality and resilience to attack.
-- Information provision alone is insufficient; effective interventions must engage motivational, emotional, and social drivers.
+- Fewer than 1% of misinformation studies measure real-world, high-impact behavioural outcomes, reflecting an overreliance on cognitive proxies.
+- Information provision alone is insufficient; interventions should also engage motivational, emotional, and social drivers.
+- Political ideology strongly predicts climate attitudes in the US but is a weaker predictor in non-native-English-speaking countries, illustrating limits of generalisability.
+- Corrections of misinformation can be effective for some outcomes (e.g., belief) and domains (e.g., conservation) but less so for others (e.g., sharing, climate change).
+- Academic reports funded by fossil-fuel interests tend to favour hazardous energy sources over renewables, illustrating the risks of company-funded research.
+- Misinformation research has concentrated heavily on US partisanship and online social media, leaving offline and cross-national contexts understudied.
+- Coordinated efforts such as ManyLabs studies and the IPCC demonstrate how organisation can strengthen evidence quality and researcher resilience.
 
 ## Connections
 
-This piece sits naturally alongside meta-level critiques of the misinformation field's scope, measurement, and prevalence claims — most directly [[Budak2024-ef]] and [[Gonzalez-Bailon2024-rq]], which similarly question the field's empirical priorities and dominant assumptions. Its emphasis on intervention design and resistance to manipulation connects to inoculation and prebunking work represented by [[van-der-Linden2026-jt]] (Sander van der Linden is a coauthor here), while its call to broaden beyond US/online contexts speaks to comparative and cross-national efforts such as [[Humprecht2025-ml]] and [[Cazzamatta2026-lo]]. The call for behavioural rather than cognitive outcomes also resonates with sharing-focused experimental work like [[Mosleh2024-op]] and [[DeVerna2025-dl]].
+This paper sits in the broader conversation about collective behaviour in global crises and in meta-scientific critiques of how misinformation research is conducted, connecting naturally to [[Bak-Coleman2026-mk]] and [[Bak-Coleman2026-mq]] on collective behaviour and research resilience. Its call to move beyond information-provision interventions and cognitive proxies speaks to debates represented by [[van-der-Linden2026-jt]] and [[Lewandowsky2026-ob]], while its concern with generalisability and cross-national context overlaps with work like [[Humprecht2025-ml]].
 
 ## Podcast
 
-A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Spampatti2026-kx.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/fgs-research-radio-climate-psychologys/id1866587707?i=1000768096465)
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Spampatti2026-kx.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/fgs-research-radio-what-climate-denial-teaches-us-about/id1866587707?i=1000768096465)
