@@ -1773,9 +1773,9 @@
         "information-disorder-conceptual-frameworks"
       ],
       "pdf_source": "drive",
-      "content_hash": "b624ef55d3294b085f0a5ef532ef4e9a17f815cd1d6634495fa22bd7c4a092bb",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.266143+00:00",
+      "content_hash": "bcb4b5d1839f0a3f6f3d0131e1753ebeb001212a1188e3542534ad2a5fc282e3",
+      "podcast_linked": true,
+      "last_processed": "2026-12-20T15:09:53.294861+00:00",
       "assign_fp": "d3fba118dc98779caac2405dc0708646e863d7c04839a7c4d6b32cd727f4ca71"
     },
     "bibtex:Bruns2025-fz": {
@@ -5961,10 +5961,27 @@
       "slack_pending": false,
       "social_pending": true,
       "last_processed": "2026-12-18T11:03:50.109741+00:00"
+    },
+    "bibtex:Recuero2026-kx": {
+      "note_path": "Papers/Recuero2026-kx.md",
+      "topics": [
+        "information-disorder-conceptual-frameworks",
+        "comparative-cross-national-elections"
+      ],
+      "assign_fp": "892ad4650398028a3349d5364b4f6291385f151c7be8efb2cf07b0f535ba327c",
+      "doi": "",
+      "title": "Resilience through adaptation: The evolving storyline of disinformation narratives",
+      "pdf_source": "drive",
+      "content_hash": "047e43804e7892171c98dfc4aa18864926e1efefd6d4a0113b0e7ea659b5404c",
+      "podcast_linked": true,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-20T15:09:33.800181+00:00"
     }
   },
   "last_full_cluster": "2026-12-07T15:08:29.222146+00:00",
-  "papers_since_cluster": 11,
+  "papers_since_cluster": 12,
   "register_signals_hash": "5baed4e54bb0854ada669eaf3af7d933fbfad24a6c6b92d86d2883270dc8c428",
   "emergent_fp": "c8a87fdbcc7282df2f05c14c2040c9be218b3d4f579632ac08f326b246f0a198",
   "structure_fps": {

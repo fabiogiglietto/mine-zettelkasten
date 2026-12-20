@@ -105,6 +105,7 @@ Foundational conceptual and taxonomic work on misinformation, 'fake news,' and t
 - [[Prochaska2025-ef]]
 - [[Prochaska2026-pr]]
 - [[Ramos2026-qo]]
+- [[Recuero2026-kx]]
 - [[Rieder2020-sl35]]
 - [[Rogers2026-cy]]
 - [[Rogers2026-zz]]

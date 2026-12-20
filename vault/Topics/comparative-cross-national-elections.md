@@ -48,6 +48,7 @@ Collaborative cross-country research comparing coordinated behaviour, political 
 - [[Nizzoli2020-cf]]
 - [[Oprea2025-lf]]
 - [[Perez-Curiel2026-ld]]
+- [[Recuero2026-kx]]
 - [[Richter2026-bt]]
 - [[Righetti2025-slf9]]
 - [[Rodarte2026-dk]]

@@ -1,0 +1,121 @@
+{
+  "abstract": "This study examines why disinformation persists even after being debunked by journalists and fact-checkers. The authors conceptualize disinformation as an adaptive system of narratives rather than isolated false claims, distinguishing micronarratives (individual false stories) from macronarratives (overarching ideological storylines) connected through intertextuality. Analyzing 812 fact-checked stories from the 2018 and 2022 Brazilian presidential elections through Critical Discourse Analysis, they show that disinformation narratives are resilient, reusing core characters and themes while adapting to new contexts. They argue that effective mitigation must address the discursive and ideological structures that sustain disinformation, not just individual pieces of content.",
+  "key_claims": [
+    "Disinformation should be understood as an adaptive system of narratives operating as discursive practice rather than as isolated false claims.",
+    "The resilience of disinformation is driven by emotional resonance and participatory dynamics, so mitigation must move beyond reactive content moderation.",
+    "Intertextuality is the central mechanism that allows disinformation narratives to adapt and connect across texts while preserving ideological positioning.",
+    "Disinformation adapts by integrating new elements into established storylines rather than replacing previous claims, maintaining ideological continuity.",
+    "Fact-checking is ill-suited to address broad macronarratives because it targets isolated viral claims rather than the underlying ideological storylines."
+  ],
+  "methods": [
+    "The authors apply Critical Discourse Analysis to study how disinformation persists and is rearticulated through narrative structures.",
+    "They analyze a dataset of 812 debunked pieces of disinformation from the 2018 and 2022 Brazilian presidential elections, drawn from three fact-checking agencies (Lupa, Comprova, and Boatos.org).",
+    "Coding focused on characters, themes, framings, and intertextuality, distinguishing micronarratives from macronarratives.",
+    "The coding examined how social actors are constructed through nomination, predication, and legitimation/delegitimation, classifying characters as villains or heroes.",
+    "Macronarratives were reconstructed by examining patterns of intertextuality and recurring connections among micronarratives, characters, and themes."
+  ],
+  "findings": [
+    "Disinformation narratives from 2018 and 2022 used narrative structures that bypassed corrective interventions through adaptive strategies.",
+    "Narrative roles, relationships, and moral alignments of characters remained consistent across cycles while the specific content was incidental and context-driven.",
+    "Lula consistently occupied the villain role, with his 2022 framing intensifying from corrupt politician to a mafia-like criminal and anti-Christian figure.",
+    "Bolsonaro maintained a hero/victim arc, framed as a victim of attack in 2018 and of alleged electoral fraud and persecution in 2022.",
+    "The electoral fraud macronarrative grew from 115 fact-checked micronarratives in 2018 to 246 in 2022, expanding from isolated claims to systemic doubt about the electoral system.",
+    "The Armed Forces shifted from minimal presence in 2018 to a prominent hero/rescuer role in 2022, framed as legitimate interveners under Article 142.",
+    "Despite repeated fact-checks across both cycles, the underlying macronarratives remained undisturbed and continued to activate new nodes."
+  ],
+  "contributions": [
+    "Advances a discursive approach conceptualizing disinformation as an adaptive system of narratives rather than isolated false claims.",
+    "Empirically demonstrates how intertextuality operates as a mechanism of resilience enabling ideological storylines to persist across electoral cycles.",
+    "Integrates Critical Discourse Analysis with disinformation studies to show how narratives reproduce ideological positions and power relations in platformed environments.",
+    "Provides insights for policymakers, journalists, and platform governance by showing the limitations of content-level mitigation strategies."
+  ],
+  "limitations": [
+    "The analysis relies on fact-checked disinformation, which captures only claims selected by fact-checking organizations based on their virality and verification criteria."
+  ],
+  "framing": "The paper positions itself within Critical Discourse Analysis and critical disinformation studies, drawing on the discourse-historical approach (Fairclough, Wodak, Reisigl) and narrative theory. It challenges linear, transmission-based and 'atoms of content' models of disinformation, instead framing disinformation as meaningful, evolving cultural narratives embedded in ideological struggles and sustained by social platform affordances.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 12,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      },
+      {
+        "page": 14,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 20,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
