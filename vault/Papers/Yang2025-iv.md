@@ -6,10 +6,10 @@ year: 2025
 doi: 10.1038/s41598-025-00233-w
 bibtex_key: Yang2025-iv
 topics: [coordinated-inauthentic-behavior, computational-text-methods-llms]
-citation_count: 4
+citation_count: 8
 open_access: false
 source_url: https://doi.org/10.1038/s41598-025-00233-w
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Yang2025-iv.mp3
 pdf_available: true
 discovery_date: 2025-05-15T00:00:00Z
 ---
@@ -22,37 +22,46 @@ discovery_date: 2025-05-15T00:00:00Z
 
 ## Summary
 
-This paper advances a statistical method for detecting coordinated link sharing on Facebook that moves beyond the fixed post-timing thresholds that dominate prior work. The authors argue that such thresholds are context-dependent and trivially evaded — malicious actors can simply slow their sharing or space it out — so coordination should instead be defined by both the *speed* (inter-arrival time) and the *frequency* of identical link shares between pages (p. 1). By fitting mixtures of exponential and negative binomial distributions, they derive data-driven, recalibratable thresholds (27 seconds and 9 shares) that remain human-interpretable. Applying the method to 11.2 million link posts from 16,169 of the most popular US-politics-focused English-language Facebook pages (collected via CrowdTangle, January–April 2021), they find coordination is common — roughly 23% of pages were involved — with right-wing domains receiving nearly twice as many coordinated links as left-wing ones, and uncover both overt corporate networks and covert networks of seemingly independent pages (p. 2).
+This paper introduces a statistical method for detecting coordinated link sharing on Facebook that moves beyond the fixed time-window thresholds common in prior work. Rather than treating coordination as a matter of near-simultaneous sharing alone, the authors argue it should be defined by both the *speed* (inter-arrival time) and the *frequency* with which pairs of pages share identical links (p. 2). By fitting mixtures of exponential and negative binomial distributions, they derive data-driven, human-interpretable thresholds (27 seconds and 9 shares) that can be recalibrated across contexts. Applied to 11.2 million link posts from 16,169 popular US-politics Facebook pages collected via CrowdTangle between January and April 2021, the method finds that roughly 23% of pages engaged in coordinated sharing, with right-wing domains receiving nearly twice as many coordinated links as left-wing ones (p. 7).
 
 ## Key Contributions
 
-- A statistically grounded, recalibratable method for distinguishing coordinated from organic link sharing using both timing and frequency distributions, rather than a single fixed time threshold.
-- The first near-platform-wide estimate of coordinated link sharing among Facebook pages in the US political context, covering pages that produced >91% of engagement in the category (p. 2).
-- A demonstration via sensitivity analysis that previously used fixed thresholds (e.g., 10 seconds, 5 shares) would have missed substantial coordination, underscoring the need for context-specific calibration (p. 2).
-- Documentation of specific overt and covert coordination networks and evidence of right-wing partisan asymmetry in coordinated sharing (p. 7).
-- Practical guidance for replicating such studies after the shutdown of CrowdTangle and restriction of platform APIs (p. 7).
+- A statistically grounded, recalibratable method for distinguishing coordinated from organic link sharing using both timing and frequency distributions.
+- The first near-platform-wide estimate of coordinated link sharing among Facebook pages in the US political context.
+- A demonstration that previously used fixed thresholds (e.g., 10 seconds, 5 shares) would miss substantial coordination, underscoring the need for context-specific calibration.
+- Documentation of specific overt and covert coordination networks and evidence of right-wing partisan asymmetry.
+- Practical guidance for researchers on data access challenges following the shutdown of CrowdTangle and restriction of platform APIs.
 
 ## Methods
 
-The authors collected 11.24 million link posts (of 18.4 million total posts) from 16,169 top English-language Facebook pages that referenced at least one of eight top US politicians, using a Python parser that queried the CrowdTangle API nightly between January 20 and April 29, 2021 (p. 9). Drawing on research showing inter-arrival times are non-Poissonian and long-tailed, they fit a mixture of exponential distributions to the inter-arrival-time data using the Python EMM package, selecting models via Decomposed Normalized Maximum-likelihood Codelength (DNML), and fit a two-component mixture of negative binomial distributions to the frequency data using SciPy; each procedure was repeated five times and averaged (p. 2–3). They built a daily co-sharing network where nodes are pages and an edge connects pages that shared at least one identical link within a one-day window (p. 9). Validation was performed by a co-author who manually coded page pairs near the thresholds, looking for evidence of co-management or common ownership. Web domains were classified using Media Bias Fact Check and manual coding following Guess et al. (2021), with two coders achieving Krippendorff's Alpha of 0.959 (p. 6).
+- Collected 11.24 million link posts from 16,169 top English-language Facebook pages referencing one of eight top US politicians, via the CrowdTangle API, January–April 2021 (p. 2).
+- Fit a mixture of exponential distributions to inter-arrival time data using the Python EMM package, selecting the best model via Decomposed Normalized Maximum-likelihood Codelength (DNML) (p. 2).
+- Fit a two-component mixture of negative binomial distributions to the frequency data using SciPy, repeated five times to set the repetitive-sharing threshold (p. 3).
+- Built a daily co-sharing network where nodes are pages and edges connect pages sharing at least one identical link, using a nightly CrowdTangle parser (p. 9).
+- Validated via manual coding of page pairs near the thresholds for evidence of co-management or common ownership (p. 9).
+- Classified web domains using Media Bias Fact Check and manual coding following Guess et al. (2021), with high intercoder reliability (p. 6).
 
 ## Findings
 
-- The models yielded thresholds of 27 seconds inter-arrival time for fast sharing and 9 shares for repetitive sharing; the authors used 9 (rather than the model's crossover of 5) to minimize false positives (p. 2–4).
+- The models yielded thresholds of 27 seconds for fast sharing and 9 shares for repetitive sharing (p. 2).
 - About 5.5% of links and 23% of pages were involved in coordinated sharing (p. 4).
-- Repetitive sharing dominated, involving 20.47% of pages with an average inter-arrival time of roughly two hours (~7,829 seconds), showing that slow repetitive sharing can evade timing-based detection (p. 5).
-- The three right-leaning categories together received over 54% of coordinated links to political news sites, versus only 28% for the three left-leaning categories (p. 6).
-- A large share of coordinated links went to non-political domains — 45.5% of links to the top 400 domains — spanning entertainment, sports, and music sites (p. 6).
-- The method surfaced overt corporate networks (Hearst, Gray TV, Epoch Media) and covert networks of seemingly independent pages likely controlled by one entity (Aurora Media, 100 Percent Fed Up, the Dorr brothers' gun-rights NGOs) (p. 7).
-- Manual validation showed strong co-management evidence in 87% of fast-sharing pairs and 93% of fast-and-repetitive pairs; repetitive-sharing pairs were more mixed, with 45% showing strong ownership evidence (p. 9).
+- Repetitive sharing dominated, involving 20.47% of pages with an average inter-arrival time of roughly two hours — showing that slow sharing can evade timing-based detection (p. 5).
+- Right-leaning political domains received over 54% of coordinated links to political news sites, versus only 28% for left-leaning categories (p. 6).
+- A substantial share of coordinated links went to non-political domains, accounting for 45.5% of links to top domains (p. 6).
+- The method revealed both overt corporate networks (Hearst, Gray TV, Epoch Media) and covert networks of seemingly independent pages under common control (Aurora Media, 100 Percent Fed Up, the Dorr brothers) (p. 7).
+- Manual validation confirmed high rates of co-management evidence: 87% of fast-sharing pairs and 93% of fast-and-repetitive pairs showed strong evidence of common ownership (p. 9).
 
 ## Limitations
 
-- The analysis only captured coordination within a one-day window; longer horizons were not examined because complexity grows roughly 49-fold for a 7-day window (p. 8).
-- It focused only on co-sharing of *identical* links, not content similarity such as similar links or images — a gap generative AI may make easier to exploit (p. 8).
-- The follower/following network was unavailable from CrowdTangle and thus could not be used as a detection feature (p. 8).
-- Findings are offered as an upper bound; some flagged sharing may be harmless, such as cross-promotion among pages owned by the same newspaper chain (p. 7).
+- Analysis captured coordination only within a one-day window; longer horizons were not examined due to exponentially growing computational cost.
+- The study focused only on co-sharing of *identical* links, not content similarity such as near-duplicate links or images — which generative AI may make easier to exploit.
+- The follower/following network was unavailable from CrowdTangle and thus not used as a detection feature.
+- Findings are offered as an upper bound on plausible coordinated sharing and include some sharing that may be harmless, such as promotion across pages owned by the same newspaper chain.
 
 ## Connections
 
-This work sits squarely in the methodological strand of coordinated inauthentic behavior detection that critiques timing-based co-sharing approaches; it relates closely to [[Graham2025-gp]] and [[Graham2026-fb]]–style network methods, and to robustness/evasion concerns raised in [[Bouchaud2026-lr]] and [[Luceri2025-tr]]. It also complements broader CIB detection efforts such as [[Minici2024-tf]] and [[Kulichkina2026-zk]], which similarly seek behavioral signatures that go beyond temporal co-occurrence.
+This paper advances the strand of coordinated-inauthentic-behavior research focused specifically on Facebook co-link sharing developed by Giglietto and colleagues, making it closely related to [[Giglietto2020-9d8acdd7]], [[Giglietto2022-0e951ac5]], [[Giglietto2023-fa71a001]], and [[Giglietto2024-cbeb3f70]]. Its methodological contribution — deriving data-driven rather than fixed coordination thresholds — speaks to broader debates on how coordination is operationalized in works such as [[Nizzoli2020-cf]] and [[Keller2019-nk]], and its documentation of post-CrowdTangle data-access constraints connects it to the empirical foundations of foundational manipulation studies like [[Freelon2018-ao]] and [[Starbird2019-qv]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Yang2025-iv.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
