@@ -8,7 +8,7 @@ bibtex_key: Katzenbach2026-sl2e
 kind: team
 submitted_by: "Fabio Giglietto"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1782728446616189
-topics: [platform-governance-data-access, comparative-cross-national-elections]
+topics: [platform-governance-and-data-access, elections-and-political-communication]
 citation_count: 3
 open_access: true
 source_url: https://doi.org/10.1080/1369118x.2026.2686320

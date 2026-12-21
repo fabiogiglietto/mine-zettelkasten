@@ -5,7 +5,7 @@ authors: ["Samuel I. Cabbuag", "Crystal Abidin"]
 year: 2025
 doi: 10.1177/13678779241302826
 bibtex_key: Cabbuag2024-me
-topics: [platforms-audiences-and-online-communities, political-polarization-partisanship]
+topics: [platforms-audiences-and-online-communities, political-polarization-and-partisanship]
 citation_count: 3
 open_access: false
 source_url: https://doi.org/10.1177/13678779241302826

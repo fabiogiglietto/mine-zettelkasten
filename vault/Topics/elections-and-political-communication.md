@@ -1,0 +1,108 @@
+---
+type: topic
+slug: elections-and-political-communication
+emergent: false
+---
+
+# Elections & Political Communication Monitoring
+
+Comparative, multi-country study of social media dynamics around national elections (Italy, Germany, Brazil, Latin America), continuing under the MINE umbrella and a newly announced postdoctoral project on electoral integrity.
+
+## Papers
+
+- [[Allcott2017-yz]]
+- [[Allcott2025-jb]]
+- [[Appel2026-qr]]
+- [[Arceneaux2026-xk]]
+- [[Bennett2025-xs]]
+- [[Berlinski2023-rj]]
+- [[Bouchafra2026-ts]]
+- [[Bouchaud2026-np]]
+- [[Brady2026-ln]]
+- [[Chadwick2013-ns]]
+- [[Chadwick2015-ii]]
+- [[Chauchard2026-mq]]
+- [[Colombo2026-hw]]
+- [[Darius2026-xl]]
+- [[Eady2023-xg]]
+- [[F2020-6278a4aa]]
+- [[Gaber2022-bk]]
+- [[Gaisbauer2025-by]]
+- [[Gattermann2025-yx]]
+- [[Gaw2025-ru]]
+- [[Gerard2025-br]]
+- [[Giglietto2012-32b6b551]]
+- [[Giglietto2019-0bd8b768]]
+- [[Giglietto2019-882f1900]]
+- [[Giglietto2020-9d8acdd7]]
+- [[Giglietto2023-fa71a001]]
+- [[Giglietto2024-cbeb3f70]]
+- [[Giglietto2025-1765bb4f]]
+- [[Giglietto2026-632ef967]]
+- [[Gonzalez-Bailon2023-uy]]
+- [[Gonzalez-Bailon2024-rq]]
+- [[Grinberg2019-ua]]
+- [[Guess2019-ym]]
+- [[Guess2020-rr]]
+- [[Guess2023-ai]]
+- [[Guess2023-ur]]
+- [[Hallin2004-kg]]
+- [[Hu2026-sl26]]
+- [[Iannelli2015-e0818c3e]]
+- [[Inacio-da-Silva2026-zf]]
+- [[Iris2026-pg]]
+- [[Jurg2025-ur]]
+- [[Kalsnes2025-zb]]
+- [[Kansaon2025-id]]
+- [[Karlsson2026-hd]]
+- [[Katzenbach2026-sl2e]]
+- [[Kim2026-wg]]
+- [[Klinger2023-qu]]
+- [[Kokavka2026-eh]]
+- [[Kulichkina2025-sl09]]
+- [[Kunst2026-ka]]
+- [[Larsson2026-ga]]
+- [[Larsson2026-nl]]
+- [[Larsson2026-ro]]
+- [[Lin2025-xp]]
+- [[Lukito2026-il]]
+- [[Lukito2026-nb]]
+- [[Marino2024-2fbc690f]]
+- [[Mosca2026-yh]]
+- [[Much2026-gu]]
+- [[Munger2025-cz]]
+- [[Nascimento2026-se]]
+- [[Nizzoli2020-cf]]
+- [[Oprea2025-lf]]
+- [[Oser2026-tr]]
+- [[Perez-Curiel2026-ld]]
+- [[Philipp2026-tl]]
+- [[Prochaska2025-ef]]
+- [[Prochaska2026-pr]]
+- [[Recuero2026-kx]]
+- [[Rodarte2026-dk]]
+- [[Rodarte2026-sl16]]
+- [[Rossini2026-jn]]
+- [[Rossini2026-mj]]
+- [[Sarmiento2025-as]]
+- [[Schulte2026-df]]
+- [[Simeone2025-vo]]
+- [[Slack1783507532-sl10]]
+- [[Starbird2025-jj]]
+- [[Tai2026-qk]]
+- [[Tjaden2026-sl8e]]
+- [[Tornberg2025-ir]]
+- [[Van_Erkel2026-mk]]
+- [[Ventura2025-sw]]
+- [[Ventura2026-yc]]
+- [[Wan2026-ai]]
+- [[Wedel2026-ix]]
+- [[de-Vreese2026-zx]]
+
+## All papers (Dataview)
+
+```dataview
+LIST FROM "Papers"
+WHERE contains(topics, "elections-and-political-communication")
+SORT discovery_date DESC
+```

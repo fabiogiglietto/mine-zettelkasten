@@ -8,7 +8,7 @@ bibtex_key: Huszr2022-sl94
 kind: team
 submitted_by: "GiadaM. / Uniurb"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1797248196230519
-topics: [computational-political-media-influence, platform-governance-data-access]
+topics: [computational-political-media-influence, platform-governance-and-data-access]
 citation_count: 338
 open_access: false
 source_url: https://doi.org/10.1073/pnas.2025334119

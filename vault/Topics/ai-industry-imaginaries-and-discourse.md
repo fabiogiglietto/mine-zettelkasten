@@ -17,6 +17,7 @@ Studies examining how AI industry actors, media, and communities construct and c
 - [[Hegarty2026-qr]]
 - [[Hepp2026-oi]]
 - [[Hurcombe2025-cs]]
+- [[Li2026-zv]]
 - [[Mota2026-sl59]]
 - [[Nguyen2026-vm]]
 - [[Richter2026-bt]]

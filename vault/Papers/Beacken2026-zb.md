@@ -5,7 +5,7 @@ authors: ["Gabrielle D Beacken", "Inga K Trauthig", "Samuel C Woolley"]
 year: 2026
 doi: 10.1177/20539517251410064
 bibtex_key: Beacken2026-zb
-topics: [generative-ai-disinformation, comparative-cross-national-elections]
+topics: [generative-ai-and-synthetic-media-manipulation, information-disorder-and-disinformation-narratives]
 citation_count: 7
 open_access: false
 source_url: https://doi.org/10.1177/20539517251410064

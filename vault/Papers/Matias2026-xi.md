@@ -5,7 +5,7 @@ authors: ["J. Nathan Matias", "Rebekah Tromble", "Alondra Nelson", "David M. J. 
 year: 2026
 doi: 10.1038/d41586-026-04047-2
 bibtex_key: Matias2026-xi
-topics: [platform-governance-data-access, meta-science-of-misinformation-research]
+topics: [platform-governance-and-data-access, meta-science-of-misinformation-research]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1038/d41586-026-04047-2

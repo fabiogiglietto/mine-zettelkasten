@@ -5,7 +5,7 @@ authors: ["Recuero, R", "Vinhas, O", "Bastos, M"]
 year: 2026
 doi: 
 bibtex_key: Recuero2026-kx
-topics: [information-disorder-conceptual-frameworks, comparative-cross-national-elections]
+topics: [information-disorder-and-disinformation-narratives, elections-and-political-communication]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Resilience%20through%20adaptation%3A%20The%20evolving%20storyline%20of%20disinformation%20narratives

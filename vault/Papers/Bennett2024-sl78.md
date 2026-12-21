@@ -8,7 +8,7 @@ bibtex_key: Bennett2024-sl78
 kind: team
 submitted_by: "GiadaM. / Uniurb"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796987795502129
-topics: [political-polarization-partisanship, information-disorder-conceptual-frameworks]
+topics: [political-polarization-and-partisanship, information-disorder-and-disinformation-narratives]
 citation_count: 51
 open_access: false
 source_url: https://doi.org/10.1177/02673231231217378

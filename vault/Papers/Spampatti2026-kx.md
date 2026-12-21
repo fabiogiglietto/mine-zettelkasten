@@ -5,7 +5,7 @@ authors: ["Spampatti, Tobia", "Većkalov, Bojana", "Geiger, Sandra J", "Linden, 
 year: 2026
 doi: 
 bibtex_key: Spampatti2026-kx
-topics: [meta-science-of-misinformation-research, information-disorder-conceptual-frameworks]
+topics: [meta-science-of-misinformation-research]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Six%20insights%20from%20climate%20psychology%20for%20the%20study%20of%20misinformation

@@ -5,7 +5,7 @@ authors: ["Simon Chauchard", "Kiran Garimella"]
 year: 2026
 doi: 10.1177/19401612261494396
 bibtex_key: Chauchard2026-mq
-topics: [generative-ai-disinformation, comparative-cross-national-elections]
+topics: [generative-ai-and-synthetic-media-manipulation, elections-and-political-communication]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1177/19401612261494396

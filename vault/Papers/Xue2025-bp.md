@@ -5,7 +5,7 @@ authors: ["Haoning Xue", "Jingwen Zhang", "Xinzhi Zhang"]
 year: 2025
 doi: 10.1177/20563051251318172
 bibtex_key: Xue2025-bp
-topics: [information-disorder-conceptual-frameworks, computational-text-methods-llms]
+topics: [health-misinformation, llm-assisted-content-analysis]
 citation_count: 4
 open_access: false
 source_url: https://doi.org/10.1177/20563051251318172

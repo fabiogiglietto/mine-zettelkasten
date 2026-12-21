@@ -5,7 +5,7 @@ authors: ["D. Sunshine Hillygus", "David M. Rothschild", "Joshua D. Clinton", "S
 year: 2026
 doi: 10.1038/s41586-026-11396-5
 bibtex_key: Hillygus2026-rd
-topics: [survey-measurement-validity, computational-text-methods-llms]
+topics: [survey-measurement-validity, llm-assisted-content-analysis]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1038/s41586-026-11396-5

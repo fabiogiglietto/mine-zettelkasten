@@ -5,7 +5,7 @@ authors: ["Colombo, Arianna", "Bordignon, Margherita", "Legnante, Guido", "De Si
 year: 2026
 doi: 
 bibtex_key: Colombo2026-hw
-topics: [italian-electoral-communication, platforms-audiences-and-online-communities]
+topics: [elections-and-political-communication, platforms-audiences-and-online-communities]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Mapping%20Italy%E2%80%99s%20most%20engaged-with%20actors%20on%20social%20media.%20An%20ecosystem%20perspective%20and%20its%20relevance%20for%20political%20communication

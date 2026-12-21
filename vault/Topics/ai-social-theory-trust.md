@@ -16,14 +16,13 @@ Papers that apply or extend social theory and communication-trust frameworks to 
 - [[Dubey2026-bl]]
 - [[Fattorini2026-bo]]
 - [[Gilardi2026-hw]]
-- [[Gillespie2026-aa]]
+- [[Goldberg2026-eb]]
 - [[Gottfried2026-ww]]
 - [[Kotz2026-lk]]
 - [[Matias2025-px]]
 - [[Mattis2026-gu]]
 - [[Ng2026-og]]
 - [[Nguyen2026-vm]]
-- [[Osman2026-slc6]]
 - [[Ptz2024-sl20]]
 - [[Rauchfleisch2026-fa]]
 - [[Sbaraini-Fontes2026-cw]]
@@ -33,6 +32,7 @@ Papers that apply or extend social theory and communication-trust frameworks to 
 - [[Slack1783075716-sl1c]]
 - [[Suk2026-ai]]
 - [[Tornberg2026-im]]
+- [[UnknownUnknown-db]]
 
 ## All papers (Dataview)
 

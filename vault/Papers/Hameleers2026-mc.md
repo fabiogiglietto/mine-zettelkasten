@@ -5,7 +5,7 @@ authors: ["Michael Hameleers", "Toni G.L.A. van der Meer"]
 year: 2026
 doi: 10.1177/14614448251409208
 bibtex_key: Hameleers2026-mc
-topics: [generative-ai-disinformation, information-disorder-conceptual-frameworks]
+topics: [information-disorder-and-disinformation-narratives, generative-ai-and-synthetic-media-manipulation]
 citation_count: 5
 open_access: true
 source_url: https://doi.org/10.1177/14614448251409208

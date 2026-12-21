@@ -5,7 +5,7 @@ authors: ["Thomas Renault", "Mohsen Mosleh", "David Gertler Rand"]
 year: 2025
 doi: 10.1073/pnas.2502053122
 bibtex_key: Renault2025-uh
-topics: [coordinated-inauthentic-behavior, platform-governance-data-access]
+topics: [information-disorder-and-disinformation-narratives, political-polarization-and-partisanship]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.1073/pnas.2502053122

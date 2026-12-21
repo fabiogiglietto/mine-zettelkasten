@@ -1,8 +1,8 @@
 [
   {
     "slug": "coordinated-inauthentic-behavior",
-    "name": "Coordinated Inauthentic Behaviour",
-    "description": "Detection and analysis of coordinated link-sharing and inauthentic network activity on social media, the methodological core of Giglietto's research (CooRnet, the CLSB method, the VERA-AI Alert system) applied across elections, health topics, and information operations worldwide.",
+    "name": "Coordinated Inauthentic Behavior",
+    "description": "Detection, monitoring, and theorization of coordinated link-sharing and coordinated inauthentic networks on social platforms, including the CooRnet methodology and its successors; this remains the researcher's signature methodological contribution and is actively extended through the VERA-AI Alert monitoring system.",
     "source_signals": [
       "_data/publications.yml",
       "_data/projects.yml",
@@ -11,43 +11,32 @@
     "is_emergent": false
   },
   {
-    "slug": "platform-governance-data-access",
-    "name": "Platform Governance & Research Data Access",
-    "description": "Study of how platform policies, API restrictions, and regulatory frameworks such as the EU Digital Services Act shape what can be observed on social media, including Meta's political content reduction policy, the post-CrowdTangle data landscape, and Giglietto's role as a JRC/ECAT expert on systemic platform risks.",
+    "slug": "information-disorder-and-disinformation-narratives",
+    "name": "Information Disorder & Disinformation Narratives",
+    "description": "Study of fake news, misinformation and disinformation circulation within hybrid media systems, including EU-funded monitoring of disinformation narratives (PROMPT, vera.ai) around elections, war, and social issues.",
     "source_signals": [
+      "_data/projects.yml",
       "_data/publications.yml",
-      "scripts/data/bio-seed.md",
-      "_data/news.yml"
+      "scripts/config.js"
     ],
     "is_emergent": false
   },
   {
-    "slug": "generative-ai-disinformation",
-    "name": "Generative AI and Synthetic Disinformation",
-    "description": "Emerging research on how generative AI is used to produce and coordinate deceptive visual and textual content, from AI-generated gambling promotion imagery to deepfakes in political campaigns, and its consequences for information operations and public trust.",
+    "slug": "generative-ai-and-synthetic-media-manipulation",
+    "name": "Generative AI & Synthetic Media Manipulation",
+    "description": "Emerging research on how generative AI is used to produce persuasive synthetic visuals and content for deceptive campaigns (e.g., gambling promotion, 'zombie internet' operations), and forecasts of AI-agent 'swarms' degrading the information ecosystem.",
     "source_signals": [
       "_data/publications.yml",
-      "_data/teaching.yml",
-      "_data/news.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "computational-text-methods-llms",
-    "name": "Computational Text Methods & LLMs",
-    "description": "Methodological work applying and validating large language models, embeddings, and human-machine annotation pipelines for classifying, clustering, and analyzing political news and social media text at scale.",
-    "source_signals": [
-      "_data/publications.yml",
+      "_data/news.yml",
       "_data/teaching.yml"
     ],
     "is_emergent": false
   },
   {
-    "slug": "italian-electoral-communication",
-    "name": "Italian Electoral Communication",
-    "description": "The MINE programme's core research line mapping Italian media and social-media coverage of national elections (2018, 2022, and the upcoming 2026–2028 postdoctoral project on electoral integrity), including political parallelism and parliamentary visibility under shifting platform policies.",
+    "slug": "platform-governance-and-data-access",
+    "name": "Platform Governance & Research Data Access",
+    "description": "Analysis of platform policy change, API/data-access regimes under the Digital Service Act, and the researcher's role as DSA/ECAT independent expert; tracks the practical consequences of data shutdowns (e.g., CrowdTangle) for the field.",
     "source_signals": [
-      "_data/projects.yml",
       "_data/publications.yml",
       "_data/news.yml",
       "scripts/data/bio-seed.md"
@@ -55,19 +44,39 @@
     "is_emergent": false
   },
   {
-    "slug": "comparative-cross-national-elections",
-    "name": "Comparative Cross-National Election Studies",
-    "description": "Collaborative cross-country research comparing coordinated behaviour, political advertising, and partisan dynamics across election campaigns in Germany, Brazil, Latin America, and Australia.",
+    "slug": "llm-assisted-content-analysis",
+    "name": "LLM-Assisted Content Analysis & Computational Methods",
+    "description": "Methodological work on integrating large language models and embedding models into content analysis and annotation pipelines for political communication research, including validation challenges and human-machine disagreement.",
     "source_signals": [
       "_data/publications.yml",
-      "_data/projects.yml"
+      "_data/teaching.yml"
     ],
     "is_emergent": false
   },
   {
-    "slug": "health-misinformation-global-south",
-    "name": "Health Misinformation in the Global South",
-    "description": "Mapping of coordinated networks and problematic health-information ecosystems in India and Nigeria, extending Giglietto's coordinated-behaviour methodology from electoral contexts into public-health communication.",
+    "slug": "political-polarization-and-partisanship",
+    "name": "Political Polarization & Partisanship",
+    "description": "Examination of partisan media ecosystems, affective polarization, hyperpartisan networks, and the interplay between social and traditional media in amplifying political extremes.",
+    "source_signals": [
+      "_data/publications.yml"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "elections-and-political-communication",
+    "name": "Elections & Political Communication Monitoring",
+    "description": "Comparative, multi-country study of social media dynamics around national elections (Italy, Germany, Brazil, Latin America), continuing under the MINE umbrella and a newly announced postdoctoral project on electoral integrity.",
+    "source_signals": [
+      "_data/projects.yml",
+      "_data/publications.yml",
+      "_data/news.yml"
+    ],
+    "is_emergent": false
+  },
+  {
+    "slug": "health-misinformation",
+    "name": "Health Misinformation & Fact-Checking",
+    "description": "Research on the circulation of problematic health content and coordinated networks spreading health misinformation (COVID-19, India, Nigeria), and tools to accelerate fact-checking workflows.",
     "source_signals": [
       "_data/projects.yml",
       "_data/publications.yml"
@@ -75,22 +84,11 @@
     "is_emergent": false
   },
   {
-    "slug": "political-polarization-partisanship",
-    "name": "Political Polarization & Partisanship",
-    "description": "Analysis of how social and traditional media interplay to amplify political polarization, sustain partisan community engagement, and complicate the very definition of political influence and influencers online.",
+    "slug": "social-media-methods-and-metrics",
+    "name": "Social Media Research Methods & Platform Metrics",
+    "description": "Methodological scrutiny of social media datasets and metrics (e.g., Facebook URL Shares Dataset thresholds, comment-level link sharing, Facebook reactions), underpinning the broader empirical agenda on platform data quality.",
     "source_signals": [
-      "_data/publications.yml",
-      "_data/news.yml"
-    ],
-    "is_emergent": false
-  },
-  {
-    "slug": "information-disorder-conceptual-frameworks",
-    "name": "Information Disorder & Conceptual Frameworks",
-    "description": "Foundational conceptual and taxonomic work on misinformation, 'fake news,' and the hybrid media system that underpins Giglietto's broader empirical agenda on information disorder, a throughline from early hashtag studies to current disinformation monitoring projects.",
-    "source_signals": [
-      "_data/publications.yml",
-      "scripts/config.js"
+      "_data/publications.yml"
     ],
     "is_emergent": false
   },
