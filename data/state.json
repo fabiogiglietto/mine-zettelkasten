@@ -1820,9 +1820,9 @@
         "computational-political-media-influence"
       ],
       "pdf_source": "drive",
-      "content_hash": "87e44b8281a1c39f523cecaed8c518cab3c0da92cefa68fd22684ef0045a6d08",
-      "podcast_linked": false,
-      "last_processed": "2026-05-17T10:31:30.266567+00:00",
+      "content_hash": "05c111f14c1de7be0f300d2d5c99867e5871d606bd5f4ff5df525ef9451c89c4",
+      "podcast_linked": true,
+      "last_processed": "2026-12-22T07:52:33.142864+00:00",
       "assign_fp": "2d67deaa2ee0db1e18e0301ae1a81162852466a2b80d6127366ae3fa05a24edc"
     },
     "bibtex:Brown2025-jk": {
@@ -5974,10 +5974,42 @@
       "slack_pending": false,
       "social_pending": true,
       "last_processed": "2026-12-20T15:09:33.800181+00:00"
+    },
+    "bibtex:Zeng2026-mw": {
+      "note_path": "Papers/Zeng2026-mw.md",
+      "topics": [
+        "coordinated-inauthentic-behavior",
+        "llm-assisted-content-analysis"
+      ],
+      "assign_fp": "b8fd48f5b72274bee9bfa5ab8d03fb2aee194757103c55d48346227ffb671aef",
+      "doi": "10.1109/tcss.2026.3758239",
+      "title": "Detecting coordinated inauthentic behavior via behavioral language modeling of narrative-structural co-evolution",
+      "pdf_source": "abstract_only",
+      "content_hash": "66f829d3bad5d20fe1cdc4eff56d3bd32e6acebc75998103669725d458954d26",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-22T07:52:16.078296+00:00"
+    },
+    "bibtex:Giglietto2020-37b1a5a0": {
+      "note_path": "Papers/Giglietto2020-37b1a5a0.md",
+      "topics": [
+        "coordinated-inauthentic-behavior",
+        "information-disorder-and-disinformation-narratives"
+      ],
+      "assign_fp": "280bcc894a4c53c6f620b60beb9f945783a22cab16fd0f1b10624fe00d5d479a",
+      "kind": "own",
+      "doi": "10.1145/3400806.3400817",
+      "title": "Coordinated Link Sharing Behavior as a Signal to Surface Sources of Problematic Information on Facebook",
+      "pdf_source": "abstract_only",
+      "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "podcast_linked": false,
+      "last_processed": "2026-12-22T07:52:57.298424+00:00"
     }
   },
   "last_full_cluster": "2026-12-21T11:53:28.366554+00:00",
-  "papers_since_cluster": 0,
+  "papers_since_cluster": 1,
   "register_signals_hash": "6503d52523dec8e5d9f3af8219eec90a7e3c149ba20fcc61ba58ed17db83ea5c",
   "emergent_fp": "f875435658f8d17a6948384fae387dcc6e449ca1ae1c3041ee45affdaab628b9",
   "structure_fps": {

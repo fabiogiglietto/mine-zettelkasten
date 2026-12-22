@@ -1,0 +1,16 @@
+{
+  "abstract": "This paper presents a method for detecting coordinated link sharing behavior on Facebook as a way to identify sources of problematic information. The approach treats near-simultaneous sharing of the same links by networks of accounts as a signal that can help surface potentially problematic information sources.",
+  "key_claims": [
+    "Coordinated link sharing behavior can serve as a signal to surface sources of problematic information on Facebook."
+  ],
+  "methods": [
+    "Analysis of link sharing patterns on Facebook, focusing on coordinated behavior among accounts."
+  ],
+  "findings": [],
+  "contributions": [
+    "Proposes coordinated link sharing behavior as a detection signal for identifying problematic information sources on Facebook."
+  ],
+  "limitations": [],
+  "framing": "The paper is situated in research on problematic information, coordinated inauthentic behavior, and disinformation detection on social media platforms.",
+  "pdf_source": "abstract_only"
+}

@@ -28,6 +28,7 @@ Detection, monitoring, and theorization of coordinated link-sharing and coordina
 - [[Gerard2025-br]]
 - [[Giada2026-fc9a3833]]
 - [[Giglietto2019-0bd8b768]]
+- [[Giglietto2020-37b1a5a0]]
 - [[Giglietto2020-9d8acdd7]]
 - [[Giglietto2022-0e951ac5]]
 - [[Giglietto2023-fa71a001]]
@@ -75,6 +76,7 @@ Detection, monitoring, and theorization of coordinated link-sharing and coordina
 - [[Starbird2019-qv]]
 - [[Thiele2025-ol]]
 - [[Yang2025-iv]]
+- [[Zeng2026-mw]]
 - [[Zhao2025-ny]]
 - [[noauthor_undated-bm]]
 

@@ -42,6 +42,7 @@ Study of fake news, misinformation and disinformation circulation within hybrid 
 - [[Gattermann2025-yx]]
 - [[Ghezzi2023-8bebc91f]]
 - [[Giglietto2019-e9be81c1]]
+- [[Giglietto2020-37b1a5a0]]
 - [[Goel2025-iq]]
 - [[Gonzalez-Bailon2024-rq]]
 - [[Graham2025-gp]]

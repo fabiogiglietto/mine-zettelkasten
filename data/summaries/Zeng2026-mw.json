@@ -1,0 +1,25 @@
+{
+  "abstract": "This paper introduces TempGT-LLM (Temporal Graph-Text LLM), a behavioral language modeling framework for detecting coordinated inauthentic behavior (CIB) on social platforms. The approach targets the systematic, unnatural co-evolution between narrative content and network structure that characterizes coordinated campaigns, using these misalignments as temporal-dynamics-aware discriminative features. The method is designed to address the challenges of adversarial evasion tactics and the scarcity of ground-truth labels in CIB detection.",
+  "key_claims": [
+    "Coordinated inauthentic behavior exhibits campaign-specific, unnatural, and systematic misalignment in the co-evolution of narrative content and network structure.",
+    "This narrative-structural co-evolution misalignment can serve as a temporal-dynamics-aware discriminative feature for detecting CIB.",
+    "Behavioral language modeling that jointly models graph and text over time can overcome the limitations of conventional detectors against diverse adversarial tactics.",
+    "A positive-guided approach can help mitigate the scarcity of ground-truth labels in supervised CIB detection."
+  ],
+  "methods": [
+    "Proposes the Temporal Graph-Text LLM (TempGT-LLM) framework combining temporal graph and text (large language model) modeling.",
+    "Models campaign-specific narrative-structural co-evolution as discriminative temporal-dynamics-aware features.",
+    "Adopts a positive-guided learning strategy (details truncated in the available abstract)."
+  ],
+  "findings": [],
+  "contributions": [
+    "Introduces a behavioral language modeling framework (TempGT-LLM) for CIB detection.",
+    "Frames narrative-structural co-evolution misalignment as a discriminative signal for coordinated campaigns.",
+    "Addresses label scarcity through a positive-guided approach."
+  ],
+  "limitations": [
+    "Conventional supervised detection is limited by the scarcity of ground-truth labels, a challenge the paper seeks to address but which reflects the broader difficulty of the task."
+  ],
+  "framing": "The paper positions itself within the field of coordinated inauthentic behavior and disinformation detection, responding to the inadequacy of conventional detectors against adversarial evasion tactics and the problem of limited labeled data. It draws on temporal graph learning and large language model-based behavioral modeling.",
+  "pdf_source": "abstract_only"
+}

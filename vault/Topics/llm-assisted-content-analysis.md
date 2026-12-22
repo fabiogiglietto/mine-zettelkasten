@@ -53,6 +53,7 @@ Methodological work on integrating large language models and embedding models in
 - [[Tan2024-vl]]
 - [[Waight2025-al]]
 - [[Xue2025-bp]]
+- [[Zeng2026-mw]]
 
 ## All papers (Dataview)
 
