@@ -2,7 +2,7 @@
 # CLI arguments override these values.
 #
 # This file describes one kasten. For your own, replace every URL, name and id
-# below (README, "Running your own kasten"). On GitHub Actions the pipeline
+# below (upstream README, "Running your own kasten"). On GitHub Actions the pipeline
 # stops until `skill.repo` names the repository it runs in, so an unedited copy
 # cannot run as this one. Private values are repo secrets, never here.
 

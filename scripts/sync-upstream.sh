@@ -9,7 +9,7 @@
 #   2. This script force-restores both paths after the merge regardless.
 #
 # One-time local setup:
-#   git remote add upstream https://github.com/fabiogiglietto/fg-zettelkasten.git
+#   (the upstream remote is added below when missing)
 #   git config merge.ours.driver true
 set -euo pipefail
 
@@ -17,7 +17,8 @@ cd "$(git rev-parse --show-toplevel)"
 
 if ! git remote get-url upstream >/dev/null 2>&1; then
   echo "Adding upstream remote..."
-  git remote add upstream https://github.com/fabiogiglietto/fg-zettelkasten.git
+  # Same owner and host as origin: .../mine-zettelkasten -> .../fg-zettelkasten
+  git remote add upstream "$(git remote get-url origin | sed 's#mine-zettelkasten#fg-zettelkasten#')"
 fi
 git config merge.ours.driver true
 
@@ -35,14 +36,17 @@ git merge upstream/main --no-edit || {
   echo "Merge stopped with conflicts. Resolve rule of thumb:"
   echo "  take upstream: src/ tests/ schema/ scripts/ quartz/ .github/ requirements*"
   echo "  keep ours:     config.yml vault/ data/ README.md CLAUDE.md CONTRIBUTING.md .gitattributes"
-  echo "Then: git checkout HEAD -- vault data && git commit"
+  echo "Then: git rm -rfq vault data && git checkout $tag -- vault data && git commit"
   exit 1
 }
 
 # Belt and braces: content/state must never move on a sync.
-git checkout HEAD -- vault data 2>/dev/null || true
-if ! git diff --quiet HEAD -- vault data; then
-  git commit -am "Restore vault/data after upstream sync"
+# Restore from the pre-merge tag, clearing first: a plain checkout would keep
+# the notes that upstream *added*.
+git rm -rfq vault data
+git checkout "$tag" -- vault data
+if ! git diff --cached --quiet HEAD -- vault data; then
+  git commit -m "Restore vault/data after upstream sync"
 fi
 
 echo "Synced. Review 'git log --oneline -5', run pytest, then push."
