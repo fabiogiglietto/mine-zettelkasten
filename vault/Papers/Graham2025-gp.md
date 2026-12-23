@@ -1,55 +1,59 @@
 ---
-title: "How propaganda exploits the infrastructure of truth: A case study of \\#IStandWithPutin"
-aliases: ["How propaganda exploits the infrastructure of truth: A case study of \\#IStandWithPutin"]
+title: "How propaganda exploits the infrastructure of truth: A case study of #IStandWithPutin"
+aliases: ["How propaganda exploits the infrastructure of truth: A case study of #IStandWithPutin"]
 authors: ["Timothy Graham"]
 year: 2025
 doi: 10.1080/15295036.2025.2473002
 bibtex_key: Graham2025-gp
 topics: [coordinated-inauthentic-behavior, information-disorder-and-disinformation-narratives]
-citation_count: 3
+citation_count: 4
 open_access: false
 source_url: https://doi.org/10.1080/15295036.2025.2473002
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Graham2025-gp.mp3
 pdf_available: true
 discovery_date: 2025-01-15T00:00:00Z
 ---
 
-# How propaganda exploits the infrastructure of truth: A case study of \#IStandWithPutin
+# How propaganda exploits the infrastructure of truth: A case study of #IStandWithPutin
 
-> Graham, T. (2025). How propaganda exploits the infrastructure of truth: A case study of \#IStandWithPutin. *Critical Studies in Media Communication*, *42*, 75–82. https://doi.org/10.1080/15295036.2025.2473002
+> Graham, T. (2025). How propaganda exploits the infrastructure of truth: A case study of #IStandWithPutin. *Critical Studies in Media Communication*, *42*, 75–82. https://doi.org/10.1080/15295036.2025.2473002
 >
 > [View paper](https://doi.org/10.1080/15295036.2025.2473002)
 
 ## Summary
 
-This conceptual case study uses the #IStandWithPutin hashtag — which trended on X one week after Russia's February 2022 invasion of Ukraine — to develop and theorize the concept of **"infrastructural propaganda."** Graham argues that the apparent mass support signalled by the trending hashtag was largely manufactured: inauthentic networks of bots, fake accounts, and grifters artificially amplified it, gaming platform algorithms and co-opting genuine online communities (p. 3). The deeper claim is that such campaigns do not merely spread falsehoods but manipulate the technical, material, and *epistemic* infrastructures that underpin knowledge production. By constructing "truth markets," propagandists reframed an unequivocal violation of international law into a contested ethical and pragmatic debate, bypassing the mechanisms of fact-checking and verification (p. 2, p. 7). The paper draws on communication studies, philosophy, political science, and cognitive psychology, and concludes by calling for resilient, transparent, and pro-social digital knowledge ecosystems.
+This conceptual paper uses the #IStandWithPutin hashtag — which trended on X one week after Russia's February 2022 invasion of Ukraine — as a case study to develop the concept of **infrastructural propaganda**. Graham argues that the trend did not reflect genuine mass support but was artificially manufactured by resource-rich actors operating inauthentic bot and troll networks that gamed platform algorithms and co-opted authentic online communities (p. 3). Drawing on communication studies, philosophy, political science, and cognitive psychology, the paper theorizes how such campaigns manipulate not only the technical and material information infrastructure but the **epistemic infrastructure of truth itself**, reframing a factual violation of international law into a contested ethical and pragmatic debate (p. 7). It closes by advocating resilient, transparent, and pro-social digital knowledge ecosystems.
 
 ## Key Contributions
 
-- Introduces and theorizes **"infrastructural propaganda"** as distinct from "perception hacking" (exaggerating influence's impact) and "cognitive hacking" (manipulating cognitive biases), locating its novelty at the infrastructural and epistemic level (p. 7).
-- Advances the notion of **"truth markets"** (borrowing from Harsin) that exploit *alethic pluralism* to marginalize fact-checkable correspondence truth in favour of coherentist and pragmatist modes of truth (p. 7).
+- Introduces and theorizes **"infrastructural propaganda"** as a concept distinct from related ideas like perception hacking and cognitive hacking.
+- Advances the notion of **"truth markets"** that exploit *alethic pluralism* to marginalize fact-checkable correspondence truth in favour of coherentist and pragmatist modes of truth (p. 7).
 - Connects empirical observations of coordinated inauthentic behaviour to critical communication scholarship on attention economies and the "oxygen of amplification."
-- Proposes building resilient, transparent, accountable, and pro-social knowledge systems to counter such propaganda (p. 8).
+- Proposes building resilient, transparent, accountable, and pro-social knowledge systems as a counter-strategy.
 
 ## Methods
 
-The paper is a conceptual case study that theorizes across disciplines rather than presenting new primary data (p. 2). It builds on network analysis of coordinated bot behaviour — connecting accounts that retweeted the same tweet within one second of each other at least ten times — and visualises which accounts were later suspended (p. 3). It draws on prior investigative findings by Jones (2022) and Graham (2022), including screenshot evidence of a PR company openly advertising hashtag-boosting services (p. 3, p. 5).
+The paper is a multidisciplinary conceptual case study rather than a new empirical study (p. 2). It builds on network analysis of coordinated bot behaviour — connecting accounts that retweeted the same tweet within one second at least ten times — and draws on prior investigative findings (Jones 2022, Graham 2022) and screenshot evidence of a PR company advertising hashtag-boosting services (p. 3).
 
 ## Findings
 
-- Some bot networks were coordinated influence campaigns tied to shady PR companies; Arabic-language ads and a +966 WhatsApp number pointed toward Saudi Arabia, though firm single-country attribution was not possible (p. 3).
-- Many accounts self-reported locations in the Global South and South Asia (Kenya, Nigeria, South Africa, India), consistent with a strategy of manufacturing the illusion of pro-Putin support in those regions and co-opting existing anti-Western sentiment (p. 3, p. 6).
-- The high-speed coordinated retweeting is not humanly possible and likely drove the platform's algorithms to treat the hashtag as trending (p. 3).
-- **Whataboutism** was a key rhetorical tactic, deflecting from the fact of the invasion by accusing the West of hypocrisy over its own military interventions (p. 6).
-- Counter-publics opposing the hashtag inadvertently amplified it by including it in their messaging — an engagement signal the algorithms rewarded, and a feature rather than a bug of the strategy (p. 6, p. 7).
-- Mainstream journalistic coverage further extended the campaign's reach, "trading it up the chain" of the media system (p. 3–4).
+- Some bot networks were coordinated influence campaigns linked to PR companies, with signals (Arabic-language ads, a +966 WhatsApp number) pointing toward Saudi Arabia, though no definitive single-country attribution was possible (p. 3).
+- Many accounts self-reported locations in the Global South and South Asia, consistent with a strategy of manufacturing the illusion of support for Putin in those regions (p. 3).
+- The high-speed coordinated retweeting is not humanly possible and likely drove platform algorithms to treat the hashtag as a trending topic (p. 3).
+- **Whataboutism** was a key rhetorical tactic, deflecting from the fact of the invasion by accusing the West of hypocrisy (p. 6).
+- Counter-publics opposing the hashtag inadvertently amplified it by using it — itself part of the propaganda strategy — and mainstream journalistic coverage further "traded it up the chain" of the media system (p. 3, p. 6).
+- The propaganda works through deception that exploits vulnerabilities in human sense-making rather than only by fabricating outright falsehoods (p. 6).
 
 ## Limitations
 
-- Account location data is self-reported and of uncertain reliability (p. 6).
-- The inauthentic activity could not be definitively attributed to a single actor or country (p. 3).
-- Arabic being widely spoken across the Middle East and North Africa prevents firm attribution of the PR operations (p. 3).
+- Account location data is self-reported and of uncertain reliability.
+- The inauthentic activity could not be definitively attributed to a single actor or country.
+- Arabic being widely spoken across the Middle East and North Africa prevents firm attribution of the PR operations.
 
 ## Connections
 
-This work sits alongside other empirical studies of pro-Kremlin and state-aligned influence operations, particularly [[Kuznetsova2025-nu]] and [[DeVerna2025-dl]], which similarly examine how propaganda travels through platform mechanics. Its infrastructural framing resonates with broader theorizations of coordinated inauthentic behavior and platform exploitation in [[Starbird2025-jj]], [[Luceri2025-tr]], and [[Marwick2025-ov]], and complements [[Graham2026-fb]] as part of the author's wider research program on platformed influence operations.
+This paper extends the author's own empirical and conceptual work on coordinated inauthentic behaviour and platform manipulation (see [[Graham2026-fb]]). Its concern with how coordinated amplification manufactures visibility and shapes contested information environments connects it to scholarship on coordinated networks and amplification such as [[Luceri2025-tr]] and [[Starbird2019-qv]], while its focus on reframing a factual event into a contested debate speaks to the disinformation-narrative literature exemplified by [[Kuznetsova2025-nu]] on Russia–Ukraine information operations.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Graham2025-gp.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
