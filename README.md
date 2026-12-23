@@ -142,3 +142,9 @@ cd quartz && npm ci && npx quartz build --serve # preview at localhost:8080
 
 `export-site` is deterministic (no LLM) and never modifies the vault. Quartz
 needs Node 22+; `quartz/content/` and `quartz/public/` are not committed.
+
+## License
+
+The code is released under the [MIT License](LICENSE). It does not cover the
+notes and summaries in `vault/` and `data/`, which describe and quote other
+people's papers. Quartz, in `quartz/`, has its own [license](quartz/LICENSE.txt).
