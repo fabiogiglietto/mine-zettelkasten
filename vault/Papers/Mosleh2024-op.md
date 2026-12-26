@@ -9,7 +9,7 @@ topics: [political-polarization-and-partisanship, social-media-methods-and-metri
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.31234/osf.io/9csy3_v5
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Mosleh2024-op.mp3
 pdf_available: true
 discovery_date: 2024-12-15T00:00:00Z
 ---
@@ -59,3 +59,7 @@ This working paper challenges the common practice of treating Twitter/X as a sta
 ## Connections
 
 This work speaks directly to cross-platform efforts to map misinformation and partisan content, complementing [[Bollenbacher2026-vz]] and [[DeVerna2025-dl]] on multi-platform information dynamics, and extending the Facebook-centric findings of [[Gonzalez-Bailon2024-rq]] and [[Bakshy2015-rn]] as well as the broader misinformation-exposure accounting in [[Budak2024-ef]]. It also intersects with platform-comparative work on alternative and fringe ecosystems such as [[Efstratiou2025-gs]] and with research on partisan news sharing behavior like [[Rossini2026-jn]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Mosleh2024-op.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

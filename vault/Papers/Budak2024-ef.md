@@ -9,7 +9,7 @@ topics: [meta-science-of-misinformation-research, information-disorder-and-disin
 citation_count: 82
 open_access: false
 source_url: https://doi.org/10.1038/s41586-024-07417-w
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Budak2024-ef.mp3
 pdf_available: true
 discovery_date: 2024-06-15T00:00:00Z
 ---
@@ -60,3 +60,7 @@ The paper is a narrative review and synthesis of behavioural science research, c
 ## Connections
 
 This paper is the canonical statement of the "limited and concentrated effects" position and connects directly to empirical work showing that misinformation exposure and sharing are skewed toward small subpopulations, e.g. [[Gonzalez-Bailon2024-rq]] and [[Mosleh2024-op]], as well as work re-examining algorithmic responsibility such as [[DeVerna2025-dl]]. It also speaks to critiques and reframings of the misinformation-research field itself, including [[Marwick2025-ov]] and contributions on how researchers and platforms construct the problem like [[Starbird2025-jj]] and [[Donovan2025-ws]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Budak2024-ef.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

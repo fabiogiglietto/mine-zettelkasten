@@ -9,7 +9,7 @@ topics: [information-disorder-and-disinformation-narratives, coordinated-inauthe
 citation_count: 32
 open_access: false
 source_url: https://doi.org/10.1177/14614448241251804
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bosch2024-hj.mp3
 pdf_available: true
 discovery_date: 2024-09-15T00:00:00Z
 ---
@@ -57,3 +57,7 @@ The authors used an exploratory, user-centric **walkthrough method**, creating a
 ## Connections
 
 This paper sits within emerging work on platform-specific information disorder and computational propaganda, sharing concerns with broader research on coordinated and viral influence operations such as [[Starbird2025-jj]] and [[DeVerna2025-dl]]. Its focus on war-related disinformation connects to studies of conflict-driven information environments like [[FitzGerald2025-nv]], while its attention to TikTok's distinctive affordances complements platform-comparative and recommender-focused work such as [[Gonzalez-Bailon2024-rq]]. The argument for sound as a propaganda modality is, on the evidence of the topic list, a relatively isolated intervention — most adjacent work remains text- or image-centric.
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Bosch2024-hj.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

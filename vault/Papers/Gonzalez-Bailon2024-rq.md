@@ -9,7 +9,7 @@ topics: [elections-and-political-communication, information-disorder-and-disinfo
 citation_count: 8
 open_access: false
 source_url: https://doi.org/10.15195/v11.a41
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Gonzalez-Bailon2024-rq.mp3
 pdf_available: true
 discovery_date: 2024-12-15T00:00:00Z
 ---
@@ -58,3 +58,7 @@ The authors reconstructed diffusion as network trees, where an edge is created w
 ## Connections
 
 This work anchors a growing strand of platform-data studies of misinformation diffusion and concentrated amplification; it pairs especially closely with [[DeVerna2025-dl]] and [[Bollenbacher2026-vz]] on cross-platform diffusion dynamics, and with [[Mosleh2024-op]] and [[Budak2024-ef]] on the concentrated role of specific actors and the prevalence question. It also speaks to broader debates about the actual scale of misinformation exposure addressed in [[Renault2025-uh]] and [[Graham2025-gp]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Gonzalez-Bailon2024-rq.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

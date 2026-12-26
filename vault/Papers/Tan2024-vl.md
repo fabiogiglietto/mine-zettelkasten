@@ -9,7 +9,7 @@ topics: [llm-assisted-content-analysis]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2402.13446v3
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Tan2024-vl.mp3
 pdf_available: true
 discovery_date: 2024-02-15T00:00:00Z
 ---
@@ -57,3 +57,7 @@ The survey builds a conceptual framework around two core models: an annotator mo
 ## Connections
 
 This survey provides foundational scaffolding for the many empirical studies in this register that use LLMs to annotate political, communication, or social-science text data — e.g., [[Tornberg2026-lc]], [[Tornberg2025-ir]], [[Le-Mens2025-qz]], [[Balluff2026-if]], and [[Dierickx2026-tw]] all operationalize LLMs as annotators in ways the taxonomy here helps situate. It also speaks directly to the quality-assessment concerns raised in validation-focused work such as [[DeVerna2025-dl]] and [[Lee2026-je]], and to synthesis-as-substitute-for-human-data debates relevant to [[Hackenburg2025-dj]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Tan2024-vl.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

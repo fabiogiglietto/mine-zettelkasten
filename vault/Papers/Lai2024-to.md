@@ -9,7 +9,7 @@ topics: [computational-political-media-influence, social-media-methods-and-metri
 citation_count: 1
 open_access: false
 source_url: https://doi.org/10.2139/ssrn.4088828
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Lai2024-to.mp3
 pdf_available: true
 discovery_date: 2024-02-15T00:00:00Z
 ---
@@ -57,3 +57,7 @@ The authors situate their approach within ideal point estimation, which rests on
 ## Connections
 
 This work sits alongside other efforts to characterize political content and audiences on YouTube, including [[Munger2025-cz]] on YouTube's political ecosystem and [[Ulloa2024-jm]] on platform-level measurement. Its methodological logic — leveraging cross-platform sharing signals to scale content — also connects to broader audience- and behavior-based ideology measurement approaches found in [[Bouchaud2026-lr]] and the slant/consumption literature represented by [[Green2025-ap]] and [[Freelon2024-sc]].
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Lai2024-to.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)
