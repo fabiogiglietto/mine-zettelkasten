@@ -102,6 +102,10 @@ In normal operation nothing is run by hand: mine-toread dispatches
 `pipeline-finalize` on a feed change, and a daily cron runs `update` as a
 fallback.
 
+`refresh-topics` keeps the current topics until they are
+`topics.refresh_every_days` old (config.yml). To get new ones sooner, set it to 0
+for one run.
+
 ## Vault layout
 
 - `vault/Papers/`     — one note per paper, filename = bibtex key
