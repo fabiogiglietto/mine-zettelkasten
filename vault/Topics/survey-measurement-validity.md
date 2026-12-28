@@ -10,28 +10,13 @@ Papers examining methodological challenges in survey-based measurement, includin
 
 ## Papers
 
-- [[Aharoni2026-sl6f]]
-- [[Brown2025-jk]]
 - [[DiGiuseppe2025-es]]
-- [[Dubey2026-bl]]
-- [[Fattorini2026-bo]]
 - [[Fletcher2026-lv]]
-- [[Gilardi2026-hw]]
-- [[Gottfried2026-ww]]
 - [[Hillygus2026-rd]]
 - [[Hinck2026-yj]]
-- [[Hove2026-sl49]]
 - [[Iannelli2018-ebd918b7]]
-- [[Mattis2026-gu]]
-- [[Messing2026-sl63]]
-- [[Sbaraini-Fontes2026-cw]]
-- [[Schemer2026-mh]]
-- [[Simon2012-pe]]
+- [[Malhotra2026-vl]]
 - [[Stagnaro2025-pz]]
-- [[Suau_Martinez2026-lv]]
-- [[Suk2026-ai]]
-- [[UnknownUnknown-db]]
-- [[Voelkel2026-lc]]
 
 ## All papers (Dataview)
 

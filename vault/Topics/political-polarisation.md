@@ -1,87 +1,67 @@
 ---
 type: topic
-slug: political-polarization-and-partisanship
+slug: political-polarisation
 emergent: false
 ---
 
-# Political Polarization & Partisanship
+# Political Polarisation And Partisanship
 
-Examination of partisan media ecosystems, affective polarization, hyperpartisan networks, and the interplay between social and traditional media in amplifying political extremes.
+Affective, partisan and destructive polarisation in online discourse, including insular news consumption and hyperpartisan communities in Italy, Europe and Latin America. It is central to recent publications and the planned BRIDGE project.
 
 ## Papers
 
-- [[Adam2026-tz]]
-- [[Anwar2024-34dba628]]
-- [[Askanius2026-de]]
+- [[Allen2025-ot]]
 - [[Bail2018-fk]]
 - [[Bakshy2015-rn]]
-- [[Balluff2026-ev]]
 - [[Barbera2015-fw]]
 - [[Barbera2015-je]]
 - [[Benkler2018-lw]]
-- [[Bennett2018-ys]]
 - [[Bennett2024-sl78]]
 - [[Bennett2025-xs]]
-- [[Cabbuag2024-me]]
-- [[Chadwick2015-ii]]
-- [[Copland2025-em]]
-- [[Darius2026-xl]]
-- [[De_Leon2025-qn]]
+- [[Bouchaud2026-np]]
+- [[Brady2026-ln]]
+- [[Brown2026-br]]
 - [[Dehghan2026-sy]]
 - [[Del-Vicario2016-uj]]
-- [[DiGiuseppe2026-pu]]
-- [[Divon2026-wx]]
+- [[Dubey2026-bl]]
 - [[Eady2025-vm]]
+- [[Efstratiou2025-gs]]
 - [[Elfes2026-jb]]
 - [[Esau2025-tf]]
 - [[Falkenberg2026-ka]]
-- [[Fenis2027-sv]]
 - [[Flaxman2016-lm]]
-- [[Freelon2020-yp]]
-- [[Gerbaudo2026-fo]]
+- [[Gaisbauer2025-by]]
+- [[Gauthier2026-iq]]
 - [[Ghezzi2023-8bebc91f]]
-- [[Giglietto2015-320951c4]]
-- [[Giglietto2017-4375de2f]]
 - [[Giglietto2019-882f1900]]
 - [[Gonzalez-Bailon2023-uy]]
 - [[Green2025-ap]]
 - [[Groebner2026-pc]]
 - [[Grusauskaite2026-po]]
-- [[Hallin2004-kg]]
-- [[Hartley2006-oi]]
+- [[Guess2020-rr]]
+- [[Guess2023-ur]]
+- [[Hartmann2025-px]]
 - [[Heft2021-ky]]
 - [[Heft2026-xm]]
 - [[Holland_Levin2026-qx]]
 - [[Iyengar2019-jj]]
-- [[Jovanovic-Harrington2026-ze]]
-- [[Kakavand2026-kt]]
 - [[Karlsson2026-hd]]
 - [[Knupfer2025-vt]]
 - [[Kristensen2025-ni]]
-- [[Kunda1990-cg]]
 - [[Lewandowsky2026-ob]]
 - [[Lieu2025-nl]]
-- [[Makeev2026-ma]]
 - [[Malhotra2026-vl]]
 - [[Marino2026-slef]]
-- [[Marwick2025-vx]]
-- [[Marwick2026-qd]]
 - [[Messing2014-jc]]
-- [[Mosca2026-yh]]
-- [[Mosleh2024-op]]
-- [[Mota2026-sl59]]
-- [[Much2026-gu]]
-- [[Nangle2026-yo]]
 - [[Nyhan2023-gb]]
 - [[Osmundsen2021-et]]
-- [[Renault2025-uh]]
-- [[Rohrbach2026-rc]]
+- [[Oswald2025-km]]
+- [[Rossini2026-jn]]
 - [[Sarmiento2025-as]]
 - [[Schemer2026-mh]]
 - [[Schulz2026-ts]]
-- [[Slack1787858551-sl4d]]
+- [[Slack1783507648-sl94]]
 - [[Trilling2024-slc8]]
-- [[Tsfati2020-uo]]
 - [[Unknown2026-sl3d]]
 - [[Van_Erkel2026-mk]]
 - [[Ventura2026-yc]]
@@ -93,6 +73,6 @@ Examination of partisan media ecosystems, affective polarization, hyperpartisan 
 
 ```dataview
 LIST FROM "Papers"
-WHERE contains(topics, "political-polarization-and-partisanship")
+WHERE contains(topics, "political-polarisation")
 SORT discovery_date DESC
 ```

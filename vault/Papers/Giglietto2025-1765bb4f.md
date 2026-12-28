@@ -6,7 +6,7 @@ year: 2025
 doi: 10.31235/osf.io/8dqag_v2
 bibtex_key: Giglietto2025-1765bb4f
 kind: own
-topics: [platform-governance-and-data-access, elections-and-political-communication]
+topics: [platform-algorithms-governance, platform-data-access]
 citation_count: 3
 open_access: true
 source_url: https://doi.org/10.31235/osf.io/8dqag_v2

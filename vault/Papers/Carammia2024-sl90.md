@@ -8,7 +8,7 @@ bibtex_key: Carammia2024-sl90
 kind: team
 submitted_by: "Nicola Righetti"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1791529563092019
-topics: [llm-assisted-content-analysis, social-media-methods-and-metrics]
+topics: [llm-research-methods]
 citation_count: 0
 open_access: true
 source_url: http://arxiv.org/abs/2411.00890v1

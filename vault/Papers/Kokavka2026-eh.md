@@ -5,7 +5,7 @@ authors: ["May Noa Kokavka", "Nir Grinberg"]
 year: 2026
 doi: 10.37016/mr-2020-217
 bibtex_key: Kokavka2026-eh
-topics: [information-disorder-and-disinformation-narratives, elections-and-political-communication]
+topics: [deceptive-influence-operations, audience-engagement]
 citation_count: 0
 open_access: false
 source_url: https://doi.org/10.37016/mr-2020-217

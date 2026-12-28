@@ -8,7 +8,7 @@ bibtex_key: Rieder2020-sl35
 kind: team
 submitted_by: "Nicola Righetti"
 slack_permalink: https://minesmd.slack.com/archives/C0BDU82EBHQ/p1794038915472379
-topics: [platform-governance-and-data-access]
+topics: [platform-data-access, platform-algorithms-governance]
 citation_count: 112
 open_access: true
 source_url: https://doi.org/10.14763/2020.4.1535

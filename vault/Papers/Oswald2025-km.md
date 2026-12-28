@@ -5,7 +5,7 @@ authors: ["Lisa Oswald", "Will Schulz", "Ralph Hertwig", "David M. J. Lazer", "S
 year: 2025
 doi: 10.31235/osf.io/frcv5_v1
 bibtex_key: Oswald2025-km
-topics: [meta-science-of-misinformation-research, social-media-methods-and-metrics]
+topics: [political-polarisation, audience-engagement]
 citation_count: 4
 open_access: true
 source_url: https://doi.org/10.31235/osf.io/frcv5_v1

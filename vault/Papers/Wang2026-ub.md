@@ -5,7 +5,7 @@ authors: ["Xinyu Wang", "Sai Koneru", "Sarah Michele Rajtmajer"]
 year: 2026
 doi: 10.1609/icwsm.v20i1.42757
 bibtex_key: Wang2026-ub
-topics: [platforms-audiences-and-online-communities, social-media-methods-and-metrics]
+topics: [platforms-audiences-and-online-communities]
 citation_count: 21
 open_access: true
 source_url: https://doi.org/10.1609/icwsm.v20i1.42757

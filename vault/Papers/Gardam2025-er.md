@@ -5,7 +5,7 @@ authors: ["Caroline Gardam", "Michelle E. Riedlinger", "Daniel J. Angus", "Xue Y
 year: 2025
 doi: 10.1016/j.dcm.2025.100946
 bibtex_key: Gardam2025-er
-topics: [information-disorder-and-disinformation-narratives, llm-assisted-content-analysis]
+topics: [information-disorder, platforms-audiences-and-online-communities]
 citation_count: 12
 open_access: true
 source_url: https://doi.org/10.1016/j.dcm.2025.100946

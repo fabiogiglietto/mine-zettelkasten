@@ -10,19 +10,14 @@ Studies examining how AI industry actors, media, and communities construct and c
 
 ## Papers
 
-- [[Baym2026-tr]]
 - [[Dodds2026-df]]
 - [[Galip2026-ix]]
-- [[Gillespie2026-aa]]
 - [[Hegarty2026-qr]]
 - [[Hepp2026-oi]]
-- [[Hurcombe2025-cs]]
-- [[Li2026-zv]]
 - [[Mota2026-sl59]]
 - [[Nguyen2026-vm]]
 - [[Richter2026-bt]]
 - [[Slack1783075716-sl1c]]
-- [[So2026-up]]
 - [[Stanusch2026-ec]]
 - [[Topinka2026-hb]]
 - [[Tornberg2026-im]]

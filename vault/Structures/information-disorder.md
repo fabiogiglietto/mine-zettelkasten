@@ -1,0 +1,68 @@
+---
+type: structure
+slug: information-disorder
+topic: "Information Disorder"
+---
+
+# Information Disorder
+
+## The line of argument
+
+Read together, these papers move the object of study several times. It starts as the false item ("fake news"), widens to the media system that carries it, then shifts to the narratives that make items meaningful, and finally to the infrastructures, now including generative AI, that organise what can be seen and checked. Each move answers a limit in the one before, but none retires it. The result is a field that disagrees productively about how large the problem is, where it sits and what would count as fixing it.
+
+## From fake news to a disordered system
+
+The founding wave treats falsehood as a datable post-2016 problem. [[Allcott2017-yz]] models fake news as a market outcome and estimates that exposure was too modest to have plausibly decided the election. [[Lazer2018-mm]] calls for a science of fake news, defined by publishers' processes and intent, and [[Freelon2020-yp]] sorts disinformation from misinformation while urging that "fake news" be dropped as an analytic term. The label did not disappear. It became an object of study as a weapon of delegitimisation in US hyperpartisan outlets ([[Yoo2026-ev]]) and in Italian newspapers' selective relaying of accusations ([[Mosca2026-yh]]).
+
+A parallel strand argues that item-level definitions miss the structure. [[Chadwick2013-ns]] supplies the vocabulary of the hybrid media system. [[Giglietto2019-e9be81c1]] uses it to move attention from creators' intent to the chain of propagators, where the same content can pass from disinformation to misinformation and back. [[Bennett2018-ys]] roots a "disinformation order" in the legitimacy crisis of democratic institutions, and [[Benkler2018-lw]] locates it in an asymmetric, self-insulating right-wing media ecosystem. [[Humprecht2020-gd]] turns structure into a comparative question about national resilience. [[Humprecht2025-ml]] then presses the field beyond wealthy Western democracies and public platforms. [[Frischlich2025-vn]] warns that the virus, war and pollution analogies each hide part of a multilevel system, and the expert panel in [[Mahl2026-hc]] likewise rejects any single remedy.
+
+## How much, and measured how?
+
+One cluster finds direct exposure small and concentrated. This holds across TV, desktop and mobile consumption ([[Allen2020-nj]]), web tracking ([[Guess2020-rr]]), Twitter panels ([[Grinberg2019-ua]]), Facebook sharing ([[Guess2019-ym]]), health content ([[Lyons2026-ca]]) and platform-scale logs ([[Bergeron-Boutin2026-yh]]). Older and more conservative users recur in the heavy tail, also in large URL data ([[Guess2021-ym]]) and, for age, in France, Germany and Italy ([[Rossi2023-847d5a9f]]). Trends are less settled: engagement with fake news fell on Facebook relative to Twitter after 2016 ([[Allcott2019-gn]]), while a recent European measurement reports TikTok's share of mis/disinformation rising to about a quarter of exposure-weighted posts ([[Vincent_undated-re]]).
+
+A second cluster argues that the low figures depend on what gets counted. More than a fifth of sampled US political images on Facebook were misleading, which link-based studies cannot see ([[Yang2023-cg]]). Mainstream articles are repurposed to carry misleading narratives ([[Goel2025-iq]]). Ordinary content circulating inside hyperpartisan and conspiracy networks extends their reach ([[De_Leon2025-qn]]). Counting only the immediately preceding referrer understates social media's role ([[Dahlke2026-sl34]]). Instruments also distort in the other direction: censoring rarely shared URLs inflates fake news prevalence in Facebook's research dataset ([[Allen2021-ai]]). Source ratings are fairly stable, but binarising them can change conclusions ([[Luhring2025-od]]). What users themselves call misinformation often concerns mainstream clickbait ([[Hourigan2026-oc]]) or political content they dislike ([[Holt2026-zq]]), which matches objective falsity poorly. [[Scalco2026-bd]] adds a supply-side measure, the information void, during which reliable content thins and low-credibility content rises.
+
+## Does exposure change anything?
+
+The experimental record is mixed, and the differences are informative. Cutting WhatsApp multimedia lowered recall of rumours but not belief in them ([[Ventura2025-sw]]). Cutting untrustworthy sources on Facebook and Instagram produced precise attitudinal nulls ([[Bergeron-Boutin2026-yh]]). Yet hiding political elites on X improved knowledge and lowered susceptibility ([[Jaidka2026-sl34]]), which suggests that *which* exposure is removed matters. Panel and tracking evidence links conspiracy-supporting alternative media to stronger beliefs and opposing mainstream coverage to weaker ones ([[Adam2026-tz]]). Electoral misinformation beliefs predict intolerance ([[Rossini2026-jn]]) and distrust of results ([[Rossini2026-mj]]), and elite fraud claims lower electoral confidence even when fact-checked ([[Berlinski2023-rj]]).
+
+On behaviour, [[Bollenbacher2026-vz]] attributes measurable vaccine refusal to antivaccine tweets. [[Allen2024-av]] offers the most consequential reframing: flagged falsehoods were more persuasive per view, but unflagged, factually accurate yet vaccine-skeptical stories did far more aggregate harm. Together with [[Goel2025-iq]], this displaces veracity from the centre of the problem.
+
+## Who supplies it, through which routes
+
+Elite and partisan supply is a persistent theme. Low-factuality sharing by parliamentarians is tied specifically to radical-right populism ([[Tornberg2025-ir]]), institutional and ideological context conditions officials' sharing ([[Tai2026-qk]]), and crowdsourced Community Notes flag Republicans more often than Democrats ([[Renault2025-uh]]). [[Gaber2022-bk]] describes strategic lying as agenda-setting that rebuttal only amplifies. [[Knupfer2025-vt]] shows factions binding to hyperpartisan "digital surrogates", and [[Rodarte2026-dk]] shows Brazilian legislators competing over who counts as a credible source. State propaganda adds another layer, tailoring war messages differently for home and abroad ([[Makeev2026-ma]]).
+
+The alternative ecosystem is networked but not sealed. Right-wing sites link across borders while still leaning on legacy media as reference points ([[Heft2021-ky]]). German alternative outlets name much the same actors as the mainstream but connect them differently ([[Balluff2026-ev]]). Alternative influence networks tie together Swedish far-right YouTubers ([[Askanius2026-de]]) and, in Italy, rely on remediated television and press voices ([[Marino2023-9137f448]]). Sky News Australia exports partisan content into the US sphere ([[Copland2025-em]]), and protest movements can open routes from broad grievance to far-right networks ([[Rothut2026-or]]). Legacy media are thus both brake and amplifier. [[Tsfati2020-uo]] argues that most people meet fake stories through their coverage. [[Heft2026-xm]] finds rising but largely neutral conspiracy reporting in legacy outlets, and [[Rohrbach2026-rc]] asks whether journalistic strategies help form new conspiracy beliefs.
+
+## Diffusion and coordination
+
+Accounts of spread have become more conditional. [[Del-Vicario2016-uj]] emphasises homogeneous echo chambers, and [[Vosoughi2018-at]] finds that falsehood travels farther and faster on Twitter. [[Gonzalez-Bailon2024-rq]] finds misinformation on Facebook spreading *more slowly*, through deep peer-to-peer chains shaped by moderation. Lower-quality news draws more engagement on seven platforms ([[Mosleh2024-op]]), though misleading images showed no such premium ([[Yang2023-cg]]). Across platforms, a few structurally placed bridge users move many narratives ([[Gerard2025-br]]).
+
+Coordination is a useful signal for finding problematic sources ([[Giglietto2020-37b1a5a0]]), and Brazilian WhatsApp coordination fed offline mobilisation ([[Kansaon2025-id]]). But detecting coordination does not establish influence: observed coordinated accounts in UK election cascades were placed little better than at random ([[Di-Marco2025-aa]]). Sound reuse on TikTok shows that semi-automated propagation can live in features that text-and-link methods overlook ([[Bosch2024-hj]]).
+
+## The narrative turn
+
+Here the argument changes register. Disinformation persists because it tells identity-affirming stories ([[Marwick2026-qd]]) that draw on "deep stories" performed with audiences ([[Prochaska2025-ef]]). Rumours often join real evidence to distorted frames ([[Starbird2025-jj]]), reuse a recognisable grammar of actors, objects and actions ([[Prochaska2026-pr]]), and let micronarratives renew durable macronarratives ([[Recuero2026-kx]]). Repeated exposure to such narratives is associated with belief ([[Suau_Martinez2026-lv]]). [[Sadler2025-vu]] cautions that "narrative" is often used loosely, and that a story can mislead and be ethically suspect without containing a clear falsehood.
+
+Conspiracy research shows what these stories do socially. Standing "conspiratorial publics" absorb new events into a canon ([[FitzGerald2025-nv]]). TikTok creators practise populist knowledge production ([[Marwick2025-ov]]), and far-right "redpilling" is mostly gradual socialisation through accumulated "evidence" ([[Marwick2025-vx]]). Visual cues make chemtrails a vehicle for climate denial ([[Gardam2025-er]]). [[Tuters2026-vo]] pushes furthest, arguing that platform adjacency can align suspicion *before* any coherent narrative exists. This sits in real tension with narrative-first accounts.
+
+For monitoring, the practical question is whether narratives can be operationalised. [[Waight2025-al]] measures shared claims about shared events across languages. [[Altoe2026-wu]] clusters claims into evolving narratives for triage before they peak. [[Ramos2026-qo]] pairs narrative monitoring with argument-checking, and [[Rogers2026-cy]], written for vera.ai, maps "post-truth spaces" to give fact-checkers leads.
+
+## Psychology and countermeasures
+
+Explanations of susceptibility disagree. [[Pennycook2021-jq]] stresses inattention and weak reasoning, while [[Osmundsen2021-et]] finds out-party animus the main driver of sharing. Partisanship also shapes who people think is targeted ([[Van_Erkel2026-mk]]) and how worried they are about disinformation ([[Gattermann2025-yx]]). Misinformation is not only a belief problem: influencer-led falsehoods generate distinctive toxicity ([[Di-Domenico2026-zq]]), and perceived misinformation accentuates familiar news values, modestly and unevenly across countries ([[Nenno2025-xa]]). All of this unfolds against a long, uneven decline in news trust that predates the internet ([[Fletcher2026-lv]]).
+
+Correction is difficult because misinformation has continued influence ([[Lewandowsky2012-vn]]), yet it is not futile. Personalised AI dialogue durably reduced conspiracy belief ([[Costello2024-bg]]). Prebunking works in real feeds ([[van-der-Linden2026-jt]]) and in chatbot form ([[Szabo2026-rd]]), and the effort of authenticating deepfakes can temper overconfidence within the same modality ([[Choi2026-bz]]). Claim-level debunking has design limits: emotional language buys engagement at a possible cost to sentiment ([[Xue2025-bp]]), and climate myths vary more by the claim attacked than by the fallacy used ([[Lieu2025-nl]]). The latter finding qualifies the hope that argument-level checking transfers across claims.
+
+## Generative AI and the politics of verification
+
+Generative AI raises the stakes, though not uniformly. People struggle to spot synthetic images ([[Hove2026-sl49]]). However, visual fakes do not reliably outperform text ([[Hameleers2026-mc]]), and a deepfake's effect depends on the commentary around it ([[Wack2026-bt]]). AI also mediates knowledge itself. Grokipedia rewrites Wikipedia with weaker sourcing ([[Triedman2025-uy]]), AI search answers can legitimise newer conspiracy theories ([[Kasianenko2026-tn]]), and LLM fact-checking depends heavily on curated evidence ([[DeVerna2025-dl]]). That evidence is largely produced by the fact-checkers whom AI might be thought to replace. [[Dierickx2026-tw]] argues that generative outputs need a new category of "emergent facts", and [[Dodds2026-df]] cautions against the hype through which newsrooms adopt these tools.
+
+Verification is also institutionally exposed. Platforms built and then retreated from moderation ([[Donovan2025-ws]]) and often promise more on climate misinformation than their rules enforce ([[Kuznetsova2026-hw]]). Fact-checkers defend platform funding while acknowledging its risks ([[Farkas2026-lr]]), and they reject the equation of verification with censorship ([[Cazzamatta2026-lo]]). The developers of AI-written Community Notes report large gains in supply while human raters still decide what is shown ([[Miller2026-cp]]). This is a platform evaluating its own system.
+
+## Open questions
+
+- **Unit of analysis.** Claims can be checked, narratives explain persistence, and infrastructures may precede both. Linking the three levels remains the central task.
+- **Exposure versus consequence.** Prevalence, coordination and engagement are not impact. Accurate but misleading content needs measures of its own.
+- **Transfer.** Much causal evidence is from the US. Brazilian, Kenyan and European studies show that messaging apps, institutions and media systems change the picture.
+- **Verification support.** The most promising direction combines early narrative triage with human judgement and curated evidence. Its effect on beliefs and behaviour in the field is still largely untested.

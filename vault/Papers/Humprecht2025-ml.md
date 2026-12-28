@@ -5,7 +5,7 @@ authors: ["Edda Humprecht", "Sebastián Valenzuela", "Frank Esser", "Edson C. Ta
 year: 2025
 doi: 10.1177/19401612251327530
 bibtex_key: Humprecht2025-ml
-topics: [meta-science-of-misinformation-research, information-disorder-and-disinformation-narratives]
+topics: [meta-science-of-misinformation-research, information-disorder]
 citation_count: 11
 open_access: true
 source_url: https://doi.org/10.1177/19401612251327530
