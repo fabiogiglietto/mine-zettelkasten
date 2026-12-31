@@ -1,0 +1,126 @@
+{
+  "abstract": "This commentary responds to Törnberg and Uitermark's essay \"From the Platform Society to the AI Society.\" Gillespie endorses their insight that generative AI is rooted in, and departs from, the logics of platforms, but objects to calling the present an \"AI society.\" He argues that such totalizing labels obscure competing social logics, overlook people at the margins, and echo the AI industry's own claims. He calls for scholarship that examines AI's logics while insisting that society far exceeds them.",
+  "key_claims": [
+    "The material, economic, and cultural logics of AI are rooted in those of platforms, so platform scholarship can help explain the present if scholars also stay alert to what is changing.",
+    "Identifying the logics of AI does not justify claiming that they have wholly captured society, or that they are the only logics operating in it.",
+    "The \"AI society\" label puts AI's closest and keenest adopters at the center and neglects people who encounter AI from very different positions.",
+    "Even when used critically, the \"AI society\" claim risks serving the industry by echoing its message that AI changes everything.",
+    "\"From this to that\" arguments freeze platforms and AI into fixed, successive categories, hiding their changes and overlaps.",
+    "Silicon Valley supplies its own accounts of how society works, which makes it a competitor to social science as well as an object of study.",
+    "Scholarship should provide analytical tools that refuse to treat an AI society as settled and that bring other possible societies into view."
+  ],
+  "methods": [
+    "A short conceptual commentary that critically engages with Törnberg and Uitermark's essay.",
+    "Uses \"logics\" as its preferred analytical concept, drawing on Altheide and Snow and on van Dijck and Poell, to describe how structural forces shape practices and institutions.",
+    "Tests the essay's contrast between platforms as intermediaries and LLMs as collaborators against a counterexample, TikTok's algorithm.",
+    "Uses a thought experiment that applies \"generative ways of knowing\" retrospectively to social media phenomena such as online conspiracies and meme virality."
+  ],
+  "findings": [
+    "Public and scholarly discussion of generative AI has often ignored or dismissed research on platforms, which makes the emphasis on AI's platform roots valuable.",
+    "Society contains many competing logics that vary in their effects across people and contexts, and that shift, fade, and return over time.",
+    "Törnberg and Uitermark's analysis leaves little space for the extractive labor beneath AI, a concern the industry also prefers to avoid.",
+    "Platforms have remained significant by adapting to economic and social change, and Gillespie expects the same of generative AI.",
+    "The contrast between intermediation and collaboration is unstable: platforms and users also adapt to each other, so both qualities may be present in all these systems to differing degrees.",
+    "AI has not yet settled into a stable form; the chatbot could prove a passing early version, with \"AI\" coming to mean swarms of automated software agents."
+  ],
+  "contributions": [
+    "Separates the useful analysis of AI's logics from the overreaching claim that those logics define society.",
+    "Offers a critique of totalizing concepts and epochal \"from this to that\" arguments in the study of technology and society.",
+    "Suggests an alternative focus on overlapping, countervailing, and incomplete logics, and on unexpected continuities between platforms and generative AI.",
+    "Recasts Silicon Valley as a rival producer of sociological explanations, raising the question of whom scholarship should serve.",
+    "Urges scholars to attend to people who are overlooked, exploited, or marginalized by industrial visions of society."
+  ],
+  "limitations": [
+    "Gillespie acknowledges that his remarks about AI's future forms, including software agents, are speculative.",
+    "He concedes that extending \"generative ways of knowing\" back to social media may be a wobbly imaginative leap rather than a precise analysis.",
+    "He clarifies that he does not believe Törnberg and Uitermark intend to support the AI industry, and notes that their assessment is largely critical.",
+    "He states that he is neither uncritically celebrating agency nor downplaying the significance of AI technologies and their logics.",
+    "He notes that his caution about defining AI too early does not mean scholars must wait a decade before assessing broad societal shifts."
+  ],
+  "framing": "The commentary sits within the sociology of technology, platform studies, and media history, and responds directly to Törnberg and Uitermark's account of a shift from platform society to AI society. It uses the concept of social and media \"logics\" to challenge sweeping generalizations in political sociology and in histories of communication, and to ask what critical scholarship is for amid Silicon Valley's influence.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 5,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 1,
+        "verified": true
+      },
+      {
+        "page": 2,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      },
+      {
+        "page": 4,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 17,
+    "verified": 17,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}

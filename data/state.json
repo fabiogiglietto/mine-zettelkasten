@@ -5902,12 +5902,12 @@
       "doi": "",
       "title": "Resilience through adaptation: The evolving storyline of disinformation narratives",
       "pdf_source": "drive",
-      "content_hash": "047e43804e7892171c98dfc4aa18864926e1efefd6d4a0113b0e7ea659b5404c",
+      "content_hash": "c1c0aa04bf482d8bb2847b9ac05a70d771f43a736acc549f3b2f9b06c8317699",
       "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
       "social_pending": true,
-      "last_processed": "2026-12-20T15:09:33.800181+00:00"
+      "last_processed": "2026-12-31T12:50:50.354475+00:00"
     },
     "bibtex:Zeng2026-mw": {
       "note_path": "Papers/Zeng2026-mw.md",
@@ -5940,10 +5940,27 @@
       "content_hash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
       "podcast_linked": false,
       "last_processed": "2026-12-22T07:52:57.298424+00:00"
+    },
+    "bibtex:Gillespie2026-bw": {
+      "note_path": "Papers/Gillespie2026-bw.md",
+      "topics": [
+        "ai-industry-imaginaries-and-discourse",
+        "ai-social-theory-trust"
+      ],
+      "assign_fp": "49a3f4e58381df810300c85678483325d38fc56228185d0279b77009d72adf36",
+      "doi": "10.1177/29768640261516920",
+      "title": "This is not an AI society",
+      "pdf_source": "drive",
+      "content_hash": "c2ff13cba420498bad2d00cfcb7198923139c77fdd3aa734207c2a4a80376150",
+      "podcast_linked": true,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2026-12-31T12:50:36.396732+00:00"
     }
   },
   "last_full_cluster": "2026-12-28T13:06:06.774227+00:00",
-  "papers_since_cluster": 0,
+  "papers_since_cluster": 1,
   "register_signals_hash": "981e30e39c5a5f25670d66e2a9096c61b16e752db08c2232256b71c1f2138906",
   "emergent_fp": "f7dd7dac06f161de3233fcf349d5acd42542ab384ed7d5a19db99bcdc4b874b3",
   "structure_fps": {

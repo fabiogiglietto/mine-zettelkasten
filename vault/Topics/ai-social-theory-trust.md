@@ -18,6 +18,7 @@ Papers that apply or extend social theory and communication-trust frameworks to 
 - [[Fattorini2026-bo]]
 - [[Gilardi2026-hw]]
 - [[Gillespie2026-aa]]
+- [[Gillespie2026-bw]]
 - [[Goldberg2026-eb]]
 - [[Gottfried2026-ww]]
 - [[Kotz2026-lk]]

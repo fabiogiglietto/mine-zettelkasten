@@ -12,6 +12,7 @@ Studies examining how AI industry actors, media, and communities construct and c
 
 - [[Dodds2026-df]]
 - [[Galip2026-ix]]
+- [[Gillespie2026-bw]]
 - [[Hegarty2026-qr]]
 - [[Hepp2026-oi]]
 - [[Mota2026-sl59]]
