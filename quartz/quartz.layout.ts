@@ -4,12 +4,34 @@ import * as Component from "./quartz/components"
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
-  header: [],
+  header: [
+    Component.Masthead({
+      logos: [
+        {
+          src: "uniurb_logo.svg",
+          alt: "Università degli Studi di Urbino Carlo Bo",
+          href: "https://www.uniurb.it/",
+          scale: 0.73,
+        },
+        {
+          src: "mine_logo.svg",
+          alt: "MINE, Mapping Italian News",
+          href: "https://mine.uniurb.it/",
+          scale: 0.64,
+        },
+      ],
+      // The dateline on the homepage, the section name elsewhere.
+      label: (slug) =>
+        slug.includes("/")
+          ? ["MINE Zettelkasten", slug.split("/")[0]]
+          : ["Urbino", "43°43′N 12°38′E"],
+    }),
+  ],
   afterBody: [],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
-      "Discord Community": "https://discord.gg/cRFFHYye7t",
+      "MINE project": "https://mine.uniurb.it/",
+      GitHub: "https://github.com/fabiogiglietto/mine-zettelkasten",
     },
   }),
 }
@@ -21,10 +43,7 @@ export const defaultContentPageLayout: PageLayout = {
       component: Component.Breadcrumbs(),
       condition: (page) => page.fileData.slug !== "index",
     }),
-    Component.ConditionalRender({
-      component: Component.ArticleTitle(),
-      condition: (page) => page.fileData.slug !== "index",
-    }),
+    Component.ArticleTitle(),
     Component.ConditionalRender({
       component: Component.ContentMeta(),
       condition: (page) => page.fileData.slug !== "index",

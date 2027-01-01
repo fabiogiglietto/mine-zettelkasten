@@ -26,6 +26,11 @@ https://fabiogiglietto.github.io/mine-zettelkasten/
   `SLACK_INBOX_DRIVE_FOLDER_ID` (`drive_client.py`).
 - **No research-radio dispatch:** the team chain ends here; the workflow is
   triggered by mine-toread's `pipeline-finalize` plus its own daily cron.
+- **Site look (MINE × Uniurb):** `quartz.config.ts` (colours, fonts),
+  `quartz.layout.ts` (logo band, footer links), `styles/custom.scss` and the
+  logos in `quartz/quartz/static/`. Gold and light blue are for nodes and lines,
+  never text on a light ground; red is never used for small text; never alter,
+  recolour or crop the logos.
 - Teammate-facing instructions live in `CONTRIBUTING.md`.
 
 ## Code vs content — merge discipline
