@@ -20,41 +20,39 @@ const config: QuartzConfig = {
     theme: {
       fontOrigin: "googleFonts",
       cdnCaching: true,
-      // FG brand identity — Saira (DIN-style grotesque) for display/text/UI,
-      // IBM Plex Mono for the "machine voice" (code, metadata). See the brand
-      // sheet at static/brand.html for the full token set.
+      // MINE × Uniurb identity: Raleway for titles, Atkinson Hyperlegible for
+      // everything else. IBM Plex Mono is for code only.
       typography: {
-        header: { name: "Saira", weights: [300, 400, 500, 600, 700] },
-        body: { name: "Saira", weights: [300, 400, 500, 600] },
-        code: { name: "IBM Plex Mono", weights: [400, 500, 600] },
+        header: { name: "Raleway", weights: [700, 800, 900] },
+        body: { name: "Atkinson Hyperlegible", weights: [400, 700] },
+        code: { name: "IBM Plex Mono", weights: [400, 600] },
       },
       colors: {
-        // MINE identity (mine.uniurb.it): the bold red wordmark as the signal,
-        // on a crisp near-white ground, with gold + teal-blue as the secondary
-        // brand colors (from the network-node graphic). Light = red on white.
+        // Gold and light blue are for nodes and lines, never text on a light
+        // ground; red is never used for small text. `secondary` and `tertiary`
+        // also colour the graph (current page, visited pages).
         lightMode: {
-          light: "#fcfcfb", // page background — crisp near-white
-          lightgray: "#e4e3df", // borders / hr — hairline
-          gray: "#6c7175", // muted / mono voice — steel grey
-          darkgray: "#32363a", // body text — slate
-          dark: "#1f2022", // headings / strong — near-black
-          secondary: "#d4283a", // links — MINE red (signal)
-          tertiary: "#a81f2d", // link hover / visited — deep red
-          highlight: "rgba(212, 40, 58, 0.10)", // internal-link / search bg — red wash
-          textHighlight: "#f0b04055", // ==mark== — MINE gold wash
+          light: "#f2f2f2", // page background
+          lightgray: "#cdd4dc", // borders
+          gray: "#5b6472", // muted text, graph nodes
+          darkgray: "#1d1d1b", // body text
+          dark: "#294973", // headings (navy)
+          secondary: "#294973", // links (navy)
+          tertiary: "#4d91b3", // visited graph nodes (light blue)
+          highlight: "rgba(41, 73, 115, 0.08)",
+          textHighlight: "#f9b34266", // ==mark==, gold wash
         },
-        // Dark = the "reversed on slate" treatment: deep teal-slate ground,
-        // light slate-grey text, MINE red preserved (brightened) as the signal.
+        // Dark = the navy section divider of the slide template.
         darkMode: {
-          light: "#15191c", // page background — deep teal-slate
-          lightgray: "#2e353a", // borders / hr
-          gray: "#868d93", // muted
-          darkgray: "#cdd2d5", // body text — light slate-grey
-          dark: "#f3f4f2", // headings / strong — near-white
-          secondary: "#f2545b", // links — brightened MINE red
-          tertiary: "#ff8a90", // link hover / visited — light red
-          highlight: "rgba(242, 84, 91, 0.15)",
-          textHighlight: "#f0b04055", // gold wash
+          light: "#1b3253",
+          lightgray: "#49668c",
+          gray: "#a4b0bf",
+          darkgray: "#dce2ea",
+          dark: "#ffffff",
+          secondary: "#a9d3e6", // links, a tint of the light blue
+          tertiary: "#f9b342", // gold
+          highlight: "rgba(169, 211, 230, 0.12)",
+          textHighlight: "#f9b34255",
         },
       },
     },
