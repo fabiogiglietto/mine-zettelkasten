@@ -60,6 +60,7 @@ How ranking, recommendation, moderation and policy choices shape visibility and 
 - [[Kasianenko2026-tn]]
 - [[Katzenbach2026-sl2e]]
 - [[Kuznetsova2026-hw]]
+- [[Leerssen2024-dr]]
 - [[Lewandowsky2026-ob]]
 - [[Mannocci2026-kc]]
 - [[McNally2025-dn]]

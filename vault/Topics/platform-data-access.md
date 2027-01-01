@@ -31,6 +31,7 @@ APIs, research tools, DSA Article 40 access and the limits and biases of platfor
 - [[Heiss2026-qv]]
 - [[Iannelli2018-ebd918b7]]
 - [[Jurg2025-ur]]
+- [[Leerssen2024-dr]]
 - [[Lukito2026-nb]]
 - [[Matias2026-xi]]
 - [[McNally2025-dn]]

@@ -381,9 +381,9 @@
         "platforms-audiences-and-online-communities"
       ],
       "pdf_source": "drive",
-      "content_hash": "c0c3e616a90c7dd200dce2f1521fb0ce921892425a72355b01a8c43c0246371c",
+      "content_hash": "586006a8159918fdd8ef2ce53931438920e11648306fdaea78043251e458fe12",
       "podcast_linked": true,
-      "last_processed": "2026-12-02T02:16:08.016669+00:00",
+      "last_processed": "2027-01-01T12:32:42.573650+00:00",
       "assign_fp": "518402037ef2c32cdf6aa6c1269e1d529441ee5edaf5da6b1fb16718979871e7"
     },
     "bibtex:Ahuja2025-ku": {
@@ -711,9 +711,9 @@
         "meta-science-of-misinformation-research"
       ],
       "pdf_source": "drive",
-      "content_hash": "8a43d120348d59e04a6d83fed1af8d9dce0a2bf3ad991a2a27ae935f5752f0d9",
+      "content_hash": "af5492e8277391ba1df1a9b9d95da0ceeacbf53edc677caf034de73f314d0b89",
       "podcast_linked": true,
-      "last_processed": "2026-12-02T02:16:22.317270+00:00",
+      "last_processed": "2027-01-01T12:32:54.192433+00:00",
       "assign_fp": "93e0bb30258a91225372d829f4adc58352f82c22395baa7804f7abbb5e43300c"
     },
     "bibtex:Dehghan2026-sy": {
@@ -5957,10 +5957,27 @@
       "slack_pending": false,
       "social_pending": true,
       "last_processed": "2026-12-31T12:50:36.396732+00:00"
+    },
+    "bibtex:Leerssen2024-dr": {
+      "note_path": "Papers/Leerssen2024-dr.md",
+      "topics": [
+        "platform-data-access",
+        "platform-algorithms-governance"
+      ],
+      "assign_fp": "f488e57ed70bbefdf08e5c0ba8c114b9f944812d48e1fafe64cef69040de11fa",
+      "doi": "",
+      "title": "Outside the Black Box",
+      "pdf_source": "drive",
+      "content_hash": "2612d9af9590f7df28ec9d95d6fe3cb3439140841833655665ade88e886d0087",
+      "podcast_linked": false,
+      "slack_posted": false,
+      "slack_pending": false,
+      "social_pending": true,
+      "last_processed": "2027-01-01T12:32:25.679845+00:00"
     }
   },
   "last_full_cluster": "2026-12-28T13:06:06.774227+00:00",
-  "papers_since_cluster": 1,
+  "papers_since_cluster": 2,
   "register_signals_hash": "981e30e39c5a5f25670d66e2a9096c61b16e752db08c2232256b71c1f2138906",
   "emergent_fp": "f7dd7dac06f161de3233fcf349d5acd42542ab384ed7d5a19db99bcdc4b874b3",
   "structure_fps": {

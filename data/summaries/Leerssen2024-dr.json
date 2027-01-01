@@ -1,0 +1,137 @@
+{
+  "abstract": "This paper applies Bernhard Rieder and Jeanette Hofmann's concept of platform observability to the transparency rules of the EU's Digital Services Act (DSA). It finds that familiar duties to explain algorithms now sit alongside newer tools, such as researcher data access, ad archives and a Statement of Reasons database, that expose platform outputs and context. The review also identifies tensions over content access and user privacy, the tie between research and regulatory enforcement, and the design of access infrastructures. Leerssen argues that observability gives a more constructive basis for debating platform data access than the ideal of opening the black box.",
+  "key_claims": [
+    "Observability is a more pragmatic notion than transparency because it foregrounds the act of viewing and the viewer's perspective rather than a material property.",
+    "Transparency as a metaphor looks inward, whereas observability can take in the surroundings of an algorithmic system, including inputs, outputs, outcomes and interventions.",
+    "The DSA's most innovative and promising disclosure rules are those that follow an observability-based approach.",
+    "Independent knowledge production should not be reduced to enforcement or compliance monitoring; observability needs a looser coupling with regulation.",
+    "Treating transparency as serving either legal or social accountability may be a false dichotomy, since the two dynamics intermingle in practice.",
+    "User-facing algorithmic transparency and research-facing observability can reinforce one another, for example when a disclosed recommender update prompts deeper research."
+  ],
+  "methods": [
+    "Analyses the DSA, treated as a landmark example of EU platform regulation, through the lens of observability.",
+    "Builds its conceptual framework by reviewing debates on algorithmic transparency and critical algorithm studies, then setting out the observability programme.",
+    "Reviews the DSA's disclosure rules for three forms of algorithmic decision-making: content curation, content moderation and ad targeting.",
+    "Structures the discussion by comparing algorithmic transparency and observability on contents, audiences and aims, and formats."
+  ],
+  "findings": [
+    "The DSA combines remnants of the algorithmic transparency paradigm with more innovative observability policies.",
+    "Article 40 creates separate data access rights for regulators, vetted researchers and researchers more broadly, covering very large platforms and not confined to a specific topic.",
+    "Explanation rules centred on the 'main parameters' of recommender and ad targeting systems are unlikely to yield very meaningful disclosures, because explanations for a general audience must be heavily simplified.",
+    "Article 39 requires large platforms to maintain public ad repositories; the DSA's approach is broader than earlier archives because it covers all ads sold by the service.",
+    "The Statement of Reasons database, which held over 4 billion statements in early 2024, arguably falls short of true observability because it does not link decisions to the affected content.",
+    "Content access is a general difficulty for observability because social media mixes public and intimate communication, so technical accessibility is a poor guide to what is public.",
+    "Limiting vetted research to the study of systemic risks appears to conflict with free inquiry, though the breadth of that category eases the tension somewhat.",
+    "Article 40 raises a trade-off between scalable infrastructures serving many users on key topics and bespoke access grants serving more diverse perspectives.",
+    "The DSA's content moderation rules also pursue a justificatory form of transparency, giving users a basis for appeals, dispute resolution and litigation, distinct from observability's instrumental role."
+  ],
+  "contributions": [
+    "Brings legal debates on platform transparency into conversation with critical transparency studies and critical algorithm studies.",
+    "Extends Rieder and Hofmann's concept by analysing the semantics of the two metaphors, adding an account of their differing directionality and questioning whether observability foregrounds mediation.",
+    "Classifies the DSA's disclosure rules for content curation, ad targeting and content moderation by whether they reflect algorithmic transparency or platform observability.",
+    "Offers legal scholarship a language for explaining how and why information access matters to platform governance.",
+    "Identifies new challenges for observability theory concerning content privacy, the relationship to law enforcement, and the governance of access infrastructures."
+  ],
+  "limitations": [
+    "The paper does not address how the DSA's limiting clauses on trade secrecy and service security should be interpreted.",
+    "Other DSA disclosure rules, such as business user identification and reporting by regulators, trusted flaggers and dispute resolution bodies, are outside its scope.",
+    "Regulatory access under Article 40(1) is noted but not given special attention.",
+    "Many questions remain open about the access process under Article 40(12), and delegated acts detailing several rules were still forthcoming.",
+    "The author cautions that his reading of the observability metaphor risks overinterpretation.",
+    "The realisation of the DSA's observability promises depends on political will, institutional backing and robust enforcement."
+  ],
+  "framing": "The paper sits at the intersection of platform regulation law, critical transparency studies and critical algorithm studies, drawing on Science and Technology Studies to treat platform algorithms as sociotechnical systems. It builds on Rieder and Hofmann's observability programme as an alternative to the 'opening the black box' ideal and tests it against the DSA.",
+  "evidence": {
+    "key_claims": [
+      {
+        "page": 7,
+        "verified": true
+      },
+      {
+        "page": 8,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      },
+      {
+        "page": 28,
+        "verified": true
+      },
+      {
+        "page": 26,
+        "verified": true
+      }
+    ],
+    "methods": [
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 3,
+        "verified": true
+      },
+      {
+        "page": 11,
+        "verified": true
+      },
+      {
+        "page": 18,
+        "verified": true
+      }
+    ],
+    "findings": [
+      {
+        "page": 18,
+        "verified": true
+      },
+      {
+        "page": 13,
+        "verified": true
+      },
+      {
+        "page": 19,
+        "verified": true
+      },
+      {
+        "page": 16,
+        "verified": true
+      },
+      {
+        "page": 21,
+        "verified": true
+      },
+      {
+        "page": 22,
+        "verified": true
+      },
+      {
+        "page": 24,
+        "verified": true
+      },
+      {
+        "page": 27,
+        "verified": true
+      },
+      {
+        "page": 25,
+        "verified": true
+      }
+    ]
+  },
+  "grounding": {
+    "anchored": 19,
+    "verified": 19,
+    "relocated": 0,
+    "unverified": [],
+    "ratio": 1.0
+  },
+  "pdf_source": "drive",
+  "text_source": "drive"
+}
