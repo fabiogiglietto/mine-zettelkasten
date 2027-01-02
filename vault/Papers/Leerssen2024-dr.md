@@ -9,7 +9,7 @@ topics: [platform-data-access, platform-algorithms-governance]
 citation_count: 0
 open_access: false
 source_url: https://scholar.google.com/scholar?q=Outside%20the%20Black%20Box
-podcast_url: 
+podcast_url: https://github.com/fabiogiglietto/research-radio/releases/download/audio/Leerssen2024-dr.mp3
 pdf_available: true
 discovery_date: 2027-01-01T12:25:02.149700Z
 ---
@@ -72,3 +72,7 @@ This is a conceptual and legal analysis, not an empirical study.
 ## Connections
 
 The paper's concern with access infrastructures connects to work on research after platform API closures, notably [[Freelon2018-ao]] and [[Bruns2019-nr]], and to scrutiny of TikTok's research API in [[Entrena-Serrano2025-gw]]. Its discussion of demotion as a form of content moderation relates to [[Gillespie2022-jx]], while its sociotechnical view of algorithms sits close to [[Bucher2017-qh]]. These links are inferred from the bibtex keys rather than from citations in the paper; its main foundation is Rieder and Hofmann's 2020 article, "Towards Platform Observability".
+
+## Podcast
+
+A [research-radio](https://fabiogiglietto.github.io/research-radio/) episode discusses this paper: 🎧 [MP3](https://github.com/fabiogiglietto/research-radio/releases/download/audio/Leerssen2024-dr.mp3) · [Spotify](https://open.spotify.com/show/5V99ieB2ljNvcwPZ53EoPX)

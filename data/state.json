@@ -3678,7 +3678,15 @@
       "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
-      "last_processed": "2026-08-15T05:18:01.825262+00:00"
+      "last_processed": "2026-08-15T05:18:01.825262+00:00",
+      "notices": [
+        {
+          "type": "correction",
+          "doi": "10.1126/sciadv.aeo9603",
+          "date": "2027-01-01",
+          "source": "publisher"
+        }
+      ]
     },
     "bibtex:Galip2026-ix": {
       "note_path": "Papers/Galip2026-ix.md",
@@ -5968,12 +5976,12 @@
       "doi": "",
       "title": "Outside the Black Box",
       "pdf_source": "drive",
-      "content_hash": "2612d9af9590f7df28ec9d95d6fe3cb3439140841833655665ade88e886d0087",
-      "podcast_linked": false,
+      "content_hash": "85f86ad996ad2abf047468e377a897b5b4b104474647a3e2fe2c31e2e31709ac",
+      "podcast_linked": true,
       "slack_posted": false,
       "slack_pending": false,
       "social_pending": true,
-      "last_processed": "2027-01-01T12:32:25.679845+00:00"
+      "last_processed": "2027-01-02T11:52:33.748017+00:00"
     }
   },
   "last_full_cluster": "2026-12-28T13:06:06.774227+00:00",
